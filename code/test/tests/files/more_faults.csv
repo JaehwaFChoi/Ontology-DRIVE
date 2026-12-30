@@ -1,0 +1,5 @@
+item,content,level,picture,stem,A,B,C,D,key,A_why,B_why,C_why,D_why,solved
+t1,bar graph,read,g1.svg,How many lunches were sold on Tuesday?,20,32,24,22,C,reads the nearest numbered line,reads the bar beside it,,counts each light line as 1,C
+t2,bar graph,compare,g1.svg,How many more lunches were sold on Friday than on Tuesday?,20,10, 10 ,44,A,,counts the light lines between the bars,adds instead of subtracting,reads only the bar for Friday,A
+t4,pie chart,read,g2.svg,How many passengers did Bus 1 have in month 4?,32,24,4,22,B,reads the wrong line,,reads the horizontal axis,counts each light line as 1,B
+t1b,bar graph,read,g1.svg,How many lunches were sold on Tuesday?,20,32,24,22,C,reads the nearest numbered line,reads the bar beside it,,counts each light line as 1,C

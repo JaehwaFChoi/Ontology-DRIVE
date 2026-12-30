@@ -1,0 +1,25 @@
+label,value
+groups in the file,"feedback, usual"
+answers in the file,"no, yes"
+group 1,usual
+group 2,feedback
+counted answer,yes
+n 1,4
+n 2,4
+missing 1,1
+missing 2,0
+count 1,1
+count 2,3
+proportion 1,0.25
+proportion 2,0.75
+difference (2 - 1),0.5
+95% lower,-0.100114
+95% upper,1
+z,1.41421
+p,0.157299
+z squared,2
+corrected z squared,0.5
+corrected p,0.4795
+Fisher p,0.485714
+smallest count,1
+ratio (2 / 1),3

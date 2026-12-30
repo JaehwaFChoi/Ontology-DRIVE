@@ -1,0 +1,7 @@
+label,value
+rows before,240
+rows after,241
+errors planted,8
+check number,2679
+look for the errors in,planted.csv
+open only afterwards,planted_key.csv

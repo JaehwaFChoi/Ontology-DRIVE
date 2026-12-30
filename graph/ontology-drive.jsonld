@@ -1,0 +1,3008 @@
+{
+ "@context": {
+  "@base": "https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/",
+  "od": "https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/relations/relation-types.csv#",
+  "license": {
+   "@id": "http://purl.org/dc/terms/license",
+   "@type": "@id"
+  },
+  "name": "http://schema.org/name",
+  "description": "http://schema.org/description",
+  "schema": "http://schema.org/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "prov": "http://www.w3.org/ns/prov#"
+ },
+ "@graph": [
+  {
+   "@id": "",
+   "@type": "schema:DataCatalog",
+   "name": "Ontology-DRIVE",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "schema:creator": "Jaehwa Choi"
+  },
+  {
+   "@id": "kits/agreement",
+   "@type": "od:Task",
+   "name": "agreement",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Do two people, or a person and an AI, give the same codes?",
+   "description": "Compares the codes that two coders, or a coder and an AI, gave to the same answers, with the share of equal codes, Cohen's kappa and its 95% interval, and the counts for every code. Use when each answer has one code from each of two sources and the codes have no order. Do not use for ordered scores, for more than two coders, or to show that codes are right.",
+   "od:usedIn": [
+    "ANG-023"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/chi-square"
+     }
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000630"
+    }
+   ]
+  },
+  {
+   "@id": "kits/chi-square",
+   "@type": "od:Task",
+   "name": "chi-square",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Are two categorical variables related?",
+   "description": "Tests whether two categorical variables are related, such as teaching method and passing, with the table of counts, row percentages, expected counts, Cramer's V, adjusted residuals and corrected comparisons of the rows. Use when each person falls into one category of each variable. Do not use for means, for percentages without their counts, or when one person is counted more than once.",
+   "od:usedIn": [
+    "ANG-019"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/rank-tests"
+     },
+     "od:when": "the categories have an order"
+    },
+    {
+     "od:task": {
+      "@id": "kits/one-way-anova"
+     },
+     "od:when": "one variable is a score"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "At least 5 expected in most cells",
+     "od:lookAt": "smallest expected count"
+    },
+    {
+     "od:statement": "Each person is counted once",
+     "od:lookAt": "design"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "two columns",
+     "od:kind": "group or yes or no",
+     "od:atLeast": 2
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000081"
+    }
+   ]
+  },
+  {
+   "@id": "kits/clean-data",
+   "@type": "od:Task",
+   "name": "clean-data",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "What is wrong in my data file, and what exactly was changed?",
+   "description": "Cleans a data table without touching the original. Three scripts - list what breaks the rules (repeated ids, names typed in another way, text in number columns, impossible values), apply a list of changes in which every change has a reason, and compare any two versions of a file to find rows that disappeared and cells that changed. Use before every analysis, and whenever a person, a program or an AI has changed a data file. Do not use to decide what to do about missing values (missing-values) or to remove people because their results look unusual.",
+   "od:usedIn": [
+    "ANG-012"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/missing-values"
+     }
+    },
+    {
+     "od:task": {
+      "@id": "kits/graphs"
+     }
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "id",
+     "od:kind": "id",
+     "od:atLeast": 1
+    }
+   ]
+  },
+  {
+   "@id": "kits/code-text",
+   "@type": "od:Task",
+   "name": "code-text",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How do I turn written answers into codes that I can count?",
+   "description": "Sorts written answers into codes with an AI, checks the file of codes that comes back and counts the codes. It gives prompts for a first list of codes and for the coding, a form for a codebook, a script that draws a sample to read, and a script that finds left-out answers and unknown codes. Use when many short written answers must become categories for an analysis. Do not use when the answers may not be given to an AI, or in place of reading them.",
+   "od:usedIn": [
+    "ANG-023"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/agreement"
+     }
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "answers",
+     "od:kind": "text",
+     "od:atLeast": 1
+    }
+   ]
+  },
+  {
+   "@id": "kits/correlation",
+   "@type": "od:Task",
+   "name": "correlation",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How closely do two measurements go together?",
+   "description": "Describes how closely two numeric measurements of the same people go together, such as practice time and a test score, with a scatter plot, Pearson's r, its 95% interval and p value, and Spearman's rho beside it. Use when each person has one value of both and neither has to be predicted from the other. Do not use for groups, for repeated scores of one person, or to show that one thing causes the other.",
+   "od:usedIn": [
+    "ANG-020"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/regression"
+     },
+     "od:when": "you want to predict"
+    },
+    {
+     "od:task": {
+      "@id": "kits/two-means"
+     },
+     "od:when": "one column holds groups"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "The points lie around a straight line",
+     "od:lookAt": "Spearman rho"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "columns",
+     "od:kind": "number",
+     "od:atLeast": 2
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000280"
+    }
+   ]
+  },
+  {
+   "@id": "kits/graphs",
+   "@type": "od:Task",
+   "name": "graphs",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "What do my data look like, and does the graph show it fairly?",
+   "description": "Draws four honest graphs of a numeric outcome in groups - histograms on one scale, box plots with every person as a dot, means with a 95% interval over the dots, and a scatter plot - and prints the numbers that each graph shows, so that a reading of the graph can be checked. Use before every analysis of means or relations, for the figure in a report, and when somebody or an AI has read a graph for you. Do not use for counts of categories or for change over time.",
+   "od:usedIn": [
+    "ANG-013"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/choose-analysis"
+     }
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "outcome",
+     "od:kind": "number",
+     "od:atLeast": 1
+    },
+    {
+     "od:role": "group",
+     "od:kind": "group",
+     "od:atLeast": 1
+    }
+   ]
+  },
+  {
+   "@id": "kits/item-analysis",
+   "@type": "od:Task",
+   "name": "item-analysis",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Which items of my test work, and which don't?",
+   "description": "Analyzes a multiple-choice test item by item - difficulty, discrimination between high and low scorers, rest correlation, how often each option was chosen, coefficient alpha and the standard error of measurement. Use when many people have answered the same test and the chosen options are stored. Do not use for questionnaires without right answers, or to grade one person.",
+   "od:usedIn": [
+    "ANG-015"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/questionnaire"
+     },
+     "od:when": "the items have no right answer"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/two-means"
+     }
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "chosen options",
+     "od:kind": "test item",
+     "od:atLeast": 2
+    }
+   ]
+  },
+  {
+   "@id": "kits/logistic-regression",
+   "@type": "od:Task",
+   "name": "logistic-regression",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Which people are more likely to have a yes-or-no outcome, such as passing?",
+   "description": "Predicts an outcome with two values, such as passed or not, from a group and numeric predictors, with coefficients, odds ratios, 95% intervals, p values and predicted probabilities for a person you describe. Use when each person has one yes-or-no outcome. Do not use for a numeric outcome, for more than two outcomes, for repeated outcomes of one person, or when one group has no yes or no no.",
+   "od:usedIn": [
+    "ANG-022"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/multiple-regression"
+     },
+     "od:when": "the outcome is a score that was cut in two"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "About ten of the rarer outcome for each predictor",
+     "od:lookAt": "rarer outcome for each predictor"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "outcome",
+     "od:kind": "yes or no",
+     "od:atLeast": 1
+    },
+    {
+     "od:role": "group",
+     "od:kind": "group",
+     "od:atLeast": 1
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000149"
+    }
+   ]
+  },
+  {
+   "@id": "kits/missing-values",
+   "@type": "od:Task",
+   "name": "missing-values",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Who is missing, and does it change my result?",
+   "description": "Shows who is missing, whether the missing people differ in something known about everyone, and how much the difference between two groups depends on the way missing values are treated (values we have, complete rows only, mean filled in, and a what-if in which the missing did worse). Use before comparing groups when some people have no value of the outcome. Do not use to fill in values for the final analysis; it does not do multiple imputation.",
+   "od:usedIn": [
+    "ANG-012"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/two-means"
+     }
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "outcome with gaps",
+     "od:kind": "number with gaps",
+     "od:atLeast": 1
+    },
+    {
+     "od:role": "group",
+     "od:kind": "group",
+     "od:atLeast": 1
+    },
+    {
+     "od:role": "known for all",
+     "od:kind": "number",
+     "od:atLeast": 2
+    }
+   ]
+  },
+  {
+   "@id": "kits/multiple-regression",
+   "@type": "od:Task",
+   "name": "multiple-regression",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Do groups still differ when I compare people who are alike in other ways?",
+   "description": "Predicts a numeric outcome from a group and one or more numeric predictors together, such as a posttest from teaching method and pretest, with each coefficient, its 95% interval and p value, adjusted group means, a check for overlapping predictors and a check for different slopes. Use when groups are compared at equal values of something measured before, or several predictors are studied at once. Do not use for a yes-or-no outcome, for repeated scores of one person, or to let the program choose the predictors.",
+   "od:usedIn": [
+    "ANG-021"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/logistic-regression"
+     },
+     "od:when": "the outcome has two values"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "The slopes are the same in all groups",
+     "od:lookAt": "p for different slopes"
+    },
+    {
+     "od:statement": "Predictors do not say the same thing twice",
+     "od:lookAt": "VIF of pretest"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "outcome and predictor",
+     "od:kind": "number",
+     "od:atLeast": 2
+    },
+    {
+     "od:role": "group",
+     "od:kind": "group",
+     "od:atLeast": 1
+    }
+   ]
+  },
+  {
+   "@id": "kits/one-way-anova",
+   "@type": "od:Task",
+   "name": "one-way-anova",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Which of three or more groups differ in their means?",
+   "description": "Compares the means of three or more separate groups with a one-way analysis of variance, Tukey's intervals for every pair, one comparison planned in advance, Welch's F and Levene's test. Use when each person has one score and belongs to one of at least three groups. Do not use for two groups, for the same people measured several times, for two grouping variables at once, or for an outcome that is a category.",
+   "od:usedIn": [
+    "ANG-017"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/two-means"
+     },
+     "od:when": "only two groups matter"
+    },
+    {
+     "od:task": {
+      "@id": "kits/repeated-measures"
+     },
+     "od:when": "the same people were measured several times"
+    },
+    {
+     "od:task": {
+      "@id": "kits/two-way-anova"
+     },
+     "od:when": "a second variable may change the difference"
+    },
+    {
+     "od:task": {
+      "@id": "kits/chi-square"
+     },
+     "od:when": "the outcome is a category"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "Similar spreads in all groups",
+     "od:lookAt": "Levene p"
+    },
+    {
+     "od:statement": "Each person appears once",
+     "od:lookAt": "design"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "outcome",
+     "od:kind": "number",
+     "od:atLeast": 1
+    },
+    {
+     "od:role": "group",
+     "od:kind": "group",
+     "od:atLeast": 1
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000044"
+    }
+   ]
+  },
+  {
+   "@id": "kits/paired-means",
+   "@type": "od:Task",
+   "name": "paired-means",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How much did the same people change between two scores?",
+   "description": "Compares two scores of the same people, such as pretest and posttest, or of matched pairs, with the mean change, its 95% interval, the paired t test and two versions of Cohen's d. Use when every person has both scores on the same scale. Do not use for two groups of different people, for three or more occasions, or to compare the change of two groups.",
+   "od:usedIn": [
+    "ANG-011",
+    "ANG-018"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/two-means"
+     },
+     "od:when": "the two scores come from different people"
+    },
+    {
+     "od:task": {
+      "@id": "kits/repeated-measures"
+     },
+     "od:when": "there are three or more occasions"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "Both scores are on the same scale",
+     "od:lookAt": "design"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "scores",
+     "od:kind": "same scale",
+     "od:atLeast": 2
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000095"
+    }
+   ]
+  },
+  {
+   "@id": "kits/rank-tests",
+   "@type": "od:Task",
+   "name": "rank-tests",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How do I compare ratings, or scores with extreme values?",
+   "description": "Compares groups or paired scores by their ranks, with the Kruskal-Wallis test, the Mann-Whitney test and the Wilcoxon signed-rank test. Use when the outcome is a rating of a few steps, or when a few extreme values would decide a comparison of means. Do not use to rescue a comparison of means that did not come out as hoped, or for categories that have no order.",
+   "od:usedIn": [
+    "ANG-011",
+    "ANG-017",
+    "ANG-018"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/two-means"
+     },
+     "od:when": "the question is how many points groups differ"
+    },
+    {
+     "od:task": {
+      "@id": "kits/chi-square"
+     },
+     "od:when": "the categories have no order"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "outcome",
+     "od:kind": "number or rating",
+     "od:atLeast": 1
+    },
+    {
+     "od:role": "group",
+     "od:kind": "group",
+     "od:atLeast": 1
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000076"
+    },
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000094"
+    },
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000092"
+    }
+   ]
+  },
+  {
+   "@id": "kits/regression",
+   "@type": "od:Task",
+   "name": "regression",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How much higher is one measurement when another is higher, and how well can I predict it?",
+   "description": "Fits a straight line that predicts one numeric measurement from another, such as a test score from practice time, with the slope, its 95% interval and p value, a prediction for a group and for one person, a residual plot, and the row that pulls the line most. Use when there is one numeric outcome and one numeric predictor. Do not use for a yes-or-no outcome, for several predictors, for repeated scores of one person, or to show a cause.",
+   "od:usedIn": [
+    "ANG-020"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/logistic-regression"
+     },
+     "od:when": "the outcome has two values"
+    },
+    {
+     "od:task": {
+      "@id": "kits/multiple-regression"
+     },
+     "od:when": "there is a second predictor"
+    },
+    {
+     "od:task": {
+      "@id": "kits/correlation"
+     },
+     "od:when": "you only ask how closely two things go together"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "The points lie around a straight line",
+     "od:lookAt": "residuals.png"
+    },
+    {
+     "od:statement": "No single person decides the slope",
+     "od:lookAt": "slope without it"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "columns",
+     "od:kind": "number",
+     "od:atLeast": 2
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000108"
+    }
+   ]
+  },
+  {
+   "@id": "kits/repeated-measures",
+   "@type": "od:Task",
+   "name": "repeated-measures",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Did the scores of the same people change over three or more occasions?",
+   "description": "Compares three or more scores of the same people, such as pretest, posttest and follow-up, with a repeated-measures analysis of variance, the Greenhouse-Geisser and Huynh-Feldt corrections, paired comparisons with Bonferroni's correction and a look at who is missing. Use when every person was measured on the same scale at each occasion. Do not use for different people on each occasion, for only two occasions, or to compare the change of several groups.",
+   "od:usedIn": [
+    "ANG-018"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/paired-means"
+     },
+     "od:when": "there are only two occasions"
+    },
+    {
+     "od:task": {
+      "@id": "kits/one-way-anova"
+     },
+     "od:when": "different people were measured"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "Similar spreads of the changes between occasions",
+     "od:lookAt": "Greenhouse-Geisser epsilon"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "scores",
+     "od:kind": "same scale",
+     "od:atLeast": 3
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000260"
+    }
+   ]
+  },
+  {
+   "@id": "kits/sample-size",
+   "@type": "od:Task",
+   "name": "sample-size",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How many people do I need to compare two means?",
+   "description": "Finds how many people a comparison of two separate groups needs, from the smallest difference that would matter, the spread of the scores, the significance level, the power and the expected loss. Use when planning a study with two groups and a numeric outcome, before the data are collected. Do not use it after the study to explain a result, or for paired scores, three or more groups, or whole classes.",
+   "od:usedIn": [
+    "ANG-008"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/data-plan"
+     }
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000097"
+    }
+   ]
+  },
+  {
+   "@id": "kits/two-means",
+   "@type": "od:Task",
+   "name": "two-means",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How much do the means of two groups differ?",
+   "description": "Compares the means of two separate groups, such as the test scores of two classes, with a difference, a 95% interval, Welch's t test, the pooled t test beside it, Levene's test and Cohen's d. Use when each person has one score and belongs to one of two groups. Do not use when the same people were measured twice, when there are three or more groups to compare, or when the outcome is a category.",
+   "od:usedIn": [
+    "ANG-011"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/paired-means"
+     },
+     "od:when": "the same people were measured twice"
+    },
+    {
+     "od:task": {
+      "@id": "kits/one-way-anova"
+     },
+     "od:when": "there are three or more groups"
+    },
+    {
+     "od:task": {
+      "@id": "kits/two-proportions"
+     },
+     "od:when": "the outcome is yes or no"
+    },
+    {
+     "od:task": {
+      "@id": "kits/rank-tests"
+     },
+     "od:when": "the outcome is a rating or has extreme values"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "Each person is in one group and appears once",
+     "od:lookAt": "design"
+    },
+    {
+     "od:statement": "No few extreme values decide the means",
+     "od:lookAt": "graphs"
+    },
+    {
+     "od:statement": "Equal spreads are not assumed; the pooled test beside it does assume them",
+     "od:lookAt": "Levene p"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "outcome",
+     "od:kind": "number",
+     "od:atLeast": 1
+    },
+    {
+     "od:role": "group",
+     "od:kind": "group",
+     "od:atLeast": 1
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000304"
+    }
+   ]
+  },
+  {
+   "@id": "kits/two-proportions",
+   "@type": "od:Task",
+   "name": "two-proportions",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How much do two groups differ in the share who passed?",
+   "description": "Compares the share of people with a certain answer, such as passed, between two groups, with the difference, its 95% interval, the z test, the version with a continuity correction and Fisher's exact test. Use when the outcome has two values and each person belongs to one of two groups. Do not use for three or more groups or answers, for means, or when the same people answered twice.",
+   "od:usedIn": [
+    "ANG-019"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/chi-square"
+     },
+     "od:when": "there are three or more groups or answers"
+    },
+    {
+     "od:task": {
+      "@id": "kits/two-means"
+     },
+     "od:when": "the yes or no was made from a score"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "Counts are not too small",
+     "od:lookAt": "smallest count"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "answer",
+     "od:kind": "yes or no",
+     "od:atLeast": 1
+    },
+    {
+     "od:role": "group",
+     "od:kind": "group",
+     "od:atLeast": 1
+    }
+   ]
+  },
+  {
+   "@id": "kits/two-way-anova",
+   "@type": "od:Task",
+   "name": "two-way-anova",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Does the difference between groups depend on a second variable?",
+   "description": "Compares means over two grouping variables at once, such as teaching method and grade, with their interaction, type 2 sums of squares, the other two types beside them and the effect of the first variable inside each group of the second. Use when each person has one score and belongs to one group of each variable, and you ask whether a difference depends on another variable. Do not use for repeated scores of the same people or for an outcome that is a category.",
+   "od:usedIn": [
+    "ANG-017"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/one-way-anova"
+     },
+     "od:when": "there is one grouping variable"
+    },
+    {
+     "od:task": {
+      "@id": "kits/multiple-regression"
+     },
+     "od:when": "the second variable is an amount"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/apa-results"
+     }
+    }
+   ],
+   "od:assumes": [
+    {
+     "od:statement": "Every combination of groups has people in it",
+     "od:lookAt": "n a1 b1"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "outcome",
+     "od:kind": "number",
+     "od:atLeast": 1
+    },
+    {
+     "od:role": "groups",
+     "od:kind": "group",
+     "od:atLeast": 2
+    }
+   ],
+   "skos:closeMatch": [
+    {
+     "@id": "http://purl.obolibrary.org/obo/STATO_0000045"
+    }
+   ]
+  },
+  {
+   "@id": "kits/item-models",
+   "@type": "od:Task",
+   "name": "item-models",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How do I get many items and graphs that I can trust from one good item?",
+   "description": "Makes many test items, with keys, wrong options and graphs, from one item model and a table of values, and checks them. Includes scripts that draw bar, line, histogram, box plot and scatterplot items as SVG and read each picture back. Use when someone needs several similar multiple-choice items, two forms of a test, or graphs whose values must match the key. Do not use to write a single item, or to say how hard the items will be.",
+   "od:usedIn": [
+    "ANG-016"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/test"
+     },
+     "od:when": "you need one or two items"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/review-pilot"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/questionnaire",
+   "@type": "od:Task",
+   "name": "questionnaire",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How do I make a short questionnaire, and do its statements belong together?",
+   "description": "Makes a short questionnaire whose answers can be added up to one score, from a definition through drafted and criticized statements to a data file, and checks the collected answers with reverse scoring, item statistics and Cronbach's alpha. Use when you want to measure an opinion, feeling or habit with several agree/disagree statements, or when you have the answers to such statements. Do not use for a test with right and wrong answers, or for single questions that stand on their own.",
+   "od:usedIn": [
+    "ANG-009",
+    "ANG-014"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/test"
+     },
+     "od:when": "the answers are right or wrong"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/correlation"
+     },
+     "od:when": "the statements belong together"
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "statements",
+     "od:kind": "statement",
+     "od:atLeast": 3
+    }
+   ]
+  },
+  {
+   "@id": "kits/review-pilot",
+   "@type": "od:Task",
+   "name": "review-pilot",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Does my test work with real people, and is its answer file ready?",
+   "description": "Tries a multiple-choice test with a few people and turns the export of an online form into a clean answer file with the option each person chose. Use for a small trial before the real test, or to convert form answers for an item analysis. Do not use the trial's numbers to judge how good an item is, and never take answers invented by an AI for answers of people.",
+   "od:usedIn": [
+    "ANG-010"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/item-analysis"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/test",
+   "@type": "od:Task",
+   "name": "test",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How do I build a test whose score says something?",
+   "description": "Builds a multiple-choice test that can be analyzed later - a plan of contents and levels, wrong options that each come from a named mistake, a key checked by a second solution, and a check for giveaways. Use when someone wants to write, draft or check test items with right answers. Do not use for questionnaires, for essays, or to analyze answers that people have already given.",
+   "od:usedIn": [
+    "ANG-010"
+   ],
+   "od:instead": [
+    {
+     "od:task": {
+      "@id": "kits/questionnaire"
+     },
+     "od:when": "the questions have no right answer"
+    },
+    {
+     "od:task": {
+      "@id": "kits/item-models"
+     },
+     "od:when": "you need many items of one kind"
+    }
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/review-pilot"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/analysis-plan",
+   "@type": "od:Task",
+   "name": "analysis-plan",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "What should I decide before I see the results?",
+   "description": "A one-page form for deciding on an analysis before the results are known, with a prompt that finds the decisions a plan leaves open. Use before data are collected, or before anybody has looked at the results, and again when the report is written, to separate what was planned from what came later. It does not choose the analysis.",
+   "od:usedIn": [
+    "ANG-007"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/sample-size"
+     },
+     "od:when": "the data are not there yet"
+    },
+    {
+     "od:task": {
+      "@id": "kits/analysis-record"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/analysis-record",
+   "@type": "od:Task",
+   "name": "analysis-record",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "What do I have to write down so that others can follow my analysis?",
+   "description": "Keeps a short record of an analysis done with an AI, so that another person can repeat it and follow the decisions, and checks such a record for gaps. Use when you start an analysis, before you write the report, or when somebody asks how a result came about. It holds no data and does no calculation.",
+   "od:usedIn": [
+    "ANG-011"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/project-template"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/apa-results",
+   "@type": "od:Task",
+   "name": "apa-results",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How do I write my results so that readers can believe and repeat them?",
+   "description": "Helps to write a results section in APA style from printed output, one paragraph for each question, and to find sentences that say too much or leave something out. Also holds a form for saying what an AI did. Use when the analyses are done and their output is stored. Do not use it to choose an analysis, to calculate, or to write the discussion.",
+   "od:usedIn": [
+    "ANG-024"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/check-numbers"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/check-numbers",
+   "@type": "od:Task",
+   "name": "check-numbers",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Does every number in my report stand in the output?",
+   "description": "Finds every number of a results text in the printed output it should come from, and says which ones are not there or have the other sign. Use before you hand in a report, after any change to the text or the analysis, or when an AI wrote or corrected a sentence with numbers. Do not use it to decide whether an analysis was right, or for numbers written as words.",
+   "od:usedIn": [
+    "ANG-024",
+    "ANG-026"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/insight"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/choose-analysis",
+   "@type": "od:Task",
+   "name": "choose-analysis",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Which analysis answers my question?",
+   "description": "Finds the analysis that answers a research question, from four facts about the data (kind of outcome, number of groups, same people or different people, number of predictors), and the entry of the bank that runs it. Use when somebody has a question and data, or a plan for data, and does not know which analysis fits. It does not check whether the data meet the conditions of the analysis.",
+   "od:usedIn": [
+    "ANG-007"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/analysis-plan"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/data-plan",
+   "@type": "od:Task",
+   "name": "data-plan",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "What should my data file look like?",
+   "description": "Turns the words of a research question into columns of a data file and describes the file in a codebook that a person and an AI can read. Holds a variable table, a codebook form and a prompt that drafts a codebook and asks about everything it was not told. Use before data are collected, or when a file has columns that nobody has described. It does not clean data.",
+   "od:usedIn": [
+    "ANG-008"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/clean-data"
+     }
+    },
+    {
+     "od:task": {
+      "@id": "kits/make-fake-data"
+     },
+     "od:when": "the real data may not go into an AI"
+    }
+   ]
+  },
+  {
+   "@id": "kits/insight",
+   "@type": "od:Task",
+   "name": "insight",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "What do my results allow me to say?",
+   "description": "Helps to find out what results allow you to say. It sorts statements into result, interpretation, guess and wrong, asks an AI to argue for other explanations, and ends in three things you can say and one you can't. Use after the results are written and before the discussion, best with several results of one study together. Do not use it to choose an analysis or to find a story for results that are not clear.",
+   "od:usedIn": [
+    "ANG-025"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/project-template"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/request-frame",
+   "@type": "od:Task",
+   "name": "request-frame",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How do I ask an AI so that I can check the answer?",
+   "description": "A frame for asking an AI to carry out an analysis so that the answer can be checked, with a request that finds what was left open and three follow-up questions. Use before asking any AI to analyze data, whatever the method. Do not use it in place of an analysis entry; it holds no code.",
+   "od:usedIn": [
+    "ANG-006"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/choose-analysis"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/compare-answers",
+   "@type": "od:Task",
+   "name": "compare-answers",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Two answers differ. Where do they part?",
+   "description": "Compares the numbers of several answers to the same question with those of tested code, allowing for rounding, and lists what differs and where the first difference is. Use when two programs, two AIs or two runs of the same AI do not agree, or to check one answer against a known one. Do not use it to decide by majority which answer is right.",
+   "od:usedIn": [
+    "ANG-026"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/analysis-record"
+     }
+    }
+   ]
+  },
+  {
+   "@id": "kits/first-run",
+   "@type": "od:Task",
+   "name": "first-run",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Can I run code I did not write, and read what it prints?",
+   "description": "Finds the mean of one column of a data file and counts the empty cells, the shortest script of the code bank. Use when someone runs code for the first time, when a new computer or program has to be tried out, or when a script stops with an error and the cause has to be found. For comparing groups use another entry.",
+   "od:usedIn": [
+    "ANG-005"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/choose-analysis"
+     }
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "column",
+     "od:kind": "number",
+     "od:atLeast": 1
+    }
+   ]
+  },
+  {
+   "@id": "kits/make-fake-data",
+   "@type": "od:Task",
+   "name": "make-fake-data",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "How do I get help without giving my data away?",
+   "description": "Gets help with private data without giving the data away. One script counts how many people stand alone with their combination of values, the other makes a file with the same columns and invented rows. Use before giving an AI any file about people, when the file may not leave your computer, or to try out an analysis before the data arrive. Do not use the invented rows to answer a research question.",
+   "od:usedIn": [
+    "ANG-004",
+    "ANG-007"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/first-run"
+     }
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "columns others could know",
+     "od:kind": "group",
+     "od:atLeast": 1
+    }
+   ]
+  },
+  {
+   "@id": "kits/planted-errors",
+   "@type": "od:Task",
+   "name": "planted-errors",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Is my check any good?",
+   "description": "Hides eight known mistakes in a copy of a data file, so that you can find out which of them your check catches. Use it to test a cleaning script, a list of checks or an AI that is asked to look for mistakes, before you trust it with your own data. Do not use it to repair data, and never analyze the file it writes.",
+   "od:usedIn": [
+    "ANG-026"
+   ],
+   "od:next": [
+    {
+     "od:task": {
+      "@id": "kits/clean-data"
+     }
+    }
+   ],
+   "od:needs": [
+    {
+     "od:role": "outcome",
+     "od:kind": "number with gaps",
+     "od:atLeast": 1
+    },
+    {
+     "od:role": "group",
+     "od:kind": "group",
+     "od:atLeast": 1
+    }
+   ]
+  },
+  {
+   "@id": "kits/project-template",
+   "@type": "od:Task",
+   "name": "project-template",
+   "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://opensource.org/license/mit"
+   ],
+   "od:question": "Can someone else repeat my whole analysis?",
+   "description": "A folder for a whole analysis, with a form for its README, a final checklist and a table to judge the work, and a request that lets an AI try to repeat the analysis from the folder alone. Use when you start an analysis that others will read, or when you hand one over. Do not use it for data that must not leave their place, or in place of the analysis record.",
+   "od:usedIn": [
+    "ANG-027"
+   ]
+  },
+  {
+   "@id": "data/graph-reading",
+   "@type": "schema:Dataset",
+   "name": "graph-reading",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:fits": [
+    {
+     "@id": "kits/two-means"
+    },
+    {
+     "@id": "kits/paired-means"
+    },
+    {
+     "@id": "kits/one-way-anova"
+    },
+    {
+     "@id": "kits/two-way-anova"
+    },
+    {
+     "@id": "kits/repeated-measures"
+    },
+    {
+     "@id": "kits/rank-tests"
+    },
+    {
+     "@id": "kits/correlation"
+    },
+    {
+     "@id": "kits/regression"
+    },
+    {
+     "@id": "kits/multiple-regression"
+    },
+    {
+     "@id": "kits/logistic-regression"
+    },
+    {
+     "@id": "kits/two-proportions"
+    },
+    {
+     "@id": "kits/chi-square"
+    },
+    {
+     "@id": "kits/missing-values"
+    },
+    {
+     "@id": "kits/graphs"
+    },
+    {
+     "@id": "kits/first-run"
+    },
+    {
+     "@id": "kits/clean-data"
+    },
+    {
+     "@id": "kits/questionnaire"
+    },
+    {
+     "@id": "kits/planted-errors"
+    },
+    {
+     "@id": "kits/make-fake-data"
+    },
+    {
+     "@id": "kits/item-analysis"
+    },
+    {
+     "@id": "kits/code-text"
+    }
+   ]
+  },
+  {
+   "@id": "data/study-groups",
+   "@type": "schema:Dataset",
+   "name": "study-groups",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:fits": [
+    {
+     "@id": "kits/two-means"
+    },
+    {
+     "@id": "kits/paired-means"
+    },
+    {
+     "@id": "kits/one-way-anova"
+    },
+    {
+     "@id": "kits/two-way-anova"
+    },
+    {
+     "@id": "kits/rank-tests"
+    },
+    {
+     "@id": "kits/correlation"
+    },
+    {
+     "@id": "kits/regression"
+    },
+    {
+     "@id": "kits/multiple-regression"
+    },
+    {
+     "@id": "kits/logistic-regression"
+    },
+    {
+     "@id": "kits/two-proportions"
+    },
+    {
+     "@id": "kits/chi-square"
+    },
+    {
+     "@id": "kits/missing-values"
+    },
+    {
+     "@id": "kits/graphs"
+    },
+    {
+     "@id": "kits/first-run"
+    },
+    {
+     "@id": "kits/clean-data"
+    },
+    {
+     "@id": "kits/questionnaire"
+    },
+    {
+     "@id": "kits/planted-errors"
+    },
+    {
+     "@id": "kits/make-fake-data"
+    },
+    {
+     "@id": "kits/code-text"
+    }
+   ]
+  },
+  {
+   "@id": "examples/chi-square/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/chi-square"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/clean-data/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/clean-data"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/code-text/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/code-text"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/correlation/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/correlation"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/graphs/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/graphs"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/item-analysis/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/item-analysis"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/logistic-regression/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/logistic-regression"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/missing-values/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/missing-values"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/multiple-regression/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/multiple-regression"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/one-way-anova/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/one-way-anova"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/paired-means/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/paired-means"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/rank-tests/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/rank-tests"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/regression/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/regression"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/repeated-measures/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/repeated-measures"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/two-means/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/two-means"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/two-proportions/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/two-proportions"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/two-way-anova/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/two-way-anova"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/questionnaire/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/questionnaire"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/first-run/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/first-run"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/make-fake-data/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/make-fake-data"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "examples/planted-errors/graph-reading",
+   "@type": "od:Example",
+   "od:runs": {
+    "@id": "kits/planted-errors"
+   },
+   "prov:used": {
+    "@id": "data/graph-reading"
+   }
+  },
+  {
+   "@id": "data/after-school-activity",
+   "@type": "schema:Dataset",
+   "name": "after-school-activity",
+   "description": "Favorite after-school activity",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-015"
+   ]
+  },
+  {
+   "@id": "data/algebra-confidence-help",
+   "@type": "schema:Dataset",
+   "name": "algebra-confidence-help",
+   "description": "Do confidence and help add to what a school knows about its algebra students?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-007"
+   ]
+  },
+  {
+   "@id": "data/algebra-summer-course",
+   "@type": "schema:Dataset",
+   "name": "algebra-summer-course",
+   "description": "Who fails algebra, and does the summer course help?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-015"
+   ]
+  },
+  {
+   "@id": "data/alphabet-practice",
+   "@type": "schema:Dataset",
+   "name": "alphabet-practice",
+   "description": "How much practice pays off?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-020"
+   ]
+  },
+  {
+   "@id": "data/apprentices-supervised-practice",
+   "@type": "schema:Dataset",
+   "name": "apprentices-supervised-practice",
+   "description": "Supervised practice and the final examination in three regions",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-011"
+   ]
+  },
+  {
+   "@id": "data/books-vocabulary-districts",
+   "@type": "schema:Dataset",
+   "name": "books-vocabulary-districts",
+   "description": "Books and vocabulary in three districts",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-023"
+   ]
+  },
+  {
+   "@id": "data/class-climate",
+   "@type": "schema:Dataset",
+   "name": "class-climate",
+   "description": "How students see the climate in their class, in three districts",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-019"
+   ]
+  },
+  {
+   "@id": "data/club-choice",
+   "@type": "schema:Dataset",
+   "name": "club-choice",
+   "description": "Which club does a student choose?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-017"
+   ]
+  },
+  {
+   "@id": "data/clubs-and-jobs",
+   "@type": "schema:Dataset",
+   "name": "clubs-and-jobs",
+   "description": "Clubs and jobs",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-023"
+   ]
+  },
+  {
+   "@id": "data/comments-essay-revision",
+   "@type": "schema:Dataset",
+   "name": "comments-essay-revision",
+   "description": "How do written comments on drafts relate to the final essay?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-013"
+   ]
+  },
+  {
+   "@id": "data/doctoral-examination",
+   "@type": "schema:Dataset",
+   "name": "doctoral-examination",
+   "description": "What goes with the comprehensive examination in three schools of education",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-009"
+   ]
+  },
+  {
+   "@id": "data/exam-forecast",
+   "@type": "schema:Dataset",
+   "name": "exam-forecast",
+   "description": "How well can a final exam score be forecast in the fourth week?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-010"
+   ]
+  },
+  {
+   "@id": "data/exam-three-classes",
+   "@type": "schema:Dataset",
+   "name": "exam-three-classes",
+   "description": "One exam, three classes",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-002"
+   ]
+  },
+  {
+   "@id": "data/exercise-sleep-weeks",
+   "@type": "schema:Dataset",
+   "name": "exercise-sleep-weeks",
+   "description": "Exercise and sleep in three studies",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-016"
+   ]
+  },
+  {
+   "@id": "data/feedback-statistics-course",
+   "@type": "schema:Dataset",
+   "name": "feedback-statistics-course",
+   "description": "Three kinds of feedback in a statistics course at three universities",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-004"
+   ]
+  },
+  {
+   "@id": "data/fluency-comprehension",
+   "@type": "schema:Dataset",
+   "name": "fluency-comprehension",
+   "description": "Reading fluency and comprehension in three elementary schools",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-001"
+   ]
+  },
+  {
+   "@id": "data/help-center-reminders",
+   "@type": "schema:Dataset",
+   "name": "help-center-reminders",
+   "description": "Do reminders go with more visits to the help center?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-019"
+   ]
+  },
+  {
+   "@id": "data/homework-mathematics-regions",
+   "@type": "schema:Dataset",
+   "name": "homework-mathematics-regions",
+   "description": "Homework and mathematics in three regions",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-008"
+   ]
+  },
+  {
+   "@id": "data/homework-one-evening",
+   "@type": "schema:Dataset",
+   "name": "homework-one-evening",
+   "description": "Homework on one evening",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-003"
+   ]
+  },
+  {
+   "@id": "data/housing-study-place",
+   "@type": "schema:Dataset",
+   "name": "housing-study-place",
+   "description": "Where students live and where they study",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-016"
+   ]
+  },
+  {
+   "@id": "data/income-green-space-health",
+   "@type": "schema:Dataset",
+   "name": "income-green-space-health",
+   "description": "Income, green space and health in three cities",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-009"
+   ]
+  },
+  {
+   "@id": "data/ist-002-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-002-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-002"
+   ]
+  },
+  {
+   "@id": "data/ist-003-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-003-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-003"
+   ]
+  },
+  {
+   "@id": "data/ist-004-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-004-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-004"
+   ]
+  },
+  {
+   "@id": "data/ist-006-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-006-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-006"
+   ]
+  },
+  {
+   "@id": "data/ist-009-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-009-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-009"
+   ]
+  },
+  {
+   "@id": "data/ist-010-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-010-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-010"
+   ]
+  },
+  {
+   "@id": "data/ist-011-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-011-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-011"
+   ]
+  },
+  {
+   "@id": "data/ist-015-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-015-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-015"
+   ]
+  },
+  {
+   "@id": "data/ist-016-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-016-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-016"
+   ]
+  },
+  {
+   "@id": "data/ist-021-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-021-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-021"
+   ]
+  },
+  {
+   "@id": "data/ist-022-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-022-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-022"
+   ]
+  },
+  {
+   "@id": "data/ist-023-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-023-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-023"
+   ]
+  },
+  {
+   "@id": "data/learning-platform-grades",
+   "@type": "schema:Dataset",
+   "name": "learning-platform-grades",
+   "description": "Which activities on a learning platform forecast the course grade?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-011"
+   ]
+  },
+  {
+   "@id": "data/library-use-survey",
+   "@type": "schema:Dataset",
+   "name": "library-use-survey",
+   "description": "Did you use a public library last month?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-025"
+   ]
+  },
+  {
+   "@id": "data/library-visits-districts",
+   "@type": "schema:Dataset",
+   "name": "library-visits-districts",
+   "description": "Who visits the public library in three districts",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-018"
+   ]
+  },
+  {
+   "@id": "data/mathematics-practice-home",
+   "@type": "schema:Dataset",
+   "name": "mathematics-practice-home",
+   "description": "Does practice at home go with better mathematics scores?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-005"
+   ]
+  },
+  {
+   "@id": "data/mentoring-program",
+   "@type": "schema:Dataset",
+   "name": "mentoring-program",
+   "description": "A mentoring program in three districts",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-024"
+   ]
+  },
+  {
+   "@id": "data/mlm-001-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-001-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-001"
+   ]
+  },
+  {
+   "@id": "data/mlm-002-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-002-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-002"
+   ]
+  },
+  {
+   "@id": "data/mlm-003-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-003-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-003"
+   ]
+  },
+  {
+   "@id": "data/mlm-004-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-004-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-004"
+   ]
+  },
+  {
+   "@id": "data/mlm-005-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-005-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-005"
+   ]
+  },
+  {
+   "@id": "data/mlm-006-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-006-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-006"
+   ]
+  },
+  {
+   "@id": "data/mlm-007-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-007-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-007"
+   ]
+  },
+  {
+   "@id": "data/mlm-008-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-008-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-008"
+   ]
+  },
+  {
+   "@id": "data/mlm-009-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-009-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-009"
+   ]
+  },
+  {
+   "@id": "data/mlm-010-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-010-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-010"
+   ]
+  },
+  {
+   "@id": "data/mlm-011-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-011-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-011"
+   ]
+  },
+  {
+   "@id": "data/mlm-012-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-012-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-012"
+   ]
+  },
+  {
+   "@id": "data/mlm-013-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-013-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-013"
+   ]
+  },
+  {
+   "@id": "data/mlm-014-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-014-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-014"
+   ]
+  },
+  {
+   "@id": "data/mlm-015-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-015-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-015"
+   ]
+  },
+  {
+   "@id": "data/mlm-016-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-016-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-016"
+   ]
+  },
+  {
+   "@id": "data/mlm-017-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-017-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-017"
+   ]
+  },
+  {
+   "@id": "data/mlm-018-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-018-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-018"
+   ]
+  },
+  {
+   "@id": "data/mlm-019-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-019-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-019"
+   ]
+  },
+  {
+   "@id": "data/mlm-020-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-020-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-020"
+   ]
+  },
+  {
+   "@id": "data/mlm-021-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-021-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-021"
+   ]
+  },
+  {
+   "@id": "data/mlm-022-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-022-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-022"
+   ]
+  },
+  {
+   "@id": "data/mlm-023-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-023-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-023"
+   ]
+  },
+  {
+   "@id": "data/mlm-024-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-024-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-024"
+   ]
+  },
+  {
+   "@id": "data/mlm-025-examples",
+   "@type": "schema:Dataset",
+   "name": "mlm-025-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-025"
+   ]
+  },
+  {
+   "@id": "data/neighborhoods-schools",
+   "@type": "schema:Dataset",
+   "name": "neighborhoods-schools",
+   "description": "Neighborhoods and schools in three cities",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-013"
+   ]
+  },
+  {
+   "@id": "data/note-taking-pilot",
+   "@type": "schema:Dataset",
+   "name": "note-taking-pilot",
+   "description": "A workshop on taking notes: three pilot studies",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-012"
+   ]
+  },
+  {
+   "@id": "data/notes-words-drawings",
+   "@type": "schema:Dataset",
+   "name": "notes-words-drawings",
+   "description": "Taking notes in words or in drawings",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-027"
+   ]
+  },
+  {
+   "@id": "data/online-course-countries",
+   "@type": "schema:Dataset",
+   "name": "online-course-countries",
+   "description": "An online course in three countries",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-010"
+   ]
+  },
+  {
+   "@id": "data/oral-reading-growth",
+   "@type": "schema:Dataset",
+   "name": "oral-reading-growth",
+   "description": "Growth of oral reading in three districts",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-014"
+   ]
+  },
+  {
+   "@id": "data/oral-reading-summer",
+   "@type": "schema:Dataset",
+   "name": "oral-reading-summer",
+   "description": "Oral reading before and after a summer program",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-011"
+   ]
+  },
+  {
+   "@id": "data/patient-visit-ratings",
+   "@type": "schema:Dataset",
+   "name": "patient-visit-ratings",
+   "description": "Ratings of visits in three health networks",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-012"
+   ]
+  },
+  {
+   "@id": "data/phone-calls",
+   "@type": "schema:Dataset",
+   "name": "phone-calls",
+   "description": "Answered phone calls",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-024"
+   ]
+  },
+  {
+   "@id": "data/pleasure-reading-vocabulary",
+   "@type": "schema:Dataset",
+   "name": "pleasure-reading-vocabulary",
+   "description": "Reading for pleasure and vocabulary in three regions",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-025"
+   ]
+  },
+  {
+   "@id": "data/reading-club-outcomes",
+   "@type": "schema:Dataset",
+   "name": "reading-club-outcomes",
+   "description": "Do members of the reading club do better?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-018"
+   ]
+  },
+  {
+   "@id": "data/reading-club-scores",
+   "@type": "schema:Dataset",
+   "name": "reading-club-scores",
+   "description": "How much does an after-school reading club add to the reading score?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-014"
+   ]
+  },
+  {
+   "@id": "data/reading-districts",
+   "@type": "schema:Dataset",
+   "name": "reading-districts",
+   "description": "What goes with reading scores in three districts",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-005"
+   ]
+  },
+  {
+   "@id": "data/reading-growth-schools",
+   "@type": "schema:Dataset",
+   "name": "reading-growth-schools",
+   "description": "What goes with reading growth in the elementary schools of three states?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-006"
+   ]
+  },
+  {
+   "@id": "data/reading-paper-tablet",
+   "@type": "schema:Dataset",
+   "name": "reading-paper-tablet",
+   "description": "Reading on paper or on a tablet",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-010"
+   ]
+  },
+  {
+   "@id": "data/reading-program-schools",
+   "@type": "schema:Dataset",
+   "name": "reading-program-schools",
+   "description": "A reading program in three schools",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-021"
+   ]
+  },
+  {
+   "@id": "data/reading-study-countries",
+   "@type": "schema:Dataset",
+   "name": "reading-study-countries",
+   "description": "A reading study in three countries",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-023"
+   ]
+  },
+  {
+   "@id": "data/reading-tutoring-districts",
+   "@type": "schema:Dataset",
+   "name": "reading-tutoring-districts",
+   "description": "Reading tutoring in three districts",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-021"
+   ]
+  },
+  {
+   "@id": "data/reading-tutors",
+   "@type": "schema:Dataset",
+   "name": "reading-tutors",
+   "description": "How much reading tutors differ, in three schools",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-021"
+   ]
+  },
+  {
+   "@id": "data/reading-with-sound",
+   "@type": "schema:Dataset",
+   "name": "reading-with-sound",
+   "description": "Reading with sound in the room",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-013"
+   ]
+  },
+  {
+   "@id": "data/reg-001-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-001-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-001"
+   ]
+  },
+  {
+   "@id": "data/reg-002-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-002-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-002"
+   ]
+  },
+  {
+   "@id": "data/reg-003-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-003-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-003"
+   ]
+  },
+  {
+   "@id": "data/reg-004-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-004-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-004"
+   ]
+  },
+  {
+   "@id": "data/reg-005-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-005-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-005"
+   ]
+  },
+  {
+   "@id": "data/reg-006-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-006-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-006"
+   ]
+  },
+  {
+   "@id": "data/reg-007-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-007-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-007"
+   ]
+  },
+  {
+   "@id": "data/reg-008-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-008-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-008"
+   ]
+  },
+  {
+   "@id": "data/reg-009-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-009-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-009"
+   ]
+  },
+  {
+   "@id": "data/reg-010-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-010-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-010"
+   ]
+  },
+  {
+   "@id": "data/reg-011-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-011-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-011"
+   ]
+  },
+  {
+   "@id": "data/reg-012-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-012-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-012"
+   ]
+  },
+  {
+   "@id": "data/reg-013-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-013-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-013"
+   ]
+  },
+  {
+   "@id": "data/reg-014-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-014-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-014"
+   ]
+  },
+  {
+   "@id": "data/reg-015-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-015-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-015"
+   ]
+  },
+  {
+   "@id": "data/reg-016-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-016-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-016"
+   ]
+  },
+  {
+   "@id": "data/reg-017-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-017-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-017"
+   ]
+  },
+  {
+   "@id": "data/reg-018-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-018-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-018"
+   ]
+  },
+  {
+   "@id": "data/reg-019-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-019-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-019"
+   ]
+  },
+  {
+   "@id": "data/reg-020-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-020-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-020"
+   ]
+  },
+  {
+   "@id": "data/reg-021-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-021-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-021"
+   ]
+  },
+  {
+   "@id": "data/reg-022-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-022-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-022"
+   ]
+  },
+  {
+   "@id": "data/reg-023-examples",
+   "@type": "schema:Dataset",
+   "name": "reg-023-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-023"
+   ]
+  },
+  {
+   "@id": "data/science-districts",
+   "@type": "schema:Dataset",
+   "name": "science-districts",
+   "description": "What goes with science scores in three districts",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-003"
+   ]
+  },
+  {
+   "@id": "data/science-regions",
+   "@type": "schema:Dataset",
+   "name": "science-regions",
+   "description": "What goes with science scores in three regions",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-001"
+   ]
+  },
+  {
+   "@id": "data/science-test-fairness",
+   "@type": "schema:Dataset",
+   "name": "science-test-fairness",
+   "description": "Is a science test fair to students who speak another language at home?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-020"
+   ]
+  },
+  {
+   "@id": "data/sleep-hours",
+   "@type": "schema:Dataset",
+   "name": "sleep-hours",
+   "description": "Hours of sleep",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-009"
+   ]
+  },
+  {
+   "@id": "data/state-exam-passing",
+   "@type": "schema:Dataset",
+   "name": "state-exam-passing",
+   "description": "Who passes the state exam in three states",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-017"
+   ]
+  },
+  {
+   "@id": "data/study-hours-exam",
+   "@type": "schema:Dataset",
+   "name": "study-hours-exam",
+   "description": "Hours of study and the exam",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-017"
+   ]
+  },
+  {
+   "@id": "data/teacher-questionnaire",
+   "@type": "schema:Dataset",
+   "name": "teacher-questionnaire",
+   "description": "A questionnaire for teachers in three districts",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-022"
+   ]
+  },
+  {
+   "@id": "data/teacher-satisfaction",
+   "@type": "schema:Dataset",
+   "name": "teacher-satisfaction",
+   "description": "How satisfied teachers are in three states",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-004"
+   ]
+  },
+  {
+   "@id": "data/test-anxiety-exam",
+   "@type": "schema:Dataset",
+   "name": "test-anxiety-exam",
+   "description": "Test anxiety and exam scores",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-006"
+   ]
+  },
+  {
+   "@id": "data/test-morning-evening",
+   "@type": "schema:Dataset",
+   "name": "test-morning-evening",
+   "description": "A morning and an evening section",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-004"
+   ]
+  },
+  {
+   "@id": "data/test-norms",
+   "@type": "schema:Dataset",
+   "name": "test-norms",
+   "description": "Norm samples of three tests",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-005"
+   ]
+  },
+  {
+   "@id": "data/training-customer-ratings",
+   "@type": "schema:Dataset",
+   "name": "training-customer-ratings",
+   "description": "Training and customer ratings in three companies",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-007"
+   ]
+  },
+  {
+   "@id": "data/tutoring-invitations",
+   "@type": "schema:Dataset",
+   "name": "tutoring-invitations",
+   "description": "Two ways to invite students to tutoring",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-026"
+   ]
+  },
+  {
+   "@id": "data/typing-speed",
+   "@type": "schema:Dataset",
+   "name": "typing-speed",
+   "description": "Typing speed in two classes",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-022"
+   ]
+  },
+  {
+   "@id": "data/vocabulary-cities",
+   "@type": "schema:Dataset",
+   "name": "vocabulary-cities",
+   "description": "What goes with vocabulary scores in three cities",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-002"
+   ]
+  },
+  {
+   "@id": "data/vocabulary-independent-reading",
+   "@type": "schema:Dataset",
+   "name": "vocabulary-independent-reading",
+   "description": "How much vocabulary growth goes with independent reading?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-008"
+   ]
+  },
+  {
+   "@id": "data/walking-after-surgery",
+   "@type": "schema:Dataset",
+   "name": "walking-after-surgery",
+   "description": "Walking after a knee operation in three clinics",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-015"
+   ]
+  },
+  {
+   "@id": "data/worked-examples-exam",
+   "@type": "schema:Dataset",
+   "name": "worked-examples-exam",
+   "description": "Do guided worked examples go with better exam scores, and for whom?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-012"
+   ]
+  },
+  {
+   "@id": "data/writing-center-essay",
+   "@type": "schema:Dataset",
+   "name": "writing-center-essay",
+   "description": "The writing center and the final essay at three colleges",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-002"
+   ]
+  },
+  {
+   "@id": "data/writing-coaching-county",
+   "@type": "schema:Dataset",
+   "name": "writing-coaching-county",
+   "description": "What goes with writing scores in a county",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-003"
+   ]
+  },
+  {
+   "@id": "data/writing-school-networks",
+   "@type": "schema:Dataset",
+   "name": "writing-school-networks",
+   "description": "What goes with writing scores in three school networks",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-006"
+   ]
+  },
+  {
+   "@id": "data/writing-test-pilot",
+   "@type": "schema:Dataset",
+   "name": "writing-test-pilot",
+   "description": "Pilot studies of a writing test in three districts",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "MLM-022"
+   ]
+  },
+  {
+   "@id": "data/writing-workshop-essays",
+   "@type": "schema:Dataset",
+   "name": "writing-workshop-essays",
+   "description": "Does the writing workshop go with better essays?",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "REG-016"
+   ]
+  }
+ ]
+}

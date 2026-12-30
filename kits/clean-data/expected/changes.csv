@@ -1,0 +1,23 @@
+line,id,column,old,problem,new,reason
+11,S178,practice_minutes,41 min,text in a number column,41,unit typed with the number
+17,S169,method,feedbak,name not in the rules,feedback,typing error
+58,S020,method,feedbak,name not in the rules,feedback,typing error
+91,S138,pretest,-8,below the lowest value,8,test sheet scored again: 8
+92,S006,c1,7,above the highest value,,no such answer; the form has none here
+94,S212,method,Feedback,name not in the rules,feedback,capital letter
+109,S028,method,Practice,name not in the rules,practice,capital letter
+110,S050,posttest,91,above the highest value,19,test sheet scored again: 19
+119,S181,followup,N/A,text in a number column,,absent; an empty cell means missing
+120,S052,practice_minutes,55 min,text in a number column,55,unit typed with the number
+135,S122,practice_minutes,142 min,text in a number column,142,unit typed with the number
+138,S066,method,usual ,name not in the rules,usual,space after the name
+161,S219,method,usual ,name not in the rules,usual,space after the name
+164,S019,method,Practice,name not in the rules,practice,capital letter
+181,S234,practice_minutes,999,above the highest value,,999 was typed for no answer
+202,S098,followup,N/A,text in a number column,,absent; an empty cell means missing
+205,S001,grade,100,above the highest value,10,one 0 too many; grades are 9 to 11
+206,S040,(row),a copy,id seen before,remove,same form typed in twice
+211,S153,method,Feedback,name not in the rules,feedback,capital letter
+213,S103,(row),a copy,id seen before,remove,same form typed in twice
+216,S092,practice_minutes,999,above the highest value,,999 was typed for no answer
+236,S159,followup,N/A,text in a number column,,absent; an empty cell means missing

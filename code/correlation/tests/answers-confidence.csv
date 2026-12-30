@@ -1,0 +1,17 @@
+label,value
+first,confidence
+second,posttest
+rows in the file,240
+rows left out,16
+n,224
+first smallest,1
+first largest,5
+second smallest,2
+second largest,20
+r,0.470659
+95% lower,0.361904
+95% upper,0.566774
+t,7.94802
+df,222
+p,9.4948e-14
+Spearman rho,0.457493

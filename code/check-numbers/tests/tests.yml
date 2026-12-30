@@ -1,0 +1,18 @@
+- case: a report on the example of two-means, with three planted mistakes
+  files: [code/check-numbers/tests/files/report.txt, code/check-numbers/tests/files/output.txt]
+  answers: answers.csv
+- case: two output files, a thousands comma, a percentage, no zero before the point, a typeset minus sign
+  files: [code/check-numbers/tests/files/second-report.txt, code/check-numbers/tests/files/output.txt, code/check-numbers/tests/files/second-output.txt]
+  settings: {report: second-report.txt, outputs: [output.txt, second-output.txt]}
+  answers: answers-second.csv
+- case: a file that is not there
+  files: [code/check-numbers/tests/files/report.txt]
+  stops: "A file in the settings is not there: output.txt"
+- case: an output without results
+  files: [code/check-numbers/tests/files/report.txt, code/check-numbers/tests/files/no-result.txt]
+  settings: {outputs: [no-result.txt]}
+  stops: The output has no line that ends with a label, a colon and a number.
+- case: a report without numbers
+  files: [code/check-numbers/tests/files/no-number.txt, code/check-numbers/tests/files/output.txt]
+  settings: {report: no-number.txt}
+  stops: The report has no number to check.

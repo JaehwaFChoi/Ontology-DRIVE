@@ -1,0 +1,33 @@
+task,role,kind,at_least,levels_from,levels_to,note
+two-means,outcome,number,1,,,
+two-means,group,group,1,2,,two groups are chosen in the settings
+paired-means,scores,same scale,2,,,
+one-way-anova,outcome,number,1,,,
+one-way-anova,group,group,1,3,,
+two-way-anova,outcome,number,1,,,
+two-way-anova,groups,group,2,2,,
+repeated-measures,scores,same scale,3,,,
+rank-tests,outcome,number or rating,1,,,
+rank-tests,group,group,1,2,,or two scores of the same people
+correlation,columns,number,2,,,
+regression,columns,number,2,,,
+multiple-regression,outcome and predictor,number,2,,,
+multiple-regression,group,group,1,2,,
+logistic-regression,outcome,yes or no,1,,,
+logistic-regression,group,group,1,2,,
+two-proportions,answer,yes or no,1,,,
+two-proportions,group,group,1,2,,two groups are chosen in the settings
+chi-square,two columns,group or yes or no,2,2,,
+missing-values,outcome with gaps,number with gaps,1,,,
+missing-values,group,group,1,2,,
+missing-values,known for all,number,2,,,the outcome is one of the two
+graphs,outcome,number,1,,,
+graphs,group,group,1,2,,
+first-run,column,number,1,,,
+clean-data,id,id,1,,,
+questionnaire,statements,statement,3,,,
+item-analysis,chosen options,test item,2,,,and a key
+code-text,answers,text,1,,,
+planted-errors,outcome,number with gaps,1,,,
+planted-errors,group,group,1,2,,
+make-fake-data,columns others could know,group,1,1,,only for counting who is alone

@@ -1,0 +1,27 @@
+- case: the example, eight statements about confidence in reading graphs
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: four people and three items that can be checked by hand, one answer missing
+  files: [code/questionnaire/tests/files/tiny.csv]
+  settings: {file: tiny.csv, items: [a, b, c], turned: [c], needed: 2}
+  answers: answers-tiny.csv
+- case: an item that is not in the file
+  files: [code/questionnaire/tests/files/tiny.csv]
+  settings: {file: tiny.csv}
+  stops: An item in the settings is not in the file.
+- case: a turned item that is not an item
+  files: [data/graph-reading/study.csv]
+  settings: {turned: [c9]}
+  stops: A turned item is not in the list of items.
+- case: an answer of 55 instead of 5
+  files: [code/questionnaire/tests/files/outside.csv]
+  settings: {file: outside.csv, items: [a, b, c], turned: [c], needed: 2}
+  stops: An answer lies outside of the scale.
+- case: the words of the answer instead of its number
+  files: [code/questionnaire/tests/files/text.csv]
+  settings: {file: text.csv, items: [a, b, c], turned: [c], needed: 2}
+  stops: An item holds text. Store answers as numbers.
+- case: the same person twice
+  files: [code/questionnaire/tests/files/repeated.csv]
+  settings: {file: repeated.csv, items: [a, b, c], turned: [c], needed: 2}
+  stops: An id appears twice.

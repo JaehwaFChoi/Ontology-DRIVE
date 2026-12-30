@@ -1,0 +1,99 @@
+label,value
+rows in the file,"1, 2, 3, 4, 5"
+columns in the file,"feedback, practice, usual"
+row 1,1
+row 2,2
+row 3,3
+row 4,4
+row 5,5
+column 1,usual
+column 2,practice
+column 3,feedback
+n,218
+left out,22
+count r1 c1,12
+percent of row r1 c1,54.5455
+expected r1 c1,7.26606
+adjusted residual r1 c1,2.26322
+count r1 c2,3
+percent of row r1 c2,13.6364
+expected r1 c2,7.36697
+adjusted residual r1 c2,-2.08056
+count r1 c3,7
+percent of row r1 c3,31.8182
+expected r1 c3,7.36697
+adjusted residual r1 c3,-0.174837
+count r2 c1,22
+percent of row r2 c1,53.6585
+expected r2 c1,13.5413
+adjusted residual r2 c1,3.11722
+count r2 c2,9
+percent of row r2 c2,21.9512
+expected r2 c2,13.7294
+adjusted residual r2 c2,-1.73685
+count r2 c3,10
+percent of row r2 c3,24.3902
+expected r2 c3,13.7294
+adjusted residual r2 c3,-1.3696
+count r3 c1,19
+percent of row r3 c1,23.1707
+expected r3 c1,27.0826
+adjusted residual r3 c1,-2.40279
+count r3 c2,36
+percent of row r3 c2,43.9024
+expected r3 c2,27.4587
+adjusted residual r3 c2,2.53038
+count r3 c3,27
+percent of row r3 c3,32.9268
+expected r3 c3,27.4587
+adjusted residual r3 c3,-0.135896
+count r4 c1,17
+percent of row r4 c1,33.3333
+expected r4 c1,16.844
+adjusted residual r4 c1,0.0530544
+count r4 c2,17
+percent of row r4 c2,33.3333
+expected r4 c2,17.078
+adjusted residual r4 c2,-0.0264356
+count r4 c3,17
+percent of row r4 c3,33.3333
+expected r4 c3,17.078
+adjusted residual r4 c3,-0.0264356
+count r5 c1,2
+percent of row r5 c1,9.09091
+expected r5 c1,7.26606
+adjusted residual r5 c1,-2.51761
+count r5 c2,8
+percent of row r5 c2,36.3636
+expected r5 c2,7.36697
+adjusted residual r5 c2,0.301594
+count r5 c3,12
+percent of row r5 c3,54.5455
+expected r5 c3,7.36697
+adjusted residual r5 c3,2.20732
+smallest expected count,7.26606
+expected counts under 5,0
+chi-square,25.4806
+df,8
+p,0.00128817
+Cramer's V,0.241747
+chi-square (rows 1 and 2),0.814513
+Bonferroni p (rows 1 and 2),1
+chi-square (rows 1 and 3),9.97219
+Bonferroni p (rows 1 and 3),0.068323
+chi-square (rows 1 and 4),3.9281
+Bonferroni p (rows 1 and 4),1
+chi-square (rows 1 and 5),10.7314
+Bonferroni p (rows 1 and 5),0.0467425
+chi-square (rows 2 and 3),11.8841
+Bonferroni p (rows 2 and 3),0.0262662
+chi-square (rows 2 and 4),3.87622
+Bonferroni p (rows 2 and 4),1
+chi-square (rows 2 and 5),12.2955
+Bonferroni p (rows 2 and 5),0.021383
+chi-square (rows 3 and 4),2.08275
+Bonferroni p (rows 3 and 4),1
+chi-square (rows 3 and 5),4.09787
+Bonferroni p (rows 3 and 5),1
+chi-square (rows 4 and 5),5.25256
+Bonferroni p (rows 4 and 5),0.72347

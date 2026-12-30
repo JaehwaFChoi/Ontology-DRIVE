@@ -1,0 +1,15 @@
+cell,fill,what,formula,label
+Scored!B2,Scored!B2:U225,1 if the answer equals the key and 0 if not,"=IF(Answers!D242 = INDEX(Items!$J$2:$J$21, COLUMN() - 1), 1, 0)",
+Scored!V2,Scored!V2:V225,Score,=SUM(B2:U2),
+Scored!Y1,,Number of students,=COUNT(V2:V225),students
+Scored!Y2,,Mean score,=AVERAGE(V2:V225),mean score
+Scored!Y3,,Standard deviation of the scores,=STDEV.S(V2:V225),sd of scores
+Scored!Y4,,Lowest score in the high group,"=LARGE(V2:V225, ROUND(0.27 * Y1, 0))",
+Scored!Y5,,Highest score in the low group,"=SMALL(V2:V225, ROUND(0.27 * Y1, 0))",
+Scored!B227,Scored!B227:U227,Difficulty,=AVERAGE(B2:B225),difficulty 1
+Scored!B228,Scored!B228:U228,Discrimination,"=AVERAGEIF($V$2:$V$225, "">="" & $Y$4, B2:B225) - AVERAGEIF($V$2:$V$225, ""<="" & $Y$5, B2:B225)",discrimination 1
+Scored!B229,Scored!B229:U229,Rest correlation,"=ARRAYFORMULA(CORREL(B2:B225, $V$2:$V$225 - B2:B225))",rest correlation 1
+Scored!B230,Scored!B230:U230,Variance of the item,=VAR.S(B2:B225),
+Scored!Y6,,Alpha,=20 / 19 * (1 - SUM(B230:U230) / VAR.S(V2:V225)),alpha
+Scored!Y7,,Standard error of measurement,=Y3 * SQRT(1 - Y6),standard error of measurement
+Scored!B232,Scored!B232:U232,Share that chose A,"=COUNTIF(Answers!D242:D465, ""A"") / $Y$1",

@@ -1,0 +1,19 @@
+cell,fill,what,formula,label
+Study!T2,,"Passed, first group","=COUNTIFS(B2:B241, ""usual"", H2:H241, ""yes"")",count 1
+Study!T3,,"Passed, second group","=COUNTIFS(B2:B241, ""feedback"", H2:H241, ""yes"")",count 2
+Study!T4,,Number in the first group,"=T2 + COUNTIFS(B2:B241, ""usual"", H2:H241, ""no"")",n 1
+Study!T5,,Number in the second group,"=T3 + COUNTIFS(B2:B241, ""feedback"", H2:H241, ""no"")",n 2
+Study!T6,,First proportion,=T2 / T4,proportion 1
+Study!T7,,Second proportion,=T3 / T5,proportion 2
+Study!T8,,Difference,=T7 - T6,difference (2 - 1)
+Study!T9,,Standard error for the interval,=SQRT(T6*(1 - T6)/T4 + T7*(1 - T7)/T5),
+Study!T10,,"95% interval, lower end",=T8 - NORM.S.INV(0.975) * T9,95% lower
+Study!T11,,"95% interval, upper end",=T8 + NORM.S.INV(0.975) * T9,95% upper
+Study!T12,,Proportion of both groups together,=(T2 + T3) / (T4 + T5),
+Study!T13,,Standard error for the test,=SQRT(T12*(1 - T12)*(1/T4 + 1/T5)),
+Study!T14,,z,=T8 / T13,z
+Study!T15,,p,"=2 * (1 - NORM.S.DIST(ABS(T14), TRUE))",p
+Study!T16,,z squared,=T14^2,z squared
+Study!T17,,z squared with the continuity correction,"=(MAX(0, ABS(T8) - (1/T4 + 1/T5)/2) / T13)^2",corrected z squared
+Study!T18,,p with the continuity correction,"=CHISQ.DIST.RT(T17, 1)",corrected p
+Study!T19,,Ratio of the proportions,=T7 / T6,ratio (2 / 1)

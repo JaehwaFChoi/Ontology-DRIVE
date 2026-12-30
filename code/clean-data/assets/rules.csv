@@ -1,0 +1,16 @@
+column,kind,low,high,allowed
+id,id,,,
+method,name,,,usual|practice|feedback
+grade,number,9,11,
+practice_minutes,number,0,300,
+pretest,number,0,20,
+posttest,number,0,20,
+followup,number,0,20,
+c1,number,1,5,
+c2,number,1,5,
+c3,number,1,5,
+c4,number,1,5,
+c5,number,1,5,
+c6,number,1,5,
+c7,number,1,5,
+c8,number,1,5,

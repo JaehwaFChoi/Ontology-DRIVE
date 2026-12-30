@@ -1,0 +1,11 @@
+label,value
+rows,242
+different ids,240
+rows with an id seen before,2
+rows that are full copies,2
+name not in the rules,8
+text in a number column,6
+below the lowest value,1
+above the highest value,5
+empty cells,223
+lines in the list of problems,22

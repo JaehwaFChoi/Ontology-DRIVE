@@ -1,0 +1,18 @@
+task,assumption,where to look,if it fails
+two-means,Each person is in one group and appears once,design,paired-means
+two-means,No few extreme values decide the means,graphs,rank-tests
+two-means,"Equal spreads are not assumed; the pooled test beside it does assume them",Levene p,
+paired-means,Both scores are on the same scale,design,
+one-way-anova,Similar spreads in all groups,Levene p,
+one-way-anova,Each person appears once,design,repeated-measures
+two-way-anova,Every combination of groups has people in it,n a1 b1,one-way-anova
+repeated-measures,Similar spreads of the changes between occasions,Greenhouse-Geisser epsilon,
+correlation,The points lie around a straight line,Spearman rho,
+regression,The points lie around a straight line,residuals.png,
+regression,No single person decides the slope,slope without it,
+multiple-regression,The slopes are the same in all groups,p for different slopes,
+multiple-regression,Predictors do not say the same thing twice,VIF of pretest,
+logistic-regression,About ten of the rarer outcome for each predictor,rarer outcome for each predictor,
+two-proportions,Counts are not too small,smallest count,
+chi-square,At least 5 expected in most cells,smallest expected count,
+chi-square,Each person is counted once,design,

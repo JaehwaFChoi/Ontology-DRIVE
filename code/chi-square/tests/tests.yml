@@ -1,0 +1,23 @@
+- case: the example, three ways of teaching and the pass mark
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: a table of 10, 10, 15 and 5, checked by hand (chi-square is 2.67), and one missing
+  files: [code/chi-square/tests/files/tiny.csv]
+  settings: {file: tiny.csv, rows: program, order_rows: "online, campus", columns: choice}
+  answers: answers-tiny.csv
+- case: a category written as a number, five by three
+  files: [data/graph-reading/study.csv]
+  settings: {rows: c1, order_rows: "1, 2, 3, 4, 5", columns: method, order_columns: "usual, practice, feedback"}
+  answers: answers-small-counts.csv
+- case: a category that is spelled in another way
+  files: [data/graph-reading/study.csv]
+  settings: {order_columns: "Yes, No"}
+  stops: The categories in the file differ from order.
+- case: a column that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {columns: result}
+  stops: A column in the settings is not in the file.
+- case: a person who is counted twice
+  files: [code/chi-square/tests/files/twice.csv]
+  settings: {file: twice.csv, rows: program, order_rows: "online, campus", columns: choice}
+  stops: An id appears twice.

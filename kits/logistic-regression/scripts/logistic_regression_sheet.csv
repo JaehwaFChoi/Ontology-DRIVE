@@ -1,0 +1,9 @@
+cell,fill,what,formula,label
+Check!B2,,b 0 (copy it from the output),=-4.57307,b 0
+Check!B3,,b of the student's group (0 for the reference group),=2.01402,b 1
+Check!B4,,b of the pretest,=0.39081,b 3
+Check!B5,,The student's pretest,=12,"predict at, pretest"
+Check!B6,,Log-odds,=B2 + B3 + B4 * B5,
+Check!B7,,Odds,=EXP(B6),
+Check!B8,,Probability,=B7 / (1 + B7),predicted probability of feedback
+Check!B9,,Odds ratio of the pretest,=EXP(B4),odds ratio 3

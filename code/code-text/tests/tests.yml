@@ -1,0 +1,48 @@
+- case: the example, all answers with the codes of one AI run
+  script: code_text
+  files: [data/graph-reading/written_answers.csv, code/code-text/tests/files/ai_codes.csv, code/code-text/assets/codebook.csv]
+  answers: answers.csv
+- case: five people that can be checked by hand
+  script: code_text
+  files: [code/code-text/tests/files/tiny-answers.csv, code/code-text/tests/files/tiny-codes.csv, code/code-text/assets/codebook.csv]
+  settings: {answers_file: tiny-answers.csv, codes_file: tiny-codes.csv}
+  answers: answers-tiny.csv
+- case: an answer that was left out
+  script: code_text
+  files: [code/code-text/tests/files/tiny-answers.csv, code/code-text/tests/files/left-out.csv, code/code-text/assets/codebook.csv]
+  settings: {answers_file: tiny-answers.csv, codes_file: left-out.csv}
+  stops: "Answers without a code: 3"
+- case: a code where nothing was written
+  script: code_text
+  files: [code/code-text/tests/files/tiny-answers.csv, code/code-text/tests/files/no-answer.csv, code/code-text/assets/codebook.csv]
+  settings: {answers_file: tiny-answers.csv, codes_file: no-answer.csv}
+  stops: "Codes without an answer: 2"
+- case: a code that is not in the codebook, and one in capitals
+  script: code_text
+  files: [code/code-text/tests/files/tiny-answers.csv, code/code-text/tests/files/new-code.csv, code/code-text/assets/codebook.csv]
+  settings: {answers_file: tiny-answers.csv, codes_file: new-code.csv}
+  stops: "Not a code of the codebook: Calculation, crowded"
+- case: the same code twice for one answer
+  script: code_text
+  files: [code/code-text/tests/files/tiny-answers.csv, code/code-text/tests/files/same-twice.csv, code/code-text/assets/codebook.csv]
+  settings: {answers_file: tiny-answers.csv, codes_file: same-twice.csv}
+  stops: "An answer has the same code twice."
+- case: an answer in two rows
+  script: code_text
+  files: [code/code-text/tests/files/tiny-answers.csv, code/code-text/tests/files/repeated.csv, code/code-text/assets/codebook.csv]
+  settings: {answers_file: tiny-answers.csv, codes_file: repeated.csv}
+  stops: "An id appears twice in the codes."
+- case: the sample to read first
+  script: take_sample
+  files: [data/graph-reading/written_answers.csv]
+  answers: answers-sample.csv
+- case: a start that is larger than the step
+  script: take_sample
+  files: [data/graph-reading/written_answers.csv]
+  settings: {start: 6}
+  stops: start must be from 1 to step.
+- case: a step that leaves one answer
+  script: take_sample
+  files: [data/graph-reading/written_answers.csv]
+  settings: {step: 200}
+  stops: The sample has fewer than 2 answers.

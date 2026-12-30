@@ -1,0 +1,10 @@
+relation,from,to,meaning,table,standard
+needs,task,column kind,"the columns a file must have before the code can run",needs.csv,own
+fits,data,task,"the data set has the columns that the task needs",computed,own
+shown on,example,data,"this example was run on this data set",computed,prov:used
+runs,example,code,"this example is a stored run of this code",computed,prov:used
+assumes,task,assumption,"what must be true for the result to mean what it says",assumptions.csv,own
+instead,task,task,"use the other task in the case given",links.csv,own
+next,task,task,"what usually comes after",links.csv,own
+used in,task,book chapter,"the chapter that teaches it",computed,schema:citation (inverse)
+same as,task,outside term,"the same idea in a public vocabulary",terms.csv,skos:closeMatch

@@ -1,0 +1,6 @@
+cell,fill,what,formula,label
+Size!B7,,Difference in standard deviations,=ABS(B1) / B2,difference in standard deviations
+Size!B8,,"People per group, quick formula","=ROUNDUP(ROUND(2 * ((NORM.S.INV(1 - B3/2) + NORM.S.INV(B4)) / B7)^2 + NORM.S.INV(1 - B3/2)^2 / 4, 6), 0)","n per group, quick formula"
+Size!B9,,Half-width of the 95% interval,"=T.INV.2T(B3, 2*B8 - 2) * B2 * SQRT(2 / B8)",half-width of the interval
+Size!B10,,To invite per group,"=ROUNDUP(ROUND(B8 / (1 - B5), 6), 0)",to invite per group
+Size!B11,,To invite in all,=2 * B10,to invite in all

@@ -1,0 +1,15 @@
+id,column,clean,raw,how_to_find
+P177,group,in_person,in person,list the names of the groups
+P009,group,in_person,in person,list the names of the groups
+P207,group,in_person,in person,list the names of the groups
+P077,group,online,Online,list the names of the groups
+P202,group,online,Online,list the names of the groups
+P051,housing,campus,campus ,list the names; a space at the end
+P168,housing,campus,campus ,list the names; a space at the end
+P081,sleep_week1,7.5,75,more than 24 hours; the decimal point is lost
+P129,study_hours,12,12 h,text in a column of numbers
+P020,study_hours,13,13 h,text in a column of numbers
+P114,final_exam,,999,above 100; a code for a missing value
+P156,final_exam,,999,above 100; a code for a missing value
+P072,final_exam,,999,above 100; a code for a missing value
+P179,(row),once,twice,count the ids

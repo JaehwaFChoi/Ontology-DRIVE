@@ -1,0 +1,9 @@
+cell,fill,what,formula,label
+Codes!F2,F2:F9,Answers with this code from the first (column E holds the codes),"=COUNTIFS(B$2:B$61, E2, C$2:C$61, ""<>"")",
+Codes!G2,G2:G9,Answers with this code from the second,"=COUNTIFS(C$2:C$61, E2, B$2:B$61, ""<>"")",
+Codes!H2,H2:H9,Answers with this code from both,"=COUNTIFS(B$2:B$61, E2, C$2:C$61, E2)",
+Codes!K2,,Answers with both codes,=SUM(F2:F9),answers with both codes
+Codes!K3,,Answers with the same code,=SUM(H2:H9),answers with the same code
+Codes!K4,,Agreement,=K3 / K2,agreement
+Codes!K5,,Agreement by chance,"=SUMPRODUCT(F2:F9, G2:G9) / K2^2",agreement by chance
+Codes!K6,,Kappa,=(K4 - K5) / (1 - K5),kappa

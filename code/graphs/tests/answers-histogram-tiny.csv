@@ -1,0 +1,17 @@
+label,value
+each bar begins at,"0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30"
+group 1,usual
+n 1,9
+people in each bar 1,"1, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1"
+mean 1,7.33333
+median 1,5
+group 2,practice
+n 2,7
+people in each bar 2,"0, 0, 4, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0"
+mean 2,5.28571
+median 2,5
+group 3,feedback
+n 3,3
+people in each bar 3,"0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0"
+mean 3,5.33333
+median 3,5

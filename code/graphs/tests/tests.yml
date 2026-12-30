@@ -1,0 +1,101 @@
+- case: "box_plot: the example, three ways of teaching"
+  script: box_plot
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: "box_plot: a small file with one far value"
+  script: box_plot
+  files: [code/graphs/tests/files/tiny.csv]
+  settings: {file: tiny.csv}
+  answers: answers-box_plot-tiny.csv
+- case: "box_plot: a group with too few people"
+  script: box_plot
+  files: [code/graphs/tests/files/few.csv]
+  settings: {file: few.csv}
+  stops: Each group needs at least t
+- case: "box_plot: text in a column of numbers"
+  script: box_plot
+  files: [code/graphs/tests/files/text.csv]
+  settings: {file: text.csv}
+  stops: column holds text. Clean it first.
+- case: "box_plot: a group name written another way"
+  script: box_plot
+  files: [code/graphs/tests/files/names.csv]
+  settings: {file: names.csv}
+  stops: A group in the settings is not in the data.
+- case: "histogram: the example, three ways of teaching"
+  script: histogram
+  files: [data/graph-reading/study.csv]
+  answers: answers-histogram.csv
+- case: "histogram: a small file with one far value"
+  script: histogram
+  files: [code/graphs/tests/files/tiny.csv]
+  settings: {file: tiny.csv}
+  answers: answers-histogram-tiny.csv
+- case: "histogram: a group with too few people"
+  script: histogram
+  files: [code/graphs/tests/files/few.csv]
+  settings: {file: few.csv}
+  stops: Each group needs at least t
+- case: "histogram: text in a column of numbers"
+  script: histogram
+  files: [code/graphs/tests/files/text.csv]
+  settings: {file: text.csv}
+  stops: column holds text. Clean it first.
+- case: "histogram: a group name written another way"
+  script: histogram
+  files: [code/graphs/tests/files/names.csv]
+  settings: {file: names.csv}
+  stops: A group in the settings is not in the data.
+- case: "means: the example, three ways of teaching"
+  script: means
+  files: [data/graph-reading/study.csv]
+  answers: answers-means.csv
+- case: "means: a small file with one far value"
+  script: means
+  files: [code/graphs/tests/files/tiny.csv]
+  settings: {file: tiny.csv, axis_to: 30}
+  answers: answers-means-tiny.csv
+- case: "means: a group with too few people"
+  script: means
+  files: [code/graphs/tests/files/few.csv]
+  settings: {file: few.csv}
+  stops: Each group needs at least t
+- case: "means: text in a column of numbers"
+  script: means
+  files: [code/graphs/tests/files/text.csv]
+  settings: {file: text.csv}
+  stops: column holds text. Clean it first.
+- case: "means: a group name written another way"
+  script: means
+  files: [code/graphs/tests/files/names.csv]
+  settings: {file: names.csv}
+  stops: A group in the settings is not in the data.
+- case: "means: an axis that is too short"
+  script: means
+  files: [data/graph-reading/study.csv]
+  settings: {axis_to: 15}
+  stops: A value lies outside the axis.
+- case: "scatter: the example, three ways of teaching"
+  script: scatter
+  files: [data/graph-reading/study.csv]
+  answers: answers-scatter.csv
+- case: "scatter: a small file with one far value"
+  script: scatter
+  files: [code/graphs/tests/files/tiny.csv]
+  settings: {file: tiny.csv}
+  answers: answers-scatter-tiny.csv
+- case: "scatter: a group with too few people"
+  script: scatter
+  files: [code/graphs/tests/files/few.csv]
+  settings: {file: few.csv}
+  stops: Each group needs at least t
+- case: "scatter: text in a column of numbers"
+  script: scatter
+  files: [code/graphs/tests/files/text.csv]
+  settings: {file: text.csv}
+  stops: column holds text. Clean it first.
+- case: "scatter: a group name written another way"
+  script: scatter
+  files: [code/graphs/tests/files/names.csv]
+  settings: {file: names.csv}
+  stops: A group in the settings is not in the data.

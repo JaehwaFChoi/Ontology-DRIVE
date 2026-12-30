@@ -1,0 +1,27 @@
+- case: the example, two simulated coders
+  files: [code/agreement/tests/files/two_coders.csv, code/agreement/tests/files/codebook.csv]
+  answers: answers.csv
+- case: ten answers that can be checked by hand, and one without a second code
+  files: [code/agreement/tests/files/tiny.csv, code/agreement/tests/files/codebook-tiny.csv]
+  settings: {file: tiny.csv, codebook: codebook-tiny.csv}
+  answers: answers-tiny.csv
+- case: a code that is spelled in two ways, and one with a typing error
+  files: [code/agreement/tests/files/unknown.csv, code/agreement/tests/files/codebook.csv]
+  settings: {file: unknown.csv}
+  stops: "Not a code of the codebook: Scale, typ"
+- case: an answer that stands in two rows
+  files: [code/agreement/tests/files/repeated.csv, code/agreement/tests/files/codebook.csv]
+  settings: {file: repeated.csv}
+  stops: An id appears twice.
+- case: one answer with both codes
+  files: [code/agreement/tests/files/too-few.csv, code/agreement/tests/files/codebook.csv]
+  settings: {file: too-few.csv}
+  stops: Fewer than two answers have both codes.
+- case: one and the same code everywhere
+  files: [code/agreement/tests/files/one-code.csv, code/agreement/tests/files/codebook.csv]
+  settings: {file: one-code.csv}
+  stops: Both used one and the same code.
+- case: a column that is not in the file
+  files: [code/agreement/tests/files/two_coders.csv, code/agreement/tests/files/codebook.csv]
+  settings: {second: coder_c}
+  stops: A column in the settings is not in the file.

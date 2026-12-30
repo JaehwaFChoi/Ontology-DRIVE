@@ -1,0 +1,35 @@
+- case: the example, usual teaching and practice with feedback
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: six values that can be checked by hand, and one missing
+  files: [code/two-means/tests/files/tiny.csv]
+  settings: {file: tiny.csv}
+  answers: answers-tiny.csv
+- case: a group name that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {second: Feedback}
+  stops: A group in the settings is not in the data.
+- case: a column that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {outcome: score}
+  stops: A column in the settings is not in the file.
+- case: the same people twice
+  files: [code/two-means/tests/files/repeated.csv]
+  settings: {file: repeated.csv}
+  stops: An id appears twice.
+- case: text in the outcome column
+  files: [code/two-means/tests/files/text.csv]
+  settings: {file: text.csv}
+  stops: The outcome column holds text.
+- case: a group with one value
+  files: [code/two-means/tests/files/one-value.csv]
+  settings: {file: one-value.csv}
+  stops: Each group needs at least two values.
+- case: no spread in either group
+  files: [code/two-means/tests/files/no-spread.csv]
+  settings: {file: no-spread.csv}
+  stops: The values in each group are all the same.
+- case: the file before it was cleaned
+  files: [data/graph-reading/study_raw.csv]
+  settings: {file: study_raw.csv}
+  stops: An id appears twice.

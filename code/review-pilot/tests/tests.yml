@@ -1,0 +1,19 @@
+- case: twelve invented people, one sent twice, one with A everywhere, one blank, one text that is no option
+  files: [code/review-pilot/tests/files/trial_export.csv, code/review-pilot/tests/files/test.csv]
+  answers: answers.csv
+- case: letters in place of the option texts, and headings that are only item names
+  files: [code/review-pilot/tests/files/letters.csv, code/review-pilot/tests/files/test.csv]
+  settings: {file: letters.csv}
+  answers: answers-letters.csv
+- case: a heading without the item's name
+  files: [code/review-pilot/tests/files/no_name.csv, code/review-pilot/tests/files/test.csv]
+  settings: {file: no_name.csv}
+  stops: Not exactly one column for item t3.
+- case: another name for the column with the code
+  files: [code/review-pilot/tests/files/trial_export.csv, code/review-pilot/tests/files/test.csv]
+  settings: {person: id}
+  stops: The export has no column with the code of the person.
+- case: two items with three options, one blank there, and one text of the option that was dropped
+  files: [code/review-pilot/tests/files/trial_three.csv, code/review-pilot/tests/files/test_three.csv]
+  settings: {file: trial_three.csv, test_file: test_three.csv}
+  answers: answers-three-options.csv

@@ -1,0 +1,20 @@
+label,value
+first,coder_a
+second,coder_b
+answers in the file,60
+answers with both codes,60
+answers with the same code,43
+agreement,0.716667
+agreement by chance,0.175556
+kappa,0.656334
+95% lower,0.516957
+95% upper,0.795712
+code scale,"first 13, second 15, both 9"
+code clutter,"first 10, second 9, both 7"
+code type,"first 8, second 9, both 6"
+code calculation,"first 12, second 12, both 9"
+code meaning,"first 12, second 10, both 8"
+code attention,"first 3, second 3, both 2"
+code nothing,"first 1, second 1, both 1"
+code other,"first 1, second 1, both 1"
+"mixed up most, 5 times",scale and clutter

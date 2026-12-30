@@ -1,0 +1,83 @@
+- case: two bar graphs
+  script: graph_bar
+  files: [code/item-models/tests/files/bars.csv]
+  answers: answers-bar.csv
+- case: a bar higher than the axis
+  script: graph_bar
+  files: [code/item-models/tests/files/bars_too_high.csv]
+  settings: {file: bars_too_high.csv}
+  stops: A value lies outside the axis.
+- case: a file with other columns
+  script: graph_bar
+  files: [code/item-models/tests/files/points.csv]
+  settings: {file: points.csv}
+  stops: "The file needs the columns graph, label, value."
+- case: a sign that SVG does not allow
+  script: graph_bar
+  files: [code/item-models/tests/files/bars.csv]
+  settings: {y_label: "Visitors & guests"}
+  stops: Leave out the signs
+- case: two lines
+  script: graph_line
+  files: [code/item-models/tests/files/lines.csv]
+  answers: answers-line.csv
+- case: a histogram
+  script: graph_histogram
+  files: [code/item-models/tests/files/counts.csv]
+  answers: answers-histogram.csv
+- case: two box plots
+  script: graph_box
+  files: [code/item-models/tests/files/boxes.csv]
+  answers: answers-box.csv
+- case: a first quartile above the median
+  script: graph_box
+  files: [code/item-models/tests/files/boxes_order.csv]
+  settings: {file: boxes_order.csv}
+  stops: The five numbers are out of order.
+- case: a scatterplot
+  script: graph_scatter
+  files: [code/item-models/tests/files/points.csv]
+  answers: answers-scatter.csv
+- case: which bar is larger
+  script: make_items
+  files: [code/item-models/tests/files/heights.csv, code/item-models/tests/files/places.csv]
+  settings: {model: larger}
+  answers: answers-larger.csv
+- case: how much larger
+  script: make_items
+  files: [code/item-models/tests/files/heights.csv, code/item-models/tests/files/places.csv]
+  answers: answers.csv
+- case: how many times as large
+  script: make_items
+  files: [code/item-models/tests/files/heights.csv, code/item-models/tests/files/places.csv]
+  settings: {model: times}
+  answers: answers-times.csv
+- case: a model that does not exist
+  script: make_items
+  files: [code/item-models/tests/files/heights.csv, code/item-models/tests/files/places.csv]
+  settings: {model: ratio}
+  stops: model must be larger, difference or times.
+- case: bars that must differ by more than the axis allows
+  script: make_items
+  files: [code/item-models/tests/files/heights.csv, code/item-models/tests/files/places.csv]
+  settings: {min_gap: 60}
+  stops: No combination can be used.
+- case: a longer axis, so that some mistakes give numbers nobody believes
+  script: make_items
+  files: [code/item-models/tests/files/heights_160.csv, code/item-models/tests/files/places.csv]
+  settings: {heights: heights_160.csv, label_step: 40, line_step: 20, min_gap: 20, axis_top: 160}
+  answers: answers-axis-160.csv
+- case: a height above the axis
+  script: make_items
+  files: [code/item-models/tests/files/heights_160.csv, code/item-models/tests/files/places.csv]
+  settings: {heights: heights_160.csv}
+  stops: A height is above the axis.
+- case: six items with right keys
+  script: check_items
+  files: [code/item-models/tests/files/items.csv, code/item-models/tests/files/read_back.csv]
+  answers: answers-check.csv
+- case: the same items, one wrong key and one repeated option planted
+  script: check_items
+  files: [code/item-models/tests/files/items_planted.csv, code/item-models/tests/files/read_back.csv]
+  settings: {items_file: items_planted.csv}
+  answers: answers-check-planted.csv

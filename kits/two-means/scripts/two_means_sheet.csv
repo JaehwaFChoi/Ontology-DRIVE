@@ -1,0 +1,19 @@
+cell,fill,what,formula,label
+Study!T2,,Number in the first group,=COUNT(F2:F81),n 1
+Study!T3,,Number in the second group,=COUNT(F162:F241),n 2
+Study!T4,,First mean,=AVERAGE(F2:F81),mean 1
+Study!T5,,Second mean,=AVERAGE(F162:F241),mean 2
+Study!T6,,First standard deviation,=STDEV.S(F2:F81),sd 1
+Study!T7,,Second standard deviation,=STDEV.S(F162:F241),sd 2
+Study!T8,,Difference,=T5 - T4,difference (2 - 1)
+Study!T9,,Standard error (Welch),=SQRT(T6^2/T2 + T7^2/T3),
+Study!T10,,Degrees of freedom (Welch),=T9^4 / ((T6^2/T2)^2/(T2 - 1) + (T7^2/T3)^2/(T3 - 1)),Welch df
+Study!T11,,t (Welch),=T8 / T9,Welch t
+Study!T12,,p (Welch),"=T.TEST(F2:F81, F162:F241, 2, 3)",Welch p
+Study!T13,,"95% interval, lower end","=T8 - T.INV.2T(0.05, T10) * T9",95% lower
+Study!T14,,"95% interval, upper end","=T8 + T.INV.2T(0.05, T10) * T9",95% upper
+Study!T15,,p (equal spreads assumed),"=T.TEST(F2:F81, F162:F241, 2, 2)",pooled p
+Study!R2,Study!R2:R81,Distance from the first mean,"=IF(F2="""", """", ABS(F2 - AVERAGE(F$2:F$81)))",
+Study!R162,Study!R162:R241,Distance from the second mean,"=IF(F162="""", """", ABS(F162 - AVERAGE(F$162:F$241)))",
+Study!T16,,p (Levene),"=T.TEST(R2:R81, R162:R241, 2, 2)",Levene p
+Study!T17,,Cohen's d,=T8 / SQRT(((T2 - 1)*T6^2 + (T3 - 1)*T7^2) / (T2 + T3 - 2)),Cohen's d

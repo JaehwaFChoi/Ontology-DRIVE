@@ -1,0 +1,14 @@
+label,value
+first score,pretest
+second score,posttest
+pairs,224
+left out,16
+median 1,11
+median 2,13
+median change (2 - 1),1
+went up,130
+stayed the same,34
+went down,60
+rank sum up,12970
+rank sum down,5175
+Wilcoxon p,2.44844e-07

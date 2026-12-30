@@ -1,0 +1,35 @@
+- case: the example, the posttest of the graph-reading study
+  files: [data/graph-reading/test_answers.csv, data/graph-reading/test_items.csv]
+  answers: answers.csv
+- case: the same answers with a key that has one item wrong
+  files: [data/graph-reading/test_answers.csv, data/graph-reading/test_key_practice.csv]
+  settings: {key_file: test_key_practice.csv, key_column: key}
+  answers: answers-wrong-key.csv
+- case: ten students and four items, checked by hand; everyone has item 1 right
+  files: [code/item-analysis/tests/files/tiny.csv, code/item-analysis/tests/files/tiny_key.csv]
+  settings: {file: tiny.csv, column: "", key_file: tiny_key.csv, key_column: key}
+  answers: answers-tiny.csv
+- case: all three tests at once
+  files: [data/graph-reading/test_answers.csv, data/graph-reading/test_items.csv]
+  settings: {column: ""}
+  stops: An id appears twice. Choose one test at a time.
+- case: a column that is not in the file
+  files: [data/graph-reading/test_answers.csv, data/graph-reading/test_items.csv]
+  settings: {column: test}
+  stops: A column in the settings is not in the file.
+- case: a key column that is not in the key file
+  files: [data/graph-reading/test_answers.csv, data/graph-reading/test_items.csv]
+  settings: {key_column: key}
+  stops: The key file needs the columns item and key.
+- case: a test name that is not in the file
+  files: [data/graph-reading/test_answers.csv, data/graph-reading/test_items.csv]
+  settings: {rows: Posttest}
+  stops: There are fewer than 10 students.
+- case: an answer that is not an option
+  files: [code/item-analysis/tests/files/other_letter.csv, code/item-analysis/tests/files/tiny_key.csv]
+  settings: {file: other_letter.csv, column: "", key_file: tiny_key.csv, key_column: key}
+  stops: An answer is not one of the options.
+- case: five students
+  files: [code/item-analysis/tests/files/few.csv, code/item-analysis/tests/files/tiny_key.csv]
+  settings: {file: few.csv, column: "", key_file: tiny_key.csv, key_column: key}
+  stops: There are fewer than 10 students.

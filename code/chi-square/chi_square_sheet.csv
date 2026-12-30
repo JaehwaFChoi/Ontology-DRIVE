@@ -1,0 +1,24 @@
+cell,fill,what,formula,label
+Study!T2,,"Count, usual, yes","=COUNTIFS(B2:B241, ""usual"", H2:H241, ""yes"")",count r1 c1
+Study!U2,,"Count, usual, no","=COUNTIFS(B2:B241, ""usual"", H2:H241, ""no"")",count r1 c2
+Study!T3,,"Count, practice, yes","=COUNTIFS(B2:B241, ""practice"", H2:H241, ""yes"")",count r2 c1
+Study!U3,,"Count, practice, no","=COUNTIFS(B2:B241, ""practice"", H2:H241, ""no"")",count r2 c2
+Study!T4,,"Count, feedback, yes","=COUNTIFS(B2:B241, ""feedback"", H2:H241, ""yes"")",count r3 c1
+Study!U4,,"Count, feedback, no","=COUNTIFS(B2:B241, ""feedback"", H2:H241, ""no"")",count r3 c2
+Study!T6,,"Expected count, row 1, column 1",=SUM(T2:U2) * SUM(T2:T4) / SUM(T2:U4),expected r1 c1
+Study!U6,,"Expected count, row 1, column 2",=SUM(T2:U2) * SUM(U2:U4) / SUM(T2:U4),expected r1 c2
+Study!T7,,"Expected count, row 2, column 1",=SUM(T3:U3) * SUM(T2:T4) / SUM(T2:U4),expected r2 c1
+Study!U7,,"Expected count, row 2, column 2",=SUM(T3:U3) * SUM(U2:U4) / SUM(T2:U4),expected r2 c2
+Study!T8,,"Expected count, row 3, column 1",=SUM(T4:U4) * SUM(T2:T4) / SUM(T2:U4),expected r3 c1
+Study!U8,,"Expected count, row 3, column 2",=SUM(T4:U4) * SUM(U2:U4) / SUM(T2:U4),expected r3 c2
+Study!V2,,Percent of row 1 in column 1,=100 * T2 / SUM(T2:U2),percent of row r1 c1
+Study!V3,,Percent of row 2 in column 1,=100 * T3 / SUM(T3:U3),percent of row r2 c1
+Study!V4,,Percent of row 3 in column 1,=100 * T4 / SUM(T4:U4),percent of row r3 c1
+Study!V6,,"Adjusted residual, row 1, column 1",=(T2 - T6) / SQRT(T6 * (1 - SUM(T2:U2)/SUM(T2:U4)) * (1 - SUM(T2:T4)/SUM(T2:U4))),adjusted residual r1 c1
+Study!V7,,"Adjusted residual, row 2, column 1",=(T3 - T7) / SQRT(T7 * (1 - SUM(T3:U3)/SUM(T2:U4)) * (1 - SUM(T2:T4)/SUM(T2:U4))),adjusted residual r2 c1
+Study!V8,,"Adjusted residual, row 3, column 1",=(T4 - T8) / SQRT(T8 * (1 - SUM(T4:U4)/SUM(T2:U4)) * (1 - SUM(T2:T4)/SUM(T2:U4))),adjusted residual r3 c1
+Study!T10,,"Chi-square: squared differences, each divided by its expected count",=SUMPRODUCT((T2:U4 - T6:U8)^2 / T6:U8),chi-square
+Study!T11,,Degrees of freedom,=(3 - 1) * (2 - 1),df
+Study!T12,,p,"=CHISQ.DIST.RT(T10, T11)",p
+Study!T13,,Cramer's V,=SQRT(T10 / SUM(T2:U4)),Cramer's V
+Study!T14,,Smallest expected count,=MIN(T6:U8),smallest expected count

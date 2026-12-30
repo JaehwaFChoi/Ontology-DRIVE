@@ -1,0 +1,23 @@
+id,column,clean,raw,how_to_find
+S020,method,feedback,feedbak,list the names of the groups
+S169,method,feedback,feedbak,list the names of the groups
+S019,method,practice,Practice,list the names of the groups
+S028,method,practice,Practice,list the names of the groups
+S066,method,usual,usual ,list the names of the groups
+S219,method,usual,usual ,list the names of the groups
+S212,method,feedback,Feedback,list the names of the groups
+S153,method,feedback,Feedback,list the names of the groups
+S050,posttest,19,91,above 20; count the test again
+S138,pretest,8,-8,below 0; count the test again
+S001,grade,10,100,"not 9, 10 or 11; one 0 too many"
+S122,practice_minutes,142,142 min,text in a column of numbers
+S052,practice_minutes,55,55 min,text in a column of numbers
+S178,practice_minutes,41,41 min,text in a column of numbers
+S092,practice_minutes,,999,a code for a missing value
+S234,practice_minutes,,999,a code for a missing value
+S181,followup,,N/A,a word for a missing value
+S159,followup,,N/A,a word for a missing value
+S098,followup,,N/A,a word for a missing value
+S006,c1,,7,above 5; the paper form has no answer here
+S103,(row),once,twice,count the ids
+S040,(row),once,twice,count the ids

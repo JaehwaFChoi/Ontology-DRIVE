@@ -1,0 +1,50 @@
+# Settings of the simulated graph-reading study. They were written down before
+# any analysis was run and are not changed to reach a wanted result. A change
+# is a new version of the data set: say so in bank/CHANGELOG.md.
+version: 1
+seed: 20270102
+students_per_method: 80
+grades: {9: 0.35, 10: 0.35, 11: 0.30}
+
+# Skill in reading graphs, in standard deviations of the pretest skill.
+skill:
+  sd_before: 1.0
+  per_grade: 0.15            # each grade above 10 adds this, below 10 takes it away
+  gain: {usual: 0.25, practice: 0.50, feedback: 0.75}
+  gain_sd: 0.35              # students differ in how much they gain
+  per_minute: 0.004          # for each practice minute above or below 75
+  loss_until_followup: {usual: 0.15, practice: 0.15, feedback: 0.10}
+  loss_sd: 0.25
+
+practice_minutes:            # right-skewed (gamma)
+  mean: {usual: 60, practice: 90, feedback: 95}
+  sd: 25
+  missing: 0.02
+
+# Test: chance of the right option = guess + (1 - guess) * logistic(a * (skill - b))
+items:
+  guess: 0.15
+  omitted: 0.015             # left blank; scored as wrong
+  difficulty: {read: -1.0, compare: -0.2, conclude: 0.6}
+  graph: {bar: -0.3, line: 0.0, histogram: 0.2, box: 0.5, scatter: 0.3}
+  a: {low: 0.7, high: 1.6}
+  weak_item: {q17: 0.15}     # planted: hardly tells strong from weak students
+pass_mark: 12                # 12 or more of 20 on the posttest
+
+absent:
+  posttest: {usual: 0.10, practice: 0.06, feedback: 0.05}
+  followup: 0.12
+
+# Confidence, eight statements, 1 to 5, given with the posttest.
+confidence:
+  from_skill: 0.5
+  per_minute: 0.003
+  noise_sd: 0.85
+  loading: {low: 0.6, high: 0.85}
+  reversed: [c3, c6, c8]
+  missing: 0.02
+  same_answer_to_all: 4      # planted: students who gave one answer to every statement
+  needed_for_score: 6
+
+written_answers:
+  blank: 0.12                # students who were present and wrote nothing

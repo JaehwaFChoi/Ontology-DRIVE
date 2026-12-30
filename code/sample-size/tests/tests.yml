@@ -1,0 +1,31 @@
+- case: the plan of the graph-reading study
+  files: []
+  answers: answers.csv
+- case: a small difference
+  files: []
+  settings: {difference: 0.8, loss: 0.1}
+  answers: small-difference.csv
+- case: a very large difference
+  files: []
+  settings: {difference: -10, loss: 0}
+  answers: large-difference.csv
+- case: stricter settings
+  files: []
+  settings: {alpha: 0.01, power: 0.9}
+  answers: strict.csv
+- case: no difference named
+  files: []
+  settings: {difference: 0}
+  stops: difference is 0
+- case: a standard deviation of zero
+  files: []
+  settings: {sd: 0}
+  stops: sd must be above 0
+- case: power typed as a percentage
+  files: []
+  settings: {power: 80}
+  stops: alpha and power must lie between
+- case: loss typed as a percentage
+  files: []
+  settings: {loss: 20}
+  stops: loss is a share

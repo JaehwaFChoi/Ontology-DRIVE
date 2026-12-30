@@ -1,0 +1,195 @@
+# Written for this data set; no student wrote them. Each line: code(s) | text
+# S scale and axes, C too much at once, T kind of graph or its symbols,
+# M working out a number, I saying what it means, A time or attention,
+# N nothing was hard, O something else. Two codes: both reasons are given.
+S|The numbers on the side don't go up by one so I read them wrong.
+S|I forget to look at where the axis starts.
+S|Sometimes the axis starts at 50 and not at zero and the bars look way different.
+S|When the point is between two lines I have to guess the number.
+S|I mix up which axis is which.
+S|The scale jumps by 25 and I can't tell what the little lines mean.
+S|I didn't notice the numbers were in thousands.
+S|Reading a value that isn't exactly on a line.
+S|Figuring out what each little box is worth.
+S|the axis labels are tiny and I skip them
+S|I read the x axis when I was supposed to read the y axis
+S|If the axis doesn't start at 0 I get tricked.
+S|I always think each line is 1 and then it's 5 or something.
+S|The units. I never know if it is minutes or hours.
+S|Two graphs next to each other had different scales and I compared them anyway.
+S|Going across from the top of the bar to the number without slipping.
+S|What the numbers at the bottom stand for.
+S|There was a break in the axis and I didn't know what that zigzag was for.
+S|Counting the tick marks takes me a while and I miscount.
+S|It's hard when the scale goes up by odd amounts like 15.
+S|I look at the picture first and forget to read the axis.
+S|When the numbers go up fast the scale isn't what I expect.
+S|The left side had one scale and the right side had another one.
+S|Guessing a number halfway between 40 and 60.
+S|I'm never sure if I should round to the closest line.
+S|That the graph can start anywhere it wants.
+S|I get the wrong number because I don't check the scale.
+S|Not knowing how much one square is.
+S|The label said percent and I thought it was how many people.
+S|Finding the exact height of the bar.
+S|It didn't say what the axis was so I guessed.
+S|The bars looked twice as big but the numbers weren't.
+S|I have to put my finger on it to go across to the axis.
+S|small spaces between the numbers
+S|The years on the bottom weren't evenly spaced and I missed it.
+S|reading the axes correctly
+S|I thought the tall one was a lot more but the scale was only from 90 to 100.
+S|When a dot is in the middle of nowhere I can't say what number it is.
+S|I keep forgetting to look at the units.
+S|Lining up the point with both axes at the same time.
+C|There are too many lines and I lose track of which one is which.
+C|All the colors at once.
+C|When there are like five lines crossing each other.
+C|I don't know where to look first.
+C|There is a lot going on and I can't find the part the question is about.
+C|Looking back and forth to the key.
+C|So many bars next to each other that I compare the wrong ones.
+C|The dots are all on top of each other.
+C|two colors that look almost the same
+C|I get lost between the legend and the lines.
+C|If it's crowded I just give up on it.
+C|Keeping track of three groups at the same time.
+C|The graph with all the lines looked like spaghetti.
+C|Too much information in one picture.
+C|I forget which color was which group.
+C|Finding the two bars that matter out of twelve.
+C|When everything is squeezed into one small graph.
+C|There's a title and a key and labels and notes and I don't read them all.
+C|Following one line when the others cross it.
+C|I mix up the groups because the bars are side by side.
+C|The key was at the bottom and I didn't see it.
+C|Lots of dots and no idea which ones count.
+C|It's messy.
+C|I can do it with one line but not with four.
+C|comparing groups when there are a lot of them
+C|Dashed and dotted lines look the same to me.
+T|I never learned what the box in a box plot is.
+T|The box with the whiskers. I don't know what the parts are.
+T|I thought the line in the box was the average.
+T|Histograms look like bar graphs but you read them differently.
+T|I don't know what a scatter plot is for.
+T|The little lines sticking out on top of the bars, nobody told me what they are.
+T|I can read bar graphs but the other kinds are new to me.
+T|Knowing what kind of graph it is.
+T|What the dots mean. Is each one a person?
+T|The bars were touching and I didn't know why.
+T|box plots
+T|We only did pie charts before.
+T|I didn't know the box holds half of the people.
+T|The names of the graphs confuse me.
+T|I don't get why some graphs have bars and others have dots.
+T|A longer whisker, I thought it meant more people.
+T|How to read the one with the boxes.
+T|There was a graph I had never seen before.
+T|Remembering what the middle line stands for.
+T|I mix up histograms and bar charts.
+T|If I don't know the kind of graph I can't start.
+T|What the different parts of the graph are called.
+M|I can read the numbers but then I have to subtract and I mess up.
+M|Questions that ask how many times as much.
+M|Finding the difference between two bars.
+M|Working out the percent change.
+M|You have to add up a bunch of bars and I lose count.
+M|Percent stuff.
+M|I read both numbers right and then divided them the wrong way.
+M|How much more is easy but how many times more is not.
+M|Doing the math in my head.
+M|Adding the bars to get the total.
+M|I don't know if I should subtract or divide.
+M|figuring out the average from the graph
+M|When you have to use two numbers from the graph to get another one.
+M|The slope. I don't know how to get it.
+M|The calculation part after reading it.
+M|Fractions of the whole thing.
+M|I forgot to divide by the total.
+M|Turning the bars into percents.
+M|It's fine until I have to calculate something.
+M|Finding how fast it went up each year.
+M|I always do the subtraction backwards.
+M|multiplying the numbers on the scale by a thousand
+I|I can read the numbers but I don't know what they tell me.
+I|Saying in words what the graph shows.
+I|Deciding if the difference is big or not.
+I|I don't know if one thing causes the other or not.
+I|What the point of the graph is.
+I|The question asked what you can conclude and I just wrote the numbers.
+I|Knowing if you can trust it.
+I|I don't know how much I'm allowed to say from a graph.
+I|Whether the line going up really means anything.
+I|Telling what will happen next. Is that even allowed?
+I|All the answers sounded true and I couldn't tell which one the graph showed.
+I|One dot was far away and I didn't know if it matters.
+I|Explaining it to somebody else.
+I|I see that it goes up but I can't say why.
+I|The answers that say because. The graph doesn't say because.
+I|Seeing the pattern when the dots are spread out.
+I|I pick the answer I believe and not what the graph says.
+I|Knowing what is important in it.
+I|What it means for real people.
+I|If two groups overlap I don't know who did better.
+I|I know what it says but not what it means.
+I|the conclusion questions
+I|Figuring out what the person who made it wants me to think.
+I|I can't tell if a small bump is something or nothing.
+I|It shows a trend but there are points that don't fit.
+I|Comparing groups when one is more spread out.
+A|I rush and pick the first number I see.
+A|There wasn't enough time.
+A|I got bored after the tenth one.
+A|I go too fast and make dumb mistakes.
+A|I stop paying attention.
+A|Being careful. I know how but I don't do it.
+A|I was tired.
+A|The questions are long and I skip parts of them.
+A|I don't check my answers.
+A|Staying focused till the end.
+A|I read the question too fast.
+N|Nothing, it was easy.
+N|Not much. I like graphs.
+N|nothing really
+N|I didn't find it hard this time.
+N|It used to be the scale but now I check it first so it's fine.
+N|Graphs are the easy part of math for me.
+N|Nothing. You just read what it says.
+N|no problems
+N|It's not hard if you take your time.
+N|Honestly nothing, I practiced a lot.
+O|I need new glasses.
+O|My screen was really small.
+O|I don't like tests.
+O|My friend kept talking to me.
+O|idk
+O|The room was loud.
+SC|Too many lines and the scale was weird too.
+SC|The axis has small numbers and there are too many bars.
+SC|I look at the key so much that I forget to check the axis.
+SC|two scales and four lines, that's too much for me
+SM|I read the scale wrong and then the subtraction is wrong too.
+SM|Getting the number off the axis and then doing the percent.
+SM|If I guess the number between the lines my answer for the difference is off.
+SM|The scale goes by 20 and then you have to find how many times bigger.
+SI|The axis didn't start at zero so I thought the difference was huge.
+SI|I don't look at the scale so I say it's a big change when it isn't.
+SI|The bars look very different but I don't know if they really are because of the scale.
+SA|I'm in a hurry so I don't read the axis.
+SA|I skip the labels because I want to be done.
+SA|If I slow down I see the scale, but I don't slow down.
+CT|I don't know what the boxes mean and there were three of them.
+CT|So many dots, and I don't know what one dot is.
+CI|With that many lines I can't say what the main point is.
+CI|There is so much in it that I don't know what it wants to show.
+CA|I get tired of looking at all the colors.
+TI|I don't know box plots so I can't say which group did better.
+TI|Is each dot a person? Without that I can't say what it means.
+TM|I don't know how to get a number out of a box plot.
+MI|I can do the subtraction but then I don't know if that's a lot.
+MI|I get 1.5 times and then I don't know what to say about it.
+MA|I do the math fast and get it wrong.
+MA|I know how to divide but I get careless.
+ST|Is the number the edge of the bar or the middle? On histograms I never know.
+ST|On the box plot I can't tell which number the line is at.

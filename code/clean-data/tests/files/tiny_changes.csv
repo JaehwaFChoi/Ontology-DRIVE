@@ -1,0 +1,6 @@
+line,id,column,old,problem,new,reason
+3,A2,score,12,above the highest value,,"above 10, form lost"
+4,A2,(row),the same id,id seen before,remove,"another form, number unknown"
+5,A3,group,Red,name not in the rules,red,capital letter
+5,A3,score,x,text in a number column,,no answer
+7,A5,score,3,none,3,looked at the form: 3 is right

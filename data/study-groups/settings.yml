@@ -1,0 +1,15 @@
+# Settings of the simulated study-groups survey. They were written down before
+# any analysis was run and are not changed to reach a wanted result.
+seed: 20270112
+students: 210
+group: {none: 0.45, online: 0.30, in_person: 0.25}      # shares; students CHOSE, stronger ones chose in_person more often
+choice_by_entry: {none: -0.35, online: 0.0, in_person: 0.40}
+housing: {campus: 0.45, family: 0.35, own: 0.20}
+in_person_by_housing: {campus: 0.35, family: -0.45, own: 0.0}  # students on campus come more often
+entry_score: {mean: 62, sd: 13}
+study_hours: {mean: 9, sd: 4, by_group: {none: 0, online: 1.0, in_person: 2.0}}
+exam: {mean: 63, per_entry_point: 0.45, per_study_hour: 0.8, by_group: {none: 0, online: 1.0, in_person: 4.0}, noise_sd: 9.5}
+pass_mark: 60
+sleep: {mean: 7.1, sd: 0.8, change: -0.35, change_sd: 0.7}
+belonging: {by_group: {none: 0, online: 0.1, in_person: 0.5}, loading: {low: 0.55, high: 0.75}, reversed: [b2, b5], needed_for_score: 5}
+missing: {final_exam: 0.06, study_hours: 0.05, sleep_week10: 0.08, statement: 0.015}

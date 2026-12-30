@@ -1,0 +1,9 @@
+id,method,grade,posttest
+a,usual,9,1
+b,usual,9,3
+c,usual,10,2
+d,usual,10,4
+e,feedback,9,3
+f,feedback,9,5
+g,feedback,10,8
+h,feedback,10,10

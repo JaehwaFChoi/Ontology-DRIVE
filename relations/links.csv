@@ -1,0 +1,71 @@
+from,relation,to,when
+two-means,instead,paired-means,the same people were measured twice
+two-means,instead,one-way-anova,there are three or more groups
+two-means,instead,two-proportions,the outcome is yes or no
+two-means,instead,rank-tests,the outcome is a rating or has extreme values
+paired-means,instead,two-means,the two scores come from different people
+paired-means,instead,repeated-measures,there are three or more occasions
+one-way-anova,instead,two-means,only two groups matter
+one-way-anova,instead,repeated-measures,the same people were measured several times
+one-way-anova,instead,two-way-anova,a second variable may change the difference
+one-way-anova,instead,chi-square,the outcome is a category
+repeated-measures,instead,paired-means,there are only two occasions
+repeated-measures,instead,one-way-anova,different people were measured
+two-way-anova,instead,one-way-anova,there is one grouping variable
+two-way-anova,instead,multiple-regression,the second variable is an amount
+two-proportions,instead,chi-square,there are three or more groups or answers
+two-proportions,instead,two-means,the yes or no was made from a score
+chi-square,instead,rank-tests,the categories have an order
+chi-square,instead,one-way-anova,one variable is a score
+correlation,instead,regression,you want to predict
+correlation,instead,two-means,one column holds groups
+regression,instead,logistic-regression,the outcome has two values
+regression,instead,multiple-regression,there is a second predictor
+regression,instead,correlation,you only ask how closely two things go together
+multiple-regression,instead,logistic-regression,the outcome has two values
+logistic-regression,instead,multiple-regression,the outcome is a score that was cut in two
+rank-tests,instead,two-means,the question is how many points groups differ
+rank-tests,instead,chi-square,the categories have no order
+item-analysis,instead,questionnaire,the items have no right answer
+questionnaire,instead,test,the answers are right or wrong
+test,instead,questionnaire,the questions have no right answer
+test,instead,item-models,you need many items of one kind
+item-models,instead,test,you need one or two items
+first-run,next,choose-analysis,
+request-frame,next,choose-analysis,
+choose-analysis,next,analysis-plan,
+analysis-plan,next,sample-size,the data are not there yet
+analysis-plan,next,analysis-record,
+sample-size,next,data-plan,
+data-plan,next,clean-data,
+data-plan,next,make-fake-data,the real data may not go into an AI
+make-fake-data,next,first-run,
+planted-errors,next,clean-data,
+clean-data,next,missing-values,
+clean-data,next,graphs,
+graphs,next,choose-analysis,
+missing-values,next,two-means,
+questionnaire,next,correlation,the statements belong together
+test,next,review-pilot,
+item-models,next,review-pilot,
+review-pilot,next,item-analysis,
+item-analysis,next,two-means,
+code-text,next,agreement,
+agreement,next,chi-square,
+two-means,next,apa-results,
+paired-means,next,apa-results,
+one-way-anova,next,apa-results,
+two-way-anova,next,apa-results,
+repeated-measures,next,apa-results,
+rank-tests,next,apa-results,
+two-proportions,next,apa-results,
+chi-square,next,apa-results,
+correlation,next,apa-results,
+regression,next,apa-results,
+multiple-regression,next,apa-results,
+logistic-regression,next,apa-results,
+apa-results,next,check-numbers,
+check-numbers,next,insight,
+compare-answers,next,analysis-record,
+analysis-record,next,project-template,
+insight,next,project-template,

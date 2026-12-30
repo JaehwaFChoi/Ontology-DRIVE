@@ -1,0 +1,38 @@
+label,value
+outcome,passed
+event,yes
+predictor 1,feedback against usual
+predictor 2,practice against usual
+rows in the file,240
+rows left out,16
+n,224
+n with the event,144
+rarer outcome for each predictor,40
+b 0,-0.162519
+standard error 0,0.233263
+z 0,-0.696719
+p 0,0.485979
+b 1,1.48427
+standard error 1,0.365484
+z 1,4.06112
+p 1,4.88372e-05
+odds ratio 1,4.41176
+95% lower 1,2.15532
+95% upper 1,9.03052
+b 2,0.896488
+standard error 2,0.340703
+z 2,2.63129
+p 2,0.00850613
+odds ratio 2,2.45098
+95% lower 2,1.25699
+95% upper 2,4.77911
+chi-square of the model,18.4081
+df of the model,2
+p of the model,0.000100629
+McFadden R squared,0.0630444
+observed share of usual,0.459459
+predicted probability of usual,0.459459
+observed share of feedback,0.789474
+predicted probability of feedback,0.789474
+observed share of practice,0.675676
+predicted probability of practice,0.675676

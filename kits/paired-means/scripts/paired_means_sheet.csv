@@ -1,0 +1,15 @@
+cell,fill,what,formula,label
+Study!R162,Study!R162:R241,"Change, if both scores are there","=IF(COUNT(E162:F162) = 2, F162 - E162, """")",
+Study!T2,,Pairs,=COUNT(R162:R241),pairs
+Study!T3,,Mean change,=AVERAGE(R162:R241),mean change (2 - 1)
+Study!T4,,Standard deviation of the changes,=STDEV.S(R162:R241),sd of the changes
+Study!T5,,Standard error,=T4 / SQRT(T2),
+Study!T6,,t,=T3 / T5,paired t
+Study!T7,,Degrees of freedom,=T2 - 1,df
+Study!T8,,p,"=T.DIST.2T(ABS(T6), T7)",p
+Study!T9,,"95% interval, lower end","=T3 - T.INV.2T(0.05, T7) * T5",95% lower
+Study!T10,,"95% interval, upper end","=T3 + T.INV.2T(0.05, T7) * T5",95% upper
+Study!T11,,"d, with the standard deviation of the changes",=T3 / T4,d (sd of the changes)
+Study!T12,,Number who went up,"=COUNTIF(R162:R241, "">0"")",went up
+Study!T13,,Number who stayed the same,"=COUNTIF(R162:R241, 0)",stayed the same
+Study!T14,,Number who went down,"=COUNTIF(R162:R241, ""<0"")",went down

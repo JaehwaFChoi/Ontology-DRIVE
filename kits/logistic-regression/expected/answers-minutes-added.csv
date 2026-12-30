@@ -1,0 +1,56 @@
+label,value
+outcome,passed
+event,yes
+predictor 1,feedback against usual
+predictor 2,practice against usual
+predictor 3,pretest
+predictor 4,practice_minutes
+rows in the file,240
+rows left out,19
+n,221
+n with the event,141
+rarer outcome for each predictor,20
+b 0,-5.01014
+standard error 0,0.850749
+z 0,-5.88909
+p 0,3.88319e-09
+b 1,1.79951
+standard error 1,0.49286
+z 1,3.65115
+p 1,0.000261067
+odds ratio 1,6.04667
+95% lower 1,2.3014
+95% upper 1,15.8869
+b 2,0.699229
+standard error 2,0.465111
+z 2,1.50336
+p 2,0.132746
+odds ratio 2,2.0122
+95% lower 2,0.808664
+95% upper 2,5.00696
+b 3,0.387056
+standard error 3,0.0576054
+z 3,6.7191
+p 3,1.82855e-11
+odds ratio 3,1.47264
+95% lower 3,1.31541
+95% upper 3,1.64866
+b 4,0.00757906
+standard error 4,0.0072863
+z 4,1.04018
+p 4,0.298257
+odds ratio 4,1.00761
+95% lower 4,0.993321
+95% upper 4,1.0221
+chi-square of the model,88.9028
+df of the model,4
+p of the model,2.2519e-18
+McFadden R squared,0.307289
+"predict at, pretest",12
+"predict at, practice_minutes",90
+observed share of usual,0.452055
+predicted probability of usual,0.578507
+observed share of feedback,0.783784
+predicted probability of feedback,0.892464
+observed share of practice,0.675676
+predicted probability of practice,0.734169

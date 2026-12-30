@@ -1,0 +1,34 @@
+label,value
+rows in the file,"campus, online"
+columns in the file,"no, yes"
+row 1,online
+row 2,campus
+column 1,yes
+column 2,no
+n,40
+left out,1
+count r1 c1,10
+percent of row r1 c1,50
+expected r1 c1,12.5
+adjusted residual r1 c1,-1.63299
+count r1 c2,10
+percent of row r1 c2,50
+expected r1 c2,7.5
+adjusted residual r1 c2,1.63299
+count r2 c1,15
+percent of row r2 c1,75
+expected r2 c1,12.5
+adjusted residual r2 c1,1.63299
+count r2 c2,5
+percent of row r2 c2,25
+expected r2 c2,7.5
+adjusted residual r2 c2,-1.63299
+smallest expected count,7.5
+expected counts under 5,0
+chi-square,2.66667
+df,1
+p,0.10247
+Cramer's V,0.258199
+corrected chi-square,1.70667
+corrected p,0.191418
+Fisher p,0.190793

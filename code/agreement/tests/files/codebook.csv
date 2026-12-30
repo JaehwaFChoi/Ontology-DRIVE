@@ -1,0 +1,9 @@
+code,meaning,use_it_when,do_not_use_it_when,example
+scale,"reading the scale, the axes or their units","the student has trouble getting a value off the graph: which axis, how much one step is, where the axis starts, a point between two lines",the value was read and the trouble starts with the arithmetic (calculation),I never know how much one step on the side is worth.
+clutter,too much in the graph at once,"lines, colors, groups, points or labels are too many, too close or too much alike to follow","one kind of symbol is unknown, however few there are (type)",Six colors and I can't keep them apart.
+type,the kind of graph or its symbols are unknown,"the student does not know this kind of graph, or what a part of it stands for",the graph is familiar but hard to put into words (meaning),Nobody showed us how a box plot works.
+calculation,working something out from the values,"subtracting, dividing, percents, averages or how many times as much",the wrong number was read off the graph (scale),I read both bars but then I divide the wrong way round.
+meaning,saying what the graph shows or what may be concluded,"the student can read the graph but not say what it means, how much it shows or whether to trust it",a part of the graph is unknown (type),I can see the line but not what I should say about it.
+attention,"time, care or concentration","the student names hurry, tiredness, boredom or carelessness","something outside the student disturbed, such as noise (other)",I was in a rush at the end.
+nothing,nothing was hard,the student says that it was easy or that no trouble is left,the student wrote something that names no reason (other),It was all fine.
+other,"a reason that fits no code, or no reason that can be understood",none of the codes above fits,"one of the codes above fits, even loosely",The lamp was broken.

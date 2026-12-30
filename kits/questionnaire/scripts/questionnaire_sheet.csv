@@ -1,0 +1,19 @@
+cell,fill,what,formula,label
+Study!S2,S2:Z241,Answers of people who answered all eight items,"=IF(COUNT($I2:$P2)<8, """", I2)",
+Study!U2,U2:U241,Turned item c3: replaces the copy,"=IF(COUNT($I2:$P2)<8, """", 6 - K2)",
+Study!X2,X2:X241,Turned item c6: replaces the copy,"=IF(COUNT($I2:$P2)<8, """", 6 - N2)",
+Study!Z2,Z2:Z241,Turned item c8: replaces the copy,"=IF(COUNT($I2:$P2)<8, """", 6 - P2)",
+Study!AA2,AA2:AA241,Total,"=IF(COUNT(S2:Z2)<8, """", SUM(S2:Z2))",
+Study!AB2,AB2:AB241,"Score: mean of the answers, at least six","=IF(COUNT(I2:P2)<6, """", (SUM(I2:J2, L2:M2, O2) + 6*COUNT(K2, N2, P2) - SUM(K2, N2, P2)) / COUNT(I2:P2))",
+Study!AC2,AC2:AC241,Same answer to every item,"=IF(COUNT(I2:P2)<8, 0, IF(MAX(I2:P2)=MIN(I2:P2), 1, 0))",
+Study!S244,S244:Z244,Item mean,=AVERAGE(S2:S241),c1 mean
+Study!S245,S245:Z245,Item standard deviation,=STDEV.S(S2:S241),c1 sd
+Study!S246,S246:Z246,Correlation with the total,"=CORREL(S2:S241, $AA2:$AA241)",
+Study!S247,S247:Z247,Correlation with the rest,=(S246*STDEV.S($AA2:$AA241) - S245) / SQRT(VAR.S($AA2:$AA241) + S245^2 - 2*S246*S245*STDEV.S($AA2:$AA241)),c1 with the rest
+Study!S248,S248:Z248,Alpha without the item,=7/6 * (1 - (SUMSQ($S245:$Z245) - S245^2) / (VAR.S($AA2:$AA241) + S245^2 - 2*S246*S245*STDEV.S($AA2:$AA241))),alpha without c1
+Study!AE2,,Alpha,=8/7 * (1 - SUMSQ(S245:Z245) / VAR.S(AA2:AA241)),alpha
+Study!AE3,,People who answered all items,=COUNT(AA2:AA241),all items answered
+Study!AE4,,People with a score,=COUNT(AB2:AB241),people with a score
+Study!AE5,,Score mean,=AVERAGE(AB2:AB241),score mean
+Study!AE6,,Score standard deviation,=STDEV.S(AB2:AB241),score sd
+Study!AE7,,Same answer to every item,=SUM(AC2:AC241),same answer to every item

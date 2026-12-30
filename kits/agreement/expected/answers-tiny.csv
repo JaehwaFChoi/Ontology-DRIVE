@@ -1,0 +1,14 @@
+label,value
+first,coder_a
+second,coder_b
+answers in the file,11
+answers with both codes,10
+answers with the same code,8
+agreement,0.8
+agreement by chance,0.5
+kappa,0.6
+95% lower,0.104155
+95% upper,1
+code yes,"first 5, second 5, both 4"
+code no,"first 5, second 5, both 4"
+"mixed up most, 2 times",yes and no

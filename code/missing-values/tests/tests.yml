@@ -1,0 +1,27 @@
+- case: the example, usual teaching and practice with feedback
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: eight people that can be checked by hand
+  files: [code/missing-values/tests/files/tiny.csv]
+  settings: {file: tiny.csv, first: a, second: b, lower_by: 2}
+  answers: answers-tiny.csv
+- case: the outcome is complete
+  files: [code/missing-values/tests/files/none_missing.csv]
+  settings: {file: none_missing.csv, first: a, second: b}
+  stops: No value of the outcome is missing.
+- case: text in the outcome column
+  files: [code/missing-values/tests/files/text.csv]
+  settings: {file: text.csv, first: a, second: b}
+  stops: A number column holds text.
+- case: a group with one value
+  files: [code/missing-values/tests/files/one_value.csv]
+  settings: {file: one_value.csv, first: a, second: b}
+  stops: Each group needs at least two values.
+- case: a group name that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {second: Feedback}
+  stops: A group in the settings is not in the data.
+- case: the file before it was cleaned
+  files: [data/graph-reading/study_raw.csv]
+  settings: {file: study_raw.csv}
+  stops: An id appears twice.

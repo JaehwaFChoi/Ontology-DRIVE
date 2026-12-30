@@ -1,0 +1,51 @@
+label,value
+groups of factor a,"feedback, usual"
+groups of factor b,"10, 9"
+factor a,method
+a 1,usual
+a 2,feedback
+factor b,grade
+b 1,9
+b 2,10
+sums of squares for a and b,type 2
+left out,0
+n a1 b1,2
+mean a1 b1,2
+sd a1 b1,1.41421
+n a1 b2,2
+mean a1 b2,3
+sd a1 b2,1.41421
+n a2 b1,2
+mean a2 b1,4
+sd a2 b1,1.41421
+n a2 b2,2
+mean a2 b2,9
+sd a2 b2,1.41421
+SS a,32
+df a,1
+F a,16
+p a,0.0161301
+partial eta squared a,0.8
+SS b,18
+df b,1
+F b,9
+p b,0.039942
+partial eta squared b,0.692308
+SS a by b,8
+df a by b,1
+F a by b,4
+p a by b,0.116117
+partial eta squared a by b,0.5
+SS within,8
+df within,4
+MS within,2
+type 1 F a,16
+type 3 F a,16
+type 1 F b,9
+type 3 F b,9
+type 1 F a by b,4
+type 3 F a by b,4
+F of a in b1,2
+p of a in b1,0.2302
+F of a in b2,18
+p of a in b2,0.0132356

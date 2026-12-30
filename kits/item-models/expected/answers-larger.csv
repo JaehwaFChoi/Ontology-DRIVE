@@ -1,0 +1,49 @@
+label,value
+pairs of heights,55
+"left out, the bars are equal",10
+"left out, a bar ends between two lines",9
+"left out, the bars look almost alike",1
+"left out, not a whole number of times",0
+"left out, an option is a long decimal",0
+"left out, two ways lead to one number",0
+"left out, fewer than three believable mistakes",0
+items written,35
+key at A,9
+key at B,9
+key at C,9
+key at D,8
+"item01, key A",Tuesday | Friday | The same on both days | The graph does not show it
+"item02, key B",Tuesday | Friday | The graph does not show it | The same on both days
+"item03, key C",The same on both days | The graph does not show it | Tuesday | Friday
+"item04, key D",The graph does not show it | The same on both days | Tuesday | Friday
+"item05, key B",The same on both days | Tuesday | Friday | The graph does not show it
+"item06, key A",Friday | The same on both days | The graph does not show it | Tuesday
+"item07, key D",Friday | The graph does not show it | The same on both days | Tuesday
+"item08, key C",The graph does not show it | Tuesday | Friday | The same on both days
+"item09, key A",Tuesday | The graph does not show it | Friday | The same on both days
+"item10, key B",The graph does not show it | Friday | The same on both days | Tuesday
+"item11, key C",Friday | The same on both days | Tuesday | The graph does not show it
+"item12, key D",The same on both days | Tuesday | The graph does not show it | Friday
+"item13, key A",Friday | Tuesday | The same on both days | The graph does not show it
+"item14, key B",Friday | Tuesday | The graph does not show it | The same on both days
+"item15, key C",The same on both days | The graph does not show it | Friday | Tuesday
+"item16, key D",The graph does not show it | The same on both days | Friday | Tuesday
+"item17, key B",The same on both days | Friday | Tuesday | The graph does not show it
+"item18, key A",Tuesday | The same on both days | The graph does not show it | Friday
+"item19, key D",Tuesday | The graph does not show it | The same on both days | Friday
+"item20, key C",The graph does not show it | Friday | Tuesday | The same on both days
+"item21, key A",Friday | The graph does not show it | Tuesday | The same on both days
+"item22, key B",The graph does not show it | Tuesday | The same on both days | Friday
+"item23, key C",Tuesday | The same on both days | Friday | The graph does not show it
+"item24, key D",The same on both days | Friday | The graph does not show it | Tuesday
+"item25, key A",Tuesday | Friday | The same on both days | The graph does not show it
+"item26, key B",Tuesday | Friday | The graph does not show it | The same on both days
+"item27, key C",The same on both days | The graph does not show it | Tuesday | Friday
+"item28, key D",The graph does not show it | The same on both days | Tuesday | Friday
+"item29, key B",The same on both days | Tuesday | Friday | The graph does not show it
+"item30, key A",Friday | The same on both days | The graph does not show it | Tuesday
+"item31, key D",Friday | The graph does not show it | The same on both days | Tuesday
+"item32, key C",The graph does not show it | Tuesday | Friday | The same on both days
+"item33, key A",Tuesday | The graph does not show it | Friday | The same on both days
+"item34, key B",The graph does not show it | Friday | The same on both days | Tuesday
+"item35, key C",Friday | The same on both days | Tuesday | The graph does not show it

@@ -1,0 +1,21 @@
+label,value
+people,4
+items,9
+answers left blank,0
+answers that are not an option,0
+people who stand in the file twice,0
+people with one letter everywhere,1
+options nobody chose,12
+right answers t1,2
+right answers t2,2
+right answers t3,3
+right answers t4,3
+right answers t5,2
+right answers t6,2
+right answers t7,1
+right answers t8,2
+right answers t9,1
+look at (not an option),none
+look at (twice),none
+look at (one letter everywhere),K3
+look at (nobody chose),"t1 D, t2 C, t2 D, t3 A, t3 D, t4 A, t4 C, t5 D, t6 C, t6 D, t8 C, t9 C"

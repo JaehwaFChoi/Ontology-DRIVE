@@ -1,0 +1,58 @@
+# Composed for this survey. No student wrote them. code|answer to "What would have helped you to learn more this term?"
+# T time and workload, P people and contact, E explanations and teaching, M materials, H health and sleep, S space and money, N nothing, O other
+T|More time. I work twenty hours a week.
+T|Fewer deadlines in the same week.
+T|if the quizzes had not all been on mondays
+T|A plan at the start that shows how much work each week is.
+T|Starting earlier. That was my own fault.
+T|Less homework in my other courses.
+TH|I was always behind and slept badly because of it.
+T|An extra week before the final.
+P|Knowing somebody in the course.
+P|A study group that meets when I am on campus.
+P|I only go to campus twice a week, so I never met anyone.
+P|People to ask who are a year ahead of me.
+P|A smaller class where the teacher knows my name.
+P|a partner for the homework
+PT|The study group was at 5 pm. That's when I work.
+P|Somebody who notices when you stop coming.
+P|More talking with each other in class.
+E|Slower explanations with more examples.
+E|Worked solutions, not only the final answers.
+E|I'd like to know why an answer is wrong, not just that it is wrong.
+E|The lectures went too fast after week 4.
+E|More practice before the test, with feedback.
+E|examples from real life
+E|If the teacher had asked us questions during the lecture.
+E|A review of the math we were supposed to know already.
+EP|Office hours where you can come with a friend. Alone I don't dare to ask.
+E|Clear goals for every lecture.
+E|Somebody explaining the first chapter again.
+M|Recordings of the lectures.
+M|Slides before the class and not after it.
+M|A cheaper textbook.
+M|A list of the most important terms.
+M|The website was a mess. I missed two assignments because of that.
+M|old exams to practice with
+ME|Short videos that explain one thing each.
+M|Subtitles. English is my third language.
+H|Sleep.
+H|I had the flu for two weeks and never caught up.
+H|Less stress.
+H|More sleep, honestly. I studied at night.
+H|Help with my anxiety before tests.
+HT|I can't concentrate after a night shift.
+S|A quiet place to study. At home there are five of us.
+S|A laptop that works.
+S|A shorter way to college. I need 90 minutes.
+S|Better internet at home.
+SP|A room on campus where we could meet in the evening.
+S|Money, so that I could work less.
+N|Nothing, it was a good course.
+N|I learned a lot. No complaints.
+N|Nothing.
+N|I am happy with how it went.
+O|Not sure.
+O|A different subject.
+O|Better coffee.
+O|I don't know, I still have to think about this.

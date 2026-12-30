@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Save SVG graphs as PNG</title>
+<style>body { font: 16px sans-serif; margin: 2em; max-width: 40em } img { max-width: 480px; display: block; margin: 1em 0 }</style>
+<h1>Save SVG graphs as PNG</h1>
+<p>Choose one or more SVG files. Each is saved as a PNG file, three times as large, so that it stays sharp. Nothing is sent anywhere: the page works without the internet.</p>
+<p><label>SVG files: <input id="files" type="file" accept=".svg" multiple></label></p>
+<p id="state" role="status"></p>
+<div id="pictures"></div>
+<script>
+const SCALE = 3;
+const state = document.getElementById("state");
+document.getElementById("files").onchange = async function () {
+  let done = 0;
+  for (const file of this.files) {
+    const image = new Image();
+    image.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(await file.text());
+    try { await image.decode(); } catch (e) { state.textContent = "Not a picture: " + file.name; return; }
+    const box = (await file.text()).match(/viewBox="0 0 (\S+) (\S+)"/);
+    const canvas = document.createElement("canvas");
+    canvas.width = SCALE * (box ? box[1] : image.width);
+    canvas.height = SCALE * (box ? box[2] : image.height);
+    canvas.getContext("2d").drawImage(image, 0, 0, canvas.width, canvas.height);
+    const link = document.createElement("a");
+    link.href = canvas.toDataURL("image/png");
+    link.download = file.name.replace(/\.svg$/i, "") + ".png";
+    link.click();
+    const shown = new Image();
+    shown.src = link.href;
+    shown.alt = link.download;
+    document.getElementById("pictures").append(shown);
+    done += 1;
+    await new Promise(r => setTimeout(r, 300));
+  }
+  state.textContent = "Saved: " + done;
+};
+</script>
+</html>

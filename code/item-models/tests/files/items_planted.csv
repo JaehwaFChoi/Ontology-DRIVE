@@ -1,0 +1,7 @@
+graph,model,stem,A,B,C,D,key,A_from,B_from,C_from,D_from
+item01,difference,The graph shows the number of visitors at a zoo on two days. How many more visitors were there on Tuesday than on Friday?,16,8,32,24,A,key,scale-step,adds,reads-one-bar
+item02,difference,The graph shows the number of swimmers at a swimming pool on two days. How many more swimmers were there on Friday than on Tuesday?,16,32,40,48,D,scale-step,key,reads-one-bar,adds
+item03,difference,The graph shows the number of guests at a hotel on two days. How many more guests were there on Tuesday than on Friday?,56,48,40,20,C,adds,reads-one-bar,key,scale-step
+item04,difference,The graph shows the number of visitors at a museum on two days. How many more visitors were there on Friday than on Tuesday?,40,64,8,16,D,reads-one-bar,adds,scale-step,key
+item05,difference,The graph shows the number of passengers at a bus stop on two days. How many more passengers were there on Tuesday than on Friday?,24,72,48,24,A,key,adds,reads-one-bar,scale-step
+item06,difference,The graph shows the number of players at a chess club on two days. How many more players were there on Friday than on Tuesday?,48,4,8,88,C,reads-one-bar,scale-step,key,adds

@@ -1,0 +1,42 @@
+label,value
+turned items,"c3, c6, c8"
+people with answers,224
+all items answered,190
+missing answers,36
+same answer to every item,4
+c1 mean,3.06316
+c1 sd,1.09651
+c1 with the rest,0.724563
+alpha without c1,0.903847
+c2 mean,2.99474
+c2 sd,1.05659
+c2 with the rest,0.754073
+alpha without c2,0.901383
+c3 mean,2.95263
+c3 sd,1.07046
+c3 with the rest,0.729794
+alpha without c3,0.903387
+c4 mean,3.19474
+c4 sd,1.01782
+c4 with the rest,0.681216
+alpha without c4,0.90735
+c5 mean,2.99474
+c5 sd,1.08133
+c5 with the rest,0.805644
+alpha without c5,0.896884
+c6 mean,3.04211
+c6 sd,1.14933
+c6 with the rest,0.643427
+alpha without c6,0.91124
+c7 mean,3.42105
+c7 sd,1.04481
+c7 with the rest,0.779041
+alpha without c7,0.899363
+c8 mean,2.94737
+c8 sd,1.01177
+c8 with the rest,0.656296
+alpha without c8,0.909292
+alpha,0.91513
+people with a score,224
+score mean,3.09705
+score sd,0.863002

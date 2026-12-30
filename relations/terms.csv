@@ -1,0 +1,15 @@
+task,vocabulary,term,label
+two-means,STATO,STATO:0000304,two sample t-test with unequal variance
+paired-means,STATO,STATO:0000095,paired t-test
+one-way-anova,STATO,STATO:0000044,one-way ANOVA
+two-way-anova,STATO,STATO:0000045,two-way ANOVA
+repeated-measures,STATO,STATO:0000260,repeated measure ANOVA
+rank-tests,STATO,STATO:0000076,Mann-Whitney U-test
+rank-tests,STATO,STATO:0000094,Kruskal Wallis test
+rank-tests,STATO,STATO:0000092,Wilcoxon signed rank test
+chi-square,STATO,STATO:0000081,Pearson's Chi square test of independence between categorical variables
+correlation,STATO,STATO:0000280,Pearson's correlation coefficient
+regression,STATO,STATO:0000108,linear regression for analysis of continuous dependent variable
+logistic-regression,STATO,STATO:0000149,binomial logistic regression for analysis of dichotomous dependent variable
+agreement,STATO,STATO:0000630,Cohen's kappa
+sample-size,STATO,STATO:0000097,statistical test power analysis

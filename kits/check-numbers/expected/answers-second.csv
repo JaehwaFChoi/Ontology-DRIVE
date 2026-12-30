@@ -1,0 +1,12 @@
+label,value
+"1. 1,240 (line 1)",n [second-output.txt]
+2. .92 (line 1),alpha [second-output.txt]
+3. 61.3% (line 2),share correct [second-output.txt]
+4. .03 (line 2),"p, usual - practice [second-output.txt]"
+5. 3 (line 2),sd 2 [output.txt]; difference (2 - 1) [output.txt]; mean of the group [second-output.txt]
+6. -4.04 (line 3),OTHER SIGN; 95% upper [output.txt]
+7. < .05 (line 3),"Welch p [output.txt]; pooled p [output.txt]; Levene p [output.txt]; p, usual - practice [second-output.txt]"
+numbers checked,7
+found,6
+found with the other sign,1
+not found,0

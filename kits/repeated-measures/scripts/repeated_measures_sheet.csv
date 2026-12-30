@@ -1,0 +1,34 @@
+cell,fill,what,formula,label
+Study!R2,Study!R2:T241,"Pretest, if all three scores are there","=IF(COUNT($E2:$G2) = 3, E2, """")",
+Study!U2,Study!U2:U241,Mean of the person,"=IF(COUNT($E2:$G2) = 3, AVERAGE(R2:T2), """")",
+Study!W2,,People with every score,=COUNT(U2:U241),people with every score
+Study!W3,,Mean of the first occasion,=AVERAGE(R2:R241),mean 1
+Study!W4,,Mean of the second occasion,=AVERAGE(S2:S241),mean 2
+Study!W5,,Mean of the third occasion,=AVERAGE(T2:T241),mean 3
+Study!W6,,SS occasions: people times squared distances of the means,=W2 * DEVSQ(W3:W5),SS occasions
+Study!W7,,SS people: occasions times squared distances of the persons' means,=3 * DEVSQ(U2:U241),SS people
+Study!W8,,SS error: what is left,=DEVSQ(R2:T241) - W6 - W7,SS error
+Study!W9,,"Degrees of freedom, error",=2 * (W2 - 1),df error
+Study!W10,,F,=(W6 / 2) / (W8 / W9),F
+Study!W11,,p without correction,"=F.DIST.RT(W10, 2, W9)",p without correction
+Study!Y2,,Variance of occasion 1,"=COVARIANCE.S(R2:R241, R2:R241)",
+Study!Z2,,Covariance of occasions 1 and 2,"=COVARIANCE.S(R2:R241, S2:S241)",
+Study!AA2,,Covariance of occasions 1 and 3,"=COVARIANCE.S(R2:R241, T2:T241)",
+Study!Y3,,Covariance of occasions 2 and 1,"=COVARIANCE.S(S2:S241, R2:R241)",
+Study!Z3,,Variance of occasion 2,"=COVARIANCE.S(S2:S241, S2:S241)",
+Study!AA3,,Covariance of occasions 2 and 3,"=COVARIANCE.S(S2:S241, T2:T241)",
+Study!Y4,,Covariance of occasions 3 and 1,"=COVARIANCE.S(T2:T241, R2:R241)",
+Study!Z4,,Covariance of occasions 3 and 2,"=COVARIANCE.S(T2:T241, S2:S241)",
+Study!AA4,,Variance of occasion 3,"=COVARIANCE.S(T2:T241, T2:T241)",
+Study!W12,,"Greenhouse-Geisser epsilon, from the nine variances and covariances",=9 * ((Y2 + Z3 + AA4)/3 - AVERAGE(Y2:AA4))^2 / (2 * (SUMSQ(Y2:AA4) - 6 * (AVERAGE(Y2:AA2)^2 + AVERAGE(Y3:AA3)^2 + AVERAGE(Y4:AA4)^2) + 9 * AVERAGE(Y2:AA4)^2)),Greenhouse-Geisser epsilon
+Study!W13,,p with the correction (BETADIST keeps the decimals of the degrees of freedom),"=BETADIST(W9 / (W9 + 2 * W10), W9 * W12 / 2, 2 * W12 / 2)",p (GG)
+Study!W14,,Partial eta squared,=W6 / (W6 + W8),partial eta squared
+Study!W15,,Change from occasion 1 to occasion 2,=W4 - W3,change (2 - 1)
+Study!W16,,t of this change,=W15 / SQRT((Y2 + Z3 - 2*Z2) / W2),t (2 - 1)
+Study!W17,,Bonferroni p of this change,"=MIN(1, 3 * T.DIST.2T(ABS(W16), W2 - 1))",Bonferroni p (2 - 1)
+Study!W18,,Change from occasion 1 to occasion 3,=W5 - W3,change (3 - 1)
+Study!W19,,t of this change,=W18 / SQRT((Y2 + AA4 - 2*AA2) / W2),t (3 - 1)
+Study!W20,,Bonferroni p of this change,"=MIN(1, 3 * T.DIST.2T(ABS(W19), W2 - 1))",Bonferroni p (3 - 1)
+Study!W21,,Change from occasion 2 to occasion 3,=W5 - W4,change (3 - 2)
+Study!W22,,t of this change,=W21 / SQRT((Z3 + AA4 - 2*AA3) / W2),t (3 - 2)
+Study!W23,,Bonferroni p of this change,"=MIN(1, 3 * T.DIST.2T(ABS(W22), W2 - 1))",Bonferroni p (3 - 2)

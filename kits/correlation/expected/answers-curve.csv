@@ -1,0 +1,17 @@
+label,value
+first,x
+second,y
+rows in the file,9
+rows left out,0
+n,9
+first smallest,1
+first largest,9
+second smallest,0
+second largest,25
+r,0.661783
+95% lower,-0.00417329
+95% upper,0.921084
+t,2.3355
+df,7
+p,0.0521898
+Spearman rho,0.540128

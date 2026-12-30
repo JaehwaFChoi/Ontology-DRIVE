@@ -1,0 +1,18 @@
+label,value
+groups in the file,"feedback, practice, usual"
+group 1,usual
+group 2,feedback
+n 1,74
+missing 1,6
+median 1,11
+mean rank 1,61.6554
+n 2,76
+missing 2,4
+median 2,14
+mean rank 2,88.9803
+Kruskal-Wallis H,14.9168
+df,1
+p,0.000112357
+chance of higher (2 over 1),0.682166
+Mann-Whitney U (2 over 1),3836.5
+Bonferroni p (2 over 1),0.000112357

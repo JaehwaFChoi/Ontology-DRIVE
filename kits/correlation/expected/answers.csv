@@ -1,0 +1,17 @@
+label,value
+first,practice_minutes
+second,posttest
+rows in the file,240
+rows left out,19
+n,221
+first smallest,20
+first largest,183
+second smallest,2
+second largest,20
+r,0.227399
+95% lower,0.0983798
+95% upper,0.348899
+t,3.45573
+df,219
+p,0.000659016
+Spearman rho,0.220178

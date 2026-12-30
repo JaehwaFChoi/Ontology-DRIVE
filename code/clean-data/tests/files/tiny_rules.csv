@@ -1,0 +1,4 @@
+column,kind,low,high,allowed
+id,id,,,
+group,name,,,red|blue
+score,number,0,10,

@@ -1,0 +1,9 @@
+label,value
+labels,8
+answers,1
+"by hand, same",6
+"by hand, different",2
+"by hand, missing",0
+"by hand, first difference",c
+"c, by hand",.05 (key 0.044)
+"f, by hand",.04 (key <.001)

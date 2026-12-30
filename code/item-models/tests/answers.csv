@@ -1,0 +1,46 @@
+label,value
+pairs of heights,55
+"left out, the bars are equal",10
+"left out, a bar ends between two lines",9
+"left out, the bars look almost alike",1
+"left out, not a whole number of times",0
+"left out, an option is a long decimal",0
+"left out, two ways lead to one number",7
+"left out, fewer than three believable mistakes",0
+items written,28
+key at A,7
+key at B,7
+key at C,7
+key at D,7
+key is the smallest option,5
+key is the second smallest option,17
+key is the second largest option,6
+key is the largest option,0
+"item01, key A",4 | 2 | 20 | 12
+"item02, key B",6 | 12 | 20 | 28
+"item03, key C",34 | 26 | 18 | 9
+"item04, key D",32 | 40 | 12 | 24
+"item05, key B",40 | 32 | 16 | 8
+"item06, key A",40 | 48 | 8 | 20
+"item07, key D",28 | 12 | 16 | 4
+"item08, key C",12 | 32 | 8 | 20
+"item09, key A",14 | 26 | 7 | 38
+"item10, key B",32 | 20 | 44 | 10
+"item11, key C",14 | 40 | 28 | 12
+"item12, key D",48 | 18 | 12 | 36
+"item13, key A",4 | 36 | 20 | 16
+"item14, key B",40 | 8 | 16 | 24
+"item15, key C",26 | 16 | 10 | 42
+"item16, key D",16 | 40 | 12 | 24
+"item17, key B",44 | 4 | 2 | 24
+"item18, key A",6 | 46 | 26 | 3
+"item19, key D",6 | 20 | 32 | 12
+"item20, key C",20 | 14 | 28 | 48
+"item21, key A",8 | 24 | 4 | 32
+"item22, key B",24 | 16 | 40 | 8
+"item23, key C",3 | 32 | 6 | 26
+"item24, key D",40 | 7 | 26 | 14
+"item25, key A",22 | 11 | 48 | 26
+"item26, key B",4 | 8 | 32 | 40
+"item27, key C",48 | 32 | 16 | 8
+"item28, key D",40 | 48 | 4 | 8

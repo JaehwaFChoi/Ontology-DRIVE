@@ -1,0 +1,49 @@
+label,value
+groups in the file,"feedback, practice, usual"
+group 1,usual
+group 2,practice
+group 3,feedback
+n 1,74
+missing 1,6
+mean 1,11.2568
+sd 1,4.2782
+n 2,74
+missing 2,6
+mean 2,12.9054
+sd 2,3.74959
+n 3,76
+missing 3,4
+mean 3,14.0395
+sd 3,3.45038
+SS between,293.154
+SS within,3255.34
+df between,2
+df within,221
+MS between,146.577
+MS within,14.73
+F,9.9509
+p,7.27816e-05
+eta squared,0.0826137
+omega squared,0.0740044
+Levene F,2.8265
+Levene p,0.0613629
+Welch F,9.54559
+Welch df within,145.808
+Welch p,0.000127121
+difference (2 - 1),1.64865
+Tukey lower (2 - 1),0.159829
+Tukey upper (2 - 1),3.13747
+Tukey p (2 - 1),0.0258723
+difference (3 - 1),2.78272
+Tukey lower (3 - 1),1.30372
+Tukey upper (3 - 1),4.26171
+Tukey p (3 - 1),4.22243e-05
+difference (3 - 2),1.13407
+Tukey lower (3 - 2),-0.344925
+Tukey upper (3 - 2),2.61306
+Tukey p (3 - 2),0.16888
+planned difference,2.78272
+planned 95% lower,1.54746
+planned 95% upper,4.01798
+planned t,4.4396
+planned p,1.42321e-05

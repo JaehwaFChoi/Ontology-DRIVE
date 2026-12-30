@@ -1,0 +1,19 @@
+- case: the study, pretest
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: another file and another column, one empty cell
+  files: [code/first-run/tests/files/small.csv]
+  settings: {file: small.csv, column: score}
+  answers: small.csv
+- case: a column name that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {column: Pretest}
+  stops: There is no column named Pretest
+- case: a word in a column of numbers
+  files: [code/first-run/tests/files/text.csv]
+  settings: {file: text.csv, column: score}
+  stops: The column score holds text, such as absent
+- case: a column without a value
+  files: [code/first-run/tests/files/empty.csv]
+  settings: {file: empty.csv, column: score}
+  stops: The column score is empty

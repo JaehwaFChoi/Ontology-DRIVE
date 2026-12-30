@@ -1,0 +1,24 @@
+label,value
+groups in the file,"feedback, usual"
+group 1,usual
+group 2,feedback
+n 1,3
+n 2,3
+missing 1,0
+missing 2,1
+mean 1,6
+mean 2,11
+sd 1,2
+sd 2,2.64575
+difference (2 - 1),5
+95% lower,-0.476133
+95% upper,10.4761
+Welch t,2.61116
+Welch df,3.72308
+Welch p,0.0638112
+pooled t,2.61116
+pooled df,4
+pooled p,0.0593473
+Levene F,0.571429
+Levene p,0.491767
+Cohen's d,2.13201

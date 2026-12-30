@@ -1,0 +1,57 @@
+label,value
+outcome,posttest
+predictor 1,feedback against usual
+predictor 2,practice against usual
+predictor 3,pretest
+predictor 4,practice_minutes
+rows in the file,240
+rows left out,19
+n,221
+b 0,2.51899
+standard error 0,0.743172
+95% lower 0,1.05419
+95% upper 0,3.98379
+t 0,3.38951
+p 0,0.000832242
+b 1,2.08867
+standard error 1,0.484257
+95% lower 1,1.13419
+95% upper 1,3.04314
+t 1,4.31314
+p 1,2.44831e-05
+b 2,0.446205
+standard error 2,0.487188
+95% lower 2,-0.514046
+95% upper 2,1.40646
+t 2,0.915878
+p 2,0.360752
+b 3,0.684606
+standard error 3,0.0455214
+95% lower 3,0.594883
+95% upper 3,0.774329
+t 3,15.0392
+p 3,1.88118e-35
+b 4,0.0179064
+standard error 4,0.00742958
+95% lower 4,0.00326267
+95% upper 4,0.0325502
+t 4,2.41015
+p 4,0.0167834
+df,216
+R squared,0.556664
+adjusted R squared,0.548454
+typical residual,2.66712
+F for the groups,11.3184
+df for the groups,2
+p for the groups,2.11519e-05
+n of usual,73
+adjusted mean of usual,11.8345
+n of feedback,74
+adjusted mean of feedback,13.9231
+n of practice,74
+adjusted mean of practice,12.2807
+VIF of pretest,1.01521
+VIF of practice_minutes,1.28387
+F for different slopes,2.82817
+p for different slopes,0.0257577
+largest Cook's distance,0.0430912

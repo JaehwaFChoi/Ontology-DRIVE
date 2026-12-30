@@ -1,0 +1,28 @@
+- case: the example for groups, one statement of the questionnaire
+  script: rank_groups
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: two groups only
+  script: rank_groups
+  files: [data/graph-reading/study.csv]
+  settings: {outcome: posttest, order: "usual, feedback"}
+  answers: answers-two-groups.csv
+- case: the example for pairs, pretest and posttest
+  script: rank_pairs
+  files: [data/graph-reading/study.csv]
+  answers: answers-pairs.csv
+- case: a group that is not in the file
+  script: rank_groups
+  files: [data/graph-reading/study.csv]
+  settings: {order: "usual, Feedback"}
+  stops: A group in the settings is not in the data.
+- case: very small groups
+  script: rank_groups
+  files: [code/rank-tests/tests/files/few.csv]
+  settings: {file: few.csv, order: "usual, feedback"}
+  stops: "Under 5 values in a group: use an exact test."
+- case: a column that is not in the file
+  script: rank_pairs
+  files: [data/graph-reading/study.csv]
+  settings: {second: after}
+  stops: A column in the settings is not in the file.

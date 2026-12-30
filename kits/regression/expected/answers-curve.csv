@@ -1,0 +1,31 @@
+label,value
+outcome,y
+predictor,x
+rows in the file,9
+rows left out,0
+n,9
+predictor smallest,1
+predictor largest,9
+outcome smallest,0
+outcome largest,25
+intercept,-2.33333
+slope,2
+standard error of the slope,0.856349
+95% lower,-0.0249432
+95% upper,4.02494
+t,2.3355
+df,7
+p,0.0521898
+r squared,0.437956
+typical residual,6.63325
+predict at,3
+prediction,3.66667
+"mean of such people, lower",-2.94677
+"mean of such people, upper",10.2801
+"one such person, lower",-13.3557
+"one such person, upper",20.689
+"strongest pull, predictor value",9
+"strongest pull, outcome value",25
+its Cook's distance,0.965909
+slope without it,1
+p without it,0.26657

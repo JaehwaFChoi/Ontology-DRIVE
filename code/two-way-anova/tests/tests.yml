@@ -1,0 +1,31 @@
+- case: the example, three ways of teaching and three grades
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: eight values that can be checked by hand (the three F are 16, 9 and 4)
+  files: [code/two-way-anova/tests/files/tiny.csv]
+  settings: {file: tiny.csv, order_a: "usual, feedback", order_b: "9, 10"}
+  answers: answers-tiny.csv
+- case: the two factors in the other order
+  files: [data/graph-reading/study.csv]
+  settings: {factor_a: grade, order_a: "9, 10, 11", factor_b: method, order_b: "usual, practice, feedback"}
+  answers: answers-other-order.csv
+- case: a grade that is not in the settings
+  files: [data/graph-reading/study.csv]
+  settings: {order_b: "9, 10"}
+  stops: The groups in the file are not those in order.
+- case: a column that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {factor_b: school}
+  stops: A column in the settings is not in the file.
+- case: text in the outcome column
+  files: [code/two-way-anova/tests/files/text.csv]
+  settings: {file: text.csv, order_a: "usual, feedback", order_b: "9, 10"}
+  stops: The outcome column holds text.
+- case: a cell with one value
+  files: [code/two-way-anova/tests/files/empty-cell.csv]
+  settings: {file: empty-cell.csv, order_a: "usual, feedback", order_b: "9, 10"}
+  stops: Each cell needs at least two values.
+- case: the file before it was cleaned
+  files: [data/graph-reading/study_raw.csv]
+  settings: {file: study_raw.csv}
+  stops: An id appears twice.

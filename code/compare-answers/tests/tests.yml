@@ -1,0 +1,23 @@
+- case: three made-up answers beside the tested code of two-means
+  files: [code/compare-answers/tests/files/answers.csv]
+  answers: answers.csv
+- case: rounding, small numbers written in two ways, a typeset minus sign, words
+  files: [code/compare-answers/tests/files/small.csv]
+  settings: {file: small.csv}
+  answers: answers-small.csv
+- case: a label that stands there twice
+  files: [code/compare-answers/tests/files/repeated.csv]
+  settings: {file: repeated.csv}
+  stops: A label appears twice.
+- case: an empty cell in the key
+  files: [code/compare-answers/tests/files/empty-key.csv]
+  settings: {file: empty-key.csv}
+  stops: The key has an empty cell.
+- case: a key that is not in the file
+  files: [code/compare-answers/tests/files/answers.csv]
+  settings: {key: R}
+  stops: The file needs a column label and the column named in key.
+- case: no answer beside the key
+  files: [code/compare-answers/tests/files/no-answer.csv]
+  settings: {file: no-answer.csv}
+  stops: There is no answer to compare.

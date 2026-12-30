@@ -1,0 +1,7 @@
+cell,fill,what,formula,label
+Study!T2,,Rows with both values,=SUMPRODUCT(ISNUMBER(D2:D241) * ISNUMBER(F2:F241)),n
+Study!T3,,Pearson correlation,"=CORREL(D2:D241, F2:F241)",r
+Study!T4,,t,=T3 * SQRT((T2 - 2) / (1 - T3^2)),t
+Study!T5,,p,"=T.DIST.2T(ABS(T4), T2 - 2)",p
+Study!T6,,"95% interval, lower end",=TANH(ATANH(T3) - NORM.S.INV(0.975) / SQRT(T2 - 3)),95% lower
+Study!T7,,"95% interval, upper end",=TANH(ATANH(T3) + NORM.S.INV(0.975) / SQRT(T2 - 3)),95% upper

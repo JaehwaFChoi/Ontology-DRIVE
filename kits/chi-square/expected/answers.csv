@@ -1,0 +1,46 @@
+label,value
+rows in the file,"feedback, practice, usual"
+columns in the file,"no, yes"
+row 1,usual
+row 2,practice
+row 3,feedback
+column 1,yes
+column 2,no
+n,224
+left out,16
+count r1 c1,34
+percent of row r1 c1,45.9459
+expected r1 c1,47.5714
+adjusted residual r1 c1,-4.02355
+count r1 c2,40
+percent of row r1 c2,54.0541
+expected r1 c2,26.4286
+adjusted residual r1 c2,4.02355
+count r2 c1,50
+percent of row r2 c1,67.5676
+expected r2 c1,47.5714
+adjusted residual r2 c1,0.720004
+count r2 c2,24
+percent of row r2 c2,32.4324
+expected r2 c2,26.4286
+adjusted residual r2 c2,-0.720004
+count r3 c1,60
+percent of row r3 c1,78.9474
+expected r3 c1,48.8571
+adjusted residual r3 c1,3.28174
+count r3 c2,16
+percent of row r3 c2,21.0526
+expected r3 c2,27.1429
+adjusted residual r3 c2,-3.28174
+smallest expected count,26.4286
+expected counts under 5,0
+chi-square,18.3038
+df,2
+p,0.000106019
+Cramer's V,0.285855
+chi-square (rows 1 and 2),7.04762
+Bonferroni p (rows 1 and 2),0.0238112
+chi-square (rows 1 and 3),17.4536
+Bonferroni p (rows 1 and 3),8.832e-05
+chi-square (rows 2 and 3),2.48287
+Bonferroni p (rows 2 and 3),0.345277

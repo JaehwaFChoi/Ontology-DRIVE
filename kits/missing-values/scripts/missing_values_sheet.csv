@@ -1,0 +1,40 @@
+cell,fill,what,formula,label
+Study!T2,Study!T2:T241,"The outcome, only when no cell of the row is empty","=IF(COUNTBLANK(A2:Q2) = 0, F2, """")",
+Study!U2,Study!U2:U241,"The outcome, the mean of all where it is missing","=IF(F2 = """", AVERAGE(F$2:F$241), F2)",
+Study!X2,,People in the first group,"=COUNTIF(B2:B241, ""usual"")",people 1
+Study!X3,,People in the second group,"=COUNTIF(B2:B241, ""feedback"")",people 2
+Study!X4,,Missing in the first group,=COUNTBLANK(F2:F81),missing 1
+Study!X5,,Missing in the second group,=COUNTBLANK(F162:F241),missing 2
+Study!X6,,"Percent missing, first group",=100 * X4 / X2,percent missing 1
+Study!X7,,"Percent missing, second group",=100 * X5 / X3,percent missing 2
+Study!X8,,Missing in all groups,=COUNTBLANK(F2:F241),"missing, all groups"
+Study!X9,,Mean pretest of those with a posttest,"=AVERAGEIF(F2:F241, ""<>"", E2:E241)","known mean, outcome there"
+Study!X10,,Mean pretest of those without,"=SUMPRODUCT((F2:F241 = """") * E2:E241) / X8","known mean, outcome missing"
+Study!X11,,"Number, first group, values we have",=COUNT(F2:F81),"n 1, values we have"
+Study!X12,,"Number, second group, values we have",=COUNT(F162:F241),"n 2, values we have"
+Study!X13,,"Standard deviation, first group, values we have",=STDEV.S(F2:F81),"sd 1, values we have"
+Study!X14,,"Standard deviation, second group, values we have",=STDEV.S(F162:F241),"sd 2, values we have"
+Study!X15,,"Difference of the means, values we have",=AVERAGE(F162:F241) - AVERAGE(F2:F81),"difference, values we have"
+Study!X16,,"95% interval, lower end, values we have","=X15 - T.INV.2T(0.05, X19) * X18","95% lower, values we have"
+Study!X17,,"95% interval, upper end, values we have","=X15 + T.INV.2T(0.05, X19) * X18","95% upper, values we have"
+Study!X18,,"Standard error, values we have",=SQRT(X13^2/X11 + X14^2/X12),
+Study!X19,,"Degrees of freedom, values we have",=X18^4 / ((X13^2/X11)^2/(X11 - 1) + (X14^2/X12)^2/(X12 - 1)),
+Study!X20,,"Number, first group, complete rows only",=COUNT(T2:T81),"n 1, complete rows only"
+Study!X21,,"Number, second group, complete rows only",=COUNT(T162:T241),"n 2, complete rows only"
+Study!X22,,"Standard deviation, first group, complete rows only",=STDEV.S(T2:T81),"sd 1, complete rows only"
+Study!X23,,"Standard deviation, second group, complete rows only",=STDEV.S(T162:T241),"sd 2, complete rows only"
+Study!X24,,"Difference of the means, complete rows only",=AVERAGE(T162:T241) - AVERAGE(T2:T81),"difference, complete rows only"
+Study!X25,,"95% interval, lower end, complete rows only","=X24 - T.INV.2T(0.05, X28) * X27","95% lower, complete rows only"
+Study!X26,,"95% interval, upper end, complete rows only","=X24 + T.INV.2T(0.05, X28) * X27","95% upper, complete rows only"
+Study!X27,,"Standard error, complete rows only",=SQRT(X22^2/X20 + X23^2/X21),
+Study!X28,,"Degrees of freedom, complete rows only",=X27^4 / ((X22^2/X20)^2/(X20 - 1) + (X23^2/X21)^2/(X21 - 1)),
+Study!X29,,"Number, first group, mean filled in",=COUNT(U2:U81),"n 1, mean filled in"
+Study!X30,,"Number, second group, mean filled in",=COUNT(U162:U241),"n 2, mean filled in"
+Study!X31,,"Standard deviation, first group, mean filled in",=STDEV.S(U2:U81),"sd 1, mean filled in"
+Study!X32,,"Standard deviation, second group, mean filled in",=STDEV.S(U162:U241),"sd 2, mean filled in"
+Study!X33,,"Difference of the means, mean filled in",=AVERAGE(U162:U241) - AVERAGE(U2:U81),"difference, mean filled in"
+Study!X34,,"95% interval, lower end, mean filled in","=X33 - T.INV.2T(0.05, X37) * X36","95% lower, mean filled in"
+Study!X35,,"95% interval, upper end, mean filled in","=X33 + T.INV.2T(0.05, X37) * X36","95% upper, mean filled in"
+Study!X36,,"Standard error, mean filled in",=SQRT(X31^2/X29 + X32^2/X30),
+Study!X37,,"Degrees of freedom, mean filled in",=X36^4 / ((X31^2/X29)^2/(X29 - 1) + (X32^2/X30)^2/(X30 - 1)),
+Study!X38,,"Difference, if the missing of the second group are 3 points lower",=X15 - 3 * X5 / X3,"difference, if the missing of group 2 are lower"

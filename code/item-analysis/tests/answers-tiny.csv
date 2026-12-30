@@ -1,0 +1,29 @@
+label,value
+students,10
+items,4
+answers left blank,1
+mean score,2.3
+sd of scores,1.1595
+alpha,0.528926
+standard error of measurement,0.795822
+"high group, students",4
+"low group, students",3
+difficulty 1,1
+difficulty 2,0.5
+difficulty 3,0.4
+difficulty 4,0.4
+discrimination 1,0
+discrimination 2,1
+discrimination 3,0.75
+discrimination 4,0.75
+rest correlation 1,none
+rest correlation 2,0.534522
+rest correlation 3,0.344031
+rest correlation 4,0.344031
+alpha without 1,0.595041
+alpha without 2,0.214286
+alpha without 3,0.434783
+alpha without 4,0.434783
+items with a rest correlation below 0.2,none
+wrong options chosen by fewer than 5 in 100,"q1 B, q1 C, q1 D"
+wrong options the high group chose more often,none

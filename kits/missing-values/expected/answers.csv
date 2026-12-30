@@ -1,0 +1,40 @@
+label,value
+groups in the file,"feedback, practice, usual"
+group 1,usual
+group 2,feedback
+each difference,group 2 minus group 1
+known column,pretest
+filled in with,mean of all groups
+points lower for the missing of group 2,3
+missing in each column,"practice_minutes 3, posttest 16, followup 36, passed 16, c1 22, c2 20, c3 22, c4 17, c5 21, c6 20, c7 22, c8 20, confidence 16"
+people 1,80
+people 2,80
+missing 1,6
+missing 2,4
+percent missing 1,7.5
+percent missing 2,5
+"missing, all groups",16
+"known mean, outcome there",11.558
+"known mean, outcome missing",12.0625
+"n 1, values we have",74
+"n 2, values we have",76
+"sd 1, values we have",4.2782
+"sd 2, values we have",3.45038
+"difference, values we have",2.78272
+"95% lower, values we have",1.52611
+"95% upper, values we have",4.03932
+"n 1, complete rows only",53
+"n 2, complete rows only",52
+"sd 1, complete rows only",4.17688
+"sd 2, complete rows only",3.54182
+"difference, complete rows only",3.18215
+"95% lower, complete rows only",1.6839
+"95% upper, complete rows only",4.6804
+"n 1, mean filled in",80
+"n 2, mean filled in",80
+"sd 1, mean filled in",4.13142
+"sd 2, mean filled in",3.37385
+"difference, mean filled in",2.60636
+"95% lower, mean filled in",1.42814
+"95% upper, mean filled in",3.78459
+"difference, if the missing of group 2 are lower",2.63272

@@ -1,0 +1,55 @@
+- case: the example, method and pretest
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: method alone
+  files: [data/graph-reading/study.csv]
+  settings: {numbers: ""}
+  answers: answers-method-alone.csv
+- case: another reference group
+  files: [data/graph-reading/study.csv]
+  settings: {reference: feedback}
+  answers: answers-other-reference.csv
+- case: practice minutes added
+  files: [data/graph-reading/study.csv]
+  settings: {numbers: "pretest, practice_minutes"}
+  answers: answers-minutes-added.csv
+- case: the example with the people of the model with practice minutes
+  files: [data/graph-reading/study.csv]
+  settings: {same_rows_as: practice_minutes}
+  answers: answers-same-people.csv
+- case: six people, and one missing
+  files: [code/multiple-regression/tests/files/tiny.csv]
+  settings: {file: tiny.csv, outcome: after, group: group, reference: a, numbers: before}
+  answers: answers-tiny.csv
+- case: groups that are named 1, 2 and 3
+  files: [code/multiple-regression/tests/files/numbers-as-groups.csv]
+  settings: {file: numbers-as-groups.csv, outcome: after, group: group, reference: "1", numbers: before}
+  answers: answers-numbers-as-groups.csv
+- case: one predictor is a copy of another
+  files: [code/multiple-regression/tests/files/copy.csv]
+  settings: {file: copy.csv, outcome: after, group: group, reference: a, numbers: "before, again"}
+  stops: One predictor repeats the others.
+- case: a reference group that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {reference: Usual}
+  stops: The reference group is not in the data.
+- case: a column that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {numbers: before}
+  stops: A column in the settings is not in the file.
+- case: the same people twice
+  files: [code/multiple-regression/tests/files/repeated.csv]
+  settings: {file: repeated.csv, outcome: after, group: group, reference: a, numbers: before}
+  stops: An id appears twice.
+- case: text in a column of numbers
+  files: [code/multiple-regression/tests/files/text.csv]
+  settings: {file: text.csv, outcome: after, group: group, reference: a, numbers: before}
+  stops: "This column holds text. Clean it first: before"
+- case: a group with one person
+  files: [code/multiple-regression/tests/files/small-group.csv]
+  settings: {file: small-group.csv, outcome: after, group: group, reference: a, numbers: before}
+  stops: At least two groups with three rows are needed.
+- case: the file before it was cleaned
+  files: [data/graph-reading/study_raw.csv]
+  settings: {file: study_raw.csv}
+  stops: An id appears twice.

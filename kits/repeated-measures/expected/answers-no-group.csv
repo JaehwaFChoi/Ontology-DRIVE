@@ -1,0 +1,49 @@
+label,value
+occasion 1,pretest
+occasion 2,posttest
+occasion 3,followup
+people in the file,5
+people with every score,4
+people left out,1
+rows in the long table,12
+people in the long table,4
+mean 1,3
+sd 1,2.16025
+mean 2,6
+sd 2,2.94392
+mean 3,6
+sd 3,1.41421
+SS occasions,24
+SS people,30
+SS error,16
+df occasions,2
+df error,6
+F,4.5
+p without correction,0.064
+Greenhouse-Geisser epsilon,0.695652
+df occasions (GG),1.3913
+df error (GG),4.17391
+p (GG),0.0951654
+Huynh-Feldt epsilon,1
+p (HF),0.064
+partial eta squared,0.6
+change (2 - 1),3
+Bonferroni lower (2 - 1),-0.965444
+Bonferroni upper (2 - 1),6.96544
+t (2 - 1),3.67423
+Bonferroni p (2 - 1),0.104691
+change (3 - 1),3
+Bonferroni lower (3 - 1),-2.24579
+Bonferroni upper (3 - 1),8.24579
+t (3 - 1),2.77746
+Bonferroni p (3 - 1),0.207411
+change (3 - 2),0
+Bonferroni lower (3 - 2),-7.14881
+Bonferroni upper (3 - 2),7.14881
+t (3 - 2),0
+Bonferroni p (3 - 2),1
+"left out, with score 1",1
+"left out, mean 1",5
+"left out, with score 2",0
+"left out, with score 3",1
+"left out, mean 3",9

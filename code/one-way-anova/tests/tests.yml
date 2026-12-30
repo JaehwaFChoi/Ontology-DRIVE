@@ -1,0 +1,47 @@
+- case: the example, three ways of teaching
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: nine values that can be checked by hand (F is 21), and one missing
+  files: [code/one-way-anova/tests/files/tiny.csv]
+  settings: {file: tiny.csv}
+  answers: answers-tiny.csv
+- case: groups named 1, 2 and 3, and no planned comparison
+  files: [code/one-way-anova/tests/files/numbers.csv]
+  settings: {file: numbers.csv, group: class, order: "1, 2, 3", plan_first: "", plan_second: ""}
+  answers: answers-numbers.csv
+- case: a group name that is spelled in another way
+  files: [data/graph-reading/study.csv]
+  settings: {order: "usual, practice, Feedback"}
+  stops: The groups in the file are not those in order.
+- case: only two of the three groups named
+  files: [data/graph-reading/study.csv]
+  settings: {order: "usual, feedback"}
+  stops: The groups in the file are not those in order.
+- case: a planned group that does not exist
+  files: [data/graph-reading/study.csv]
+  settings: {plan_second: feedbak}
+  stops: The planned groups are not in order.
+- case: a column that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {outcome: score}
+  stops: A column in the settings is not in the file.
+- case: the same people in every group
+  files: [code/one-way-anova/tests/files/repeated.csv]
+  settings: {file: repeated.csv}
+  stops: An id appears twice.
+- case: text in the outcome column
+  files: [code/one-way-anova/tests/files/text.csv]
+  settings: {file: text.csv}
+  stops: The outcome column holds text.
+- case: a group with one value
+  files: [code/one-way-anova/tests/files/one-value.csv]
+  settings: {file: one-value.csv}
+  stops: Each group needs at least two values.
+- case: no spread in any group
+  files: [code/one-way-anova/tests/files/no-spread.csv]
+  settings: {file: no-spread.csv}
+  stops: The values in each group are all the same.
+- case: the file before it was cleaned
+  files: [data/graph-reading/study_raw.csv]
+  settings: {file: study_raw.csv}
+  stops: An id appears twice.

@@ -1,0 +1,21 @@
+label,value
+pairs of heights,15
+"left out, the bars are equal",5
+"left out, a bar ends between two lines",0
+"left out, the bars look almost alike",0
+"left out, not a whole number of times",0
+"left out, an option is a long decimal",0
+"left out, two ways lead to one number",0
+"left out, fewer than three believable mistakes",7
+items written,3
+key at A,1
+key at B,1
+key at C,1
+key at D,0
+key is the smallest option,2
+key is the second smallest option,1
+key is the second largest option,0
+key is the largest option,0
+"item01, key A",20 | 100 | 60 | 40
+"item02, key B",140 | 60 | 40 | 100
+"item03, key C",100 | 60 | 40 | 160

@@ -1,0 +1,30 @@
+label,value
+labels,11
+answers,3
+"answer A, same",8
+"answer A, different",3
+"answer A, missing",0
+"answer A, first difference",t
+"answer B, same",1
+"answer B, different",8
+"answer B, missing",2
+"answer B, first difference",n 1
+"answer C, same",7
+"answer C, different",4
+"answer C, missing",0
+"answer C, first difference",difference (2 - 1)
+"n 1, answer B",80 (key 74)
+"n 2, answer B",80 (key 76)
+"mean 1, answer B",10.41 (key 11.2568)
+"mean 2, answer B",13.34 (key 14.0395)
+"difference (2 - 1), answer B",2.93 (key 2.78272)
+"difference (2 - 1), answer C",-2.78 (key 2.78272)
+"95% lower, answer C",-4.04 (key 1.52611)
+"95% upper, answer C",-1.53 (key 4.03932)
+"t, answer A",4.39 (key 4.37811)
+"t, answer B",3.83 (key 4.37811)
+"t, answer C",-4.38 (key 4.37811)
+"df, answer A",148 (key 140.064)
+"df, answer B",158 (key 140.064)
+"test, answer A",pooled (key Welch)
+"test, answer B",pooled (key Welch)

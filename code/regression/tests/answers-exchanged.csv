@@ -1,0 +1,31 @@
+label,value
+outcome,practice_minutes
+predictor,posttest
+rows in the file,240
+rows left out,19
+n,221
+predictor smallest,2
+predictor largest,20
+outcome smallest,20
+outcome largest,183
+intercept,59.5068
+slope,1.57117
+standard error of the slope,0.454657
+95% lower,0.675107
+95% upper,2.46723
+t,3.45573
+df,219
+p,0.000659016
+r squared,0.0517101
+typical residual,26.7662
+predict at,12
+prediction,78.3609
+"mean of such people, lower",74.7599
+"mean of such people, upper",81.9618
+"one such person, lower",25.4857
+"one such person, upper",131.236
+"strongest pull, predictor value",14
+"strongest pull, outcome value",183
+its Cook's distance,0.0364942
+slope without it,1.53242
+p without it,0.000608312

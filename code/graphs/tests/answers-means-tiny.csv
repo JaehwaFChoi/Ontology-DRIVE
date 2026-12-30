@@ -1,0 +1,22 @@
+label,value
+group 1,usual
+n 1,9
+mean 1,7.33333
+sd 1,8.80341
+standard error 1,2.93447
+95% lower 1,0.566435
+95% upper 1,14.1002
+group 2,practice
+n 2,7
+mean 2,5.28571
+sd 2,1.1127
+standard error 2,0.42056
+95% lower 2,4.25664
+95% upper 2,6.31479
+group 3,feedback
+n 3,3
+mean 3,5.33333
+sd 3,3.51188
+standard error 3,2.02759
+95% lower 3,-3.39067
+95% upper 3,14.0573

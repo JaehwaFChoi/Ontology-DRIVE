@@ -1,0 +1,6 @@
+label,value
+graphs drawn,1
+boxes drawn,2
+boxes read back,2
+box 1,"waiting, Morning, 4, 12, 18, 26, 40"
+box 2,"waiting, Evening, 6, 20, 26, 30, 44"

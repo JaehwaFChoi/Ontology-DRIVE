@@ -1,0 +1,39 @@
+label,value
+outcome,posttest
+predictor 1,feedback against usual
+predictor 2,practice against usual
+rows in the file,240
+rows left out,16
+n,224
+b 0,11.2568
+standard error 0,0.446155
+95% lower 0,10.3775
+95% upper 0,12.136
+t 0,25.2306
+p 0,5.26866e-67
+b 1,2.78272
+standard error 1,0.626794
+95% lower 1,1.54746
+95% upper 1,4.01798
+t 1,4.4396
+p 1,1.42321e-05
+b 2,1.64865
+standard error 2,0.630959
+95% lower 2,0.405182
+95% upper 2,2.89212
+t 2,2.61292
+p 2,0.00959339
+df,221
+R squared,0.0826137
+adjusted R squared,0.0743116
+typical residual,3.83797
+F for the groups,9.9509
+df for the groups,2
+p for the groups,7.27816e-05
+n of usual,74
+adjusted mean of usual,11.2568
+n of feedback,76
+adjusted mean of feedback,14.0395
+n of practice,74
+adjusted mean of practice,12.9054
+largest Cook's distance,0.0308322

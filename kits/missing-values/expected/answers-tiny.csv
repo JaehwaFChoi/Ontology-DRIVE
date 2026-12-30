@@ -1,0 +1,40 @@
+label,value
+groups in the file,"a, b"
+group 1,a
+group 2,b
+each difference,group 2 minus group 1
+known column,pretest
+filled in with,mean of all groups
+points lower for the missing of group 2,2
+missing in each column,"posttest 2, score_later 2"
+people 1,4
+people 2,4
+missing 1,1
+missing 2,1
+percent missing 1,25
+percent missing 2,25
+"missing, all groups",2
+"known mean, outcome there",5
+"known mean, outcome missing",5
+"n 1, values we have",3
+"n 2, values we have",3
+"sd 1, values we have",2
+"sd 2, values we have",2
+"difference, values we have",3
+"95% lower, values we have",-1.53392
+"95% upper, values we have",7.53392
+"n 1, complete rows only",2
+"n 2, complete rows only",3
+"sd 1, complete rows only",2.82843
+"sd 2, complete rows only",2
+"difference, complete rows only",3
+"95% lower, complete rows only",-8.95399
+"95% upper, complete rows only",14.954
+"n 1, mean filled in",4
+"n 2, mean filled in",4
+"sd 1, mean filled in",1.79699
+"sd 2, mean filled in",1.79699
+"difference, mean filled in",2.25
+"95% lower, mean filled in",-0.859199
+"95% upper, mean filled in",5.3592
+"difference, if the missing of group 2 are lower",2.5

@@ -1,0 +1,8 @@
+label,value
+items checked,6
+keys that are wrong,1
+items without exactly one right option,1
+items with two equal options,1
+look at (wrong key),item02
+look at (not one right option),item05
+look at (equal options),item05

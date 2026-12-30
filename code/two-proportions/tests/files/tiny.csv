@@ -1,0 +1,10 @@
+id,method,passed
+a,usual,yes
+b,usual,no
+c,usual,no
+d,usual,no
+e,usual,
+f,feedback,yes
+g,feedback,yes
+h,feedback,yes
+i,feedback,no

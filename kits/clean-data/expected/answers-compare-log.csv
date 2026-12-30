@@ -1,0 +1,14 @@
+label,value
+rows before,242
+rows after,240
+people before,240
+people after,240
+people lost,0
+people added,0
+ids lost,none
+columns lost,none
+columns added,"passed, confidence"
+cells changed,20
+empty cells that were filled,0
+cells that were made empty,6
+differences not in the log,0

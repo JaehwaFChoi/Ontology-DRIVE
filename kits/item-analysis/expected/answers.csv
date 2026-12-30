@@ -1,0 +1,93 @@
+label,value
+students,224
+items,20
+answers left blank,72
+mean score,12.7455
+sd of scores,3.98905
+alpha,0.765407
+standard error of measurement,1.93209
+"high group, students",62
+"low group, students",67
+difficulty 1,0.870536
+difficulty 2,0.745536
+difficulty 3,0.78125
+difficulty 4,0.6875
+difficulty 5,0.575893
+difficulty 6,0.732143
+difficulty 7,0.651786
+difficulty 8,0.696429
+difficulty 9,0.553571
+difficulty 10,0.767857
+difficulty 11,0.553571
+difficulty 12,0.535714
+difficulty 13,0.6875
+difficulty 14,0.59375
+difficulty 15,0.446429
+difficulty 16,0.790179
+difficulty 17,0.620536
+difficulty 18,0.580357
+difficulty 19,0.491071
+difficulty 20,0.383929
+discrimination 1,0.222677
+discrimination 2,0.521184
+discrimination 3,0.39817
+discrimination 4,0.488926
+discrimination 5,0.632162
+discrimination 6,0.414299
+discrimination 7,0.576071
+discrimination 8,0.534906
+discrimination 9,0.507944
+discrimination 10,0.338469
+discrimination 11,0.691863
+discrimination 12,0.480501
+discrimination 13,0.425614
+discrimination 14,0.696678
+discrimination 15,0.565238
+discrimination 16,0.414299
+discrimination 17,0.279249
+discrimination 18,0.444632
+discrimination 19,0.504333
+discrimination 20,0.530573
+rest correlation 1,0.202528
+rest correlation 2,0.395056
+rest correlation 3,0.322339
+rest correlation 4,0.337275
+rest correlation 5,0.445241
+rest correlation 6,0.305406
+rest correlation 7,0.396281
+rest correlation 8,0.33272
+rest correlation 9,0.302855
+rest correlation 10,0.215536
+rest correlation 11,0.379745
+rest correlation 12,0.281449
+rest correlation 13,0.297876
+rest correlation 14,0.46786
+rest correlation 15,0.337126
+rest correlation 16,0.361861
+rest correlation 17,0.148528
+rest correlation 18,0.298441
+rest correlation 19,0.322773
+rest correlation 20,0.361756
+alpha without 1,0.763178
+alpha without 2,0.751514
+alpha without 3,0.756432
+alpha without 4,0.755254
+alpha without 5,0.747035
+alpha without 6,0.757453
+alpha without 7,0.75094
+alpha without 8,0.75558
+alpha without 9,0.757845
+alpha without 10,0.763126
+alpha without 11,0.752031
+alpha without 12,0.759461
+alpha without 13,0.758014
+alpha without 14,0.745346
+alpha without 15,0.755267
+alpha without 16,0.754028
+alpha without 17,0.768841
+alpha without 18,0.758147
+alpha without 19,0.756362
+alpha without 20,0.753427
+items with a rest correlation below 0.2,q17
+wrong options chosen by fewer than 5 in 100,"q1 C, q1 D, q2 A, q3 A, q3 B, q4 A, q6 A, q7 B, q8 D, q10 C, q16 D"
+wrong options the high group chose more often,none

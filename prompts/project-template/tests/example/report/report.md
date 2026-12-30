@@ -1,0 +1,1 @@
+Students with practice items and feedback scored higher on the posttest (*M* = 14.04, *SD* = 3.45, *n* = 76) than students with usual teaching (*M* = 11.62, *SD* = 4.28, *n* = 74), a difference of 2.78 points, 95% CI [1.53, 4.04], Welch's *t*(140.1) = 4.38, *p* < .001, *d* = 0.72. The difference was still 1.9 points some weeks later.

@@ -1,0 +1,17 @@
+cell,fill,what,formula,label
+Study!T2,,Rows with both values,=SUMPRODUCT(ISNUMBER(D2:D241) * ISNUMBER(F2:F241)),n
+Study!T3,,Slope,"=SLOPE(F2:F241, D2:D241)",slope
+Study!T4,,Intercept,"=INTERCEPT(F2:F241, D2:D241)",intercept
+Study!T5,,r squared,"=RSQ(F2:F241, D2:D241)",r squared
+Study!T6,,Typical residual,"=STEYX(F2:F241, D2:D241)",typical residual
+Study!T7,,Standard error of the slope,=ABS(T3) * SQRT((1 - T5) / (T5 * (T2 - 2))),standard error of the slope
+Study!T8,,t,=T3 / T7,t
+Study!T9,,p,"=T.DIST.2T(ABS(T8), T2 - 2)",p
+Study!T10,,"95% interval, lower end","=T3 - T.INV.2T(0.05, T2 - 2) * T7",95% lower
+Study!T11,,"95% interval, upper end","=T3 + T.INV.2T(0.05, T2 - 2) * T7",95% upper
+Study!T12,,Predict at (type your own value),=90,predict at
+Study!T13,,Prediction,=T4 + T3 * T12,prediction
+Study!T14,,Mean of the predictor,=SUMPRODUCT(ISNUMBER(F2:F241) * D2:D241) / T2,
+Study!T15,,Half of the interval for one person,"=T.INV.2T(0.05, T2 - 2) * SQRT(T6^2 * (1 + 1/T2) + T7^2 * (T12 - T14)^2)",
+Study!T16,,"One such person, lower end",=T13 - T15,"one such person, lower"
+Study!T17,,"One such person, upper end",=T13 + T15,"one such person, upper"

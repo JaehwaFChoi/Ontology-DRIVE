@@ -1,0 +1,31 @@
+label,value
+items,4
+cells of the plan,9
+items missing from the plan's cells,7
+items too many in the plan's cells,1
+items outside the plan,1
+key at A,1
+key at B,1
+key at C,2
+key at D,0
+items solved a second time,4
+the second solution contradicts the key,0
+more than one right option,0
+two equal options,1
+a wrong option without a reason,0
+the key is by far the longest option,0
+a word of the stem stands only in the key,0
+look at (the second solution contradicts the key),none
+look at (more than one right option),none
+look at (two equal options),t2
+look at (a wrong option without a reason),none
+look at (the key is by far the longest option),none
+look at (a word of the stem stands only in the key),none
+"cell bar graph, read",+1
+"cell bar graph, conclude",-1
+"cell line graph, read",-1
+"cell line graph, compare",-1
+"cell line graph, conclude",-1
+"cell box plot, read",-1
+"cell box plot, compare",-1
+"cell box plot, conclude",-1

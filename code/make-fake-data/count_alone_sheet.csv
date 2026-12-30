@@ -1,0 +1,5 @@
+cell,fill,what,formula,label
+Study!R2,Study!R2:R241,How many share this combination,"=SUMPRODUCT((B$2:B$241&""""=B2&"""")*(C$2:C$241&""""=C2&"""")*(D$2:D$241&""""=D2&""""))",
+Study!T2,,Smallest group,=MIN(R2:R241),
+Study!T3,,People alone,"=COUNTIF(R2:R241, 1)",
+Study!T4,,People in groups under 5,"=COUNTIF(R2:R241, ""<5"")",

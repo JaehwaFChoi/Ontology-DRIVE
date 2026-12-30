@@ -1,0 +1,31 @@
+label,value
+group 1,usual
+n 1,9
+lowest 1,1
+lower whisker ends at 1,1
+first quartile 1,3
+median 1,5
+third quartile 1,7
+upper whisker ends at 1,8
+highest 1,30
+values beyond the whiskers 1,1
+group 2,practice
+n 2,7
+lowest 2,4
+lower whisker ends at 2,4
+first quartile 2,4.5
+median 2,5
+third quartile 2,6
+upper whisker ends at 2,7
+highest 2,7
+values beyond the whiskers 2,0
+group 3,feedback
+n 3,3
+lowest 3,2
+lower whisker ends at 3,2
+first quartile 3,3.5
+median 3,5
+third quartile 3,7
+upper whisker ends at 3,9
+highest 3,9
+values beyond the whiskers 3,0

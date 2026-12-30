@@ -1,0 +1,9 @@
+label,value
+graphs drawn,1
+bars drawn,5
+bars read back,5
+bar 1,"travel, 0, 10, 12"
+bar 2,"travel, 10, 20, 15"
+bar 3,"travel, 20, 30, 8"
+bar 4,"travel, 30, 40, 4"
+bar 5,"travel, 40, 50, 1"

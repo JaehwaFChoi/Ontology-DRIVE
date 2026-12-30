@@ -1,0 +1,51 @@
+- case: the example, passing by method and pretest
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: the other value as the event
+  files: [data/graph-reading/study.csv]
+  settings: {event: "no"}
+  answers: answers-other-event.csv
+- case: method alone
+  files: [data/graph-reading/study.csv]
+  settings: {numbers: "", predict_at: ""}
+  answers: answers-method-alone.csv
+- case: practice minutes added
+  files: [data/graph-reading/study.csv]
+  settings: {numbers: "pretest, practice_minutes", predict_at: "12, 90"}
+  answers: answers-minutes-added.csv
+- case: ten people, 0 and 1 as outcomes, and one missing
+  files: [code/logistic-regression/tests/files/tiny.csv]
+  settings: {file: tiny.csv, outcome: done, event: "1", group: group, reference: a, numbers: before, predict_at: "3"}
+  answers: answers-tiny.csv
+- case: a predictor that tells the outcomes apart without error
+  files: [code/logistic-regression/tests/files/separated.csv]
+  settings: {file: separated.csv, outcome: done, event: "1", group: group, reference: a, numbers: before, predict_at: "3"}
+  stops: The predictors tell the two outcomes apart without error.
+- case: a predictor that tells all but a few people apart
+  files: [code/logistic-regression/tests/files/nearly-separated.csv]
+  settings: {file: nearly-separated.csv, outcome: done, event: "1", group: group, reference: a, numbers: before, predict_at: "3"}
+  stops: For some people the probability is 0 or 1.
+- case: a group in which everybody had the event
+  files: [code/logistic-regression/tests/files/all-in-one-group.csv]
+  settings: {file: all-in-one-group.csv, outcome: done, event: "1", group: group, reference: a, numbers: before, predict_at: "3"}
+  stops: In one group everybody has the same outcome.
+- case: three outcomes
+  files: [code/logistic-regression/tests/files/three-outcomes.csv]
+  settings: {file: three-outcomes.csv, outcome: done, event: "1", group: group, reference: a, numbers: before, predict_at: "3"}
+  stops: The outcome must have two values.
+- case: an event that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {event: "Yes"}
+  stops: The event is not in the outcome column.
+- case: two predictors and one value to predict at
+  files: [data/graph-reading/study.csv]
+  settings: {numbers: "pretest, practice_minutes"}
+  stops: Give predict_at one value for each column in numbers.
+- case: the same people twice
+  files: [code/logistic-regression/tests/files/repeated.csv]
+  settings: {file: repeated.csv, outcome: done, event: "1", group: group, reference: a, numbers: before, predict_at: "3"}
+  stops: An id appears twice.
+- case: text in a column of numbers
+  files: [code/logistic-regression/tests/files/text.csv]
+  settings: {file: text.csv, outcome: done, event: "1", group: group, reference: a, numbers: before, predict_at: "3"}
+  stops: "This column holds text. Clean it first: before"

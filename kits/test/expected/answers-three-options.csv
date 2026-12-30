@@ -1,0 +1,23 @@
+label,value
+items,9
+cells of the plan,9
+items missing from the plan's cells,0
+items too many in the plan's cells,0
+items outside the plan,0
+key at A,2
+key at B,3
+key at C,2
+key at D,2
+items solved a second time,9
+the second solution contradicts the key,0
+more than one right option,0
+two equal options,0
+a wrong option without a reason,0
+the key is by far the longest option,0
+a word of the stem stands only in the key,0
+look at (the second solution contradicts the key),none
+look at (more than one right option),none
+look at (two equal options),none
+look at (a wrong option without a reason),none
+look at (the key is by far the longest option),none
+look at (a word of the stem stands only in the key),none

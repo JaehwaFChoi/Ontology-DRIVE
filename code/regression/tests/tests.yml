@@ -1,0 +1,43 @@
+- case: the example, practice minutes and posttest
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: five points that can be checked by hand, and one missing
+  files: [code/regression/tests/files/tiny.csv]
+  settings: {file: tiny.csv, predictor: x, outcome: y, predict_at: 3}
+  answers: answers-tiny.csv
+- case: a perfect curve, for which a straight line is wrong
+  files: [code/regression/tests/files/curve.csv]
+  settings: {file: curve.csv, predictor: x, outcome: y, predict_at: 3}
+  answers: answers-curve.csv
+- case: a column that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {predictor: minutes}
+  stops: A column in the settings is not in the file.
+- case: the same people twice
+  files: [code/regression/tests/files/repeated.csv]
+  settings: {file: repeated.csv, predictor: x, outcome: y, predict_at: 3}
+  stops: An id appears twice.
+- case: text in a column of numbers
+  files: [code/regression/tests/files/text.csv]
+  settings: {file: text.csv, predictor: x, outcome: y, predict_at: 3}
+  stops: "This column holds text. Clean it first: y"
+- case: only three complete rows
+  files: [code/regression/tests/files/few.csv]
+  settings: {file: few.csv, predictor: x, outcome: y, predict_at: 3}
+  stops: At least four complete rows are needed.
+- case: one column without any spread
+  files: [code/regression/tests/files/same.csv]
+  settings: {file: same.csv, predictor: x, outcome: y, predict_at: 3}
+  stops: All values in one column are the same.
+- case: the file before it was cleaned
+  files: [data/graph-reading/study_raw.csv]
+  settings: {file: study_raw.csv}
+  stops: An id appears twice.
+- case: a prediction outside the data
+  files: [data/graph-reading/study.csv]
+  settings: {predict_at: 240}
+  stops: predict_at is outside the data.
+- case: predictor and outcome exchanged
+  files: [data/graph-reading/study.csv]
+  settings: {outcome: practice_minutes, predictor: posttest, predict_at: 12}
+  answers: answers-exchanged.csv

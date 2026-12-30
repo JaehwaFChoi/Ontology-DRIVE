@@ -1,0 +1,5 @@
+id,method,pretest,posttest,followup
+a,usual,1,4,4
+a,usual,2,3,7
+c,feedback,3,8,7
+d,feedback,6,9,6

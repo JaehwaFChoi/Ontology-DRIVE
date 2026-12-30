@@ -1,0 +1,35 @@
+- case: the example, pretest, posttest and follow-up
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: four people that can be checked by hand, and one who missed an occasion
+  files: [code/repeated-measures/tests/files/tiny.csv]
+  settings: {file: tiny.csv}
+  answers: answers-tiny.csv
+- case: no groups named
+  files: [code/repeated-measures/tests/files/tiny.csv]
+  settings: {file: tiny.csv, group: ""}
+  answers: answers-no-group.csv
+- case: a file with several rows for one person
+  files: [code/repeated-measures/tests/files/long.csv]
+  settings: {file: long.csv}
+  stops: A person has more than one row.
+- case: two occasions only
+  files: [data/graph-reading/study.csv]
+  settings: {occasions: "pretest, posttest"}
+  stops: "Two occasions: use the entry paired-means."
+- case: a column that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {occasions: "pretest, posttest, delayed"}
+  stops: A column in the settings is not in the file.
+- case: text among the scores
+  files: [code/repeated-measures/tests/files/text.csv]
+  settings: {file: text.csv}
+  stops: An occasion holds text.
+- case: too few complete people
+  files: [code/repeated-measures/tests/files/few.csv]
+  settings: {file: few.csv}
+  stops: Too few people have every score.
+- case: the file before it was cleaned
+  files: [data/graph-reading/study_raw.csv]
+  settings: {file: study_raw.csv}
+  stops: A person has more than one row.

@@ -1,0 +1,14 @@
+outcome,question,groups or predictors,same people measured again?,analysis,entry
+number,compare,two groups,no,difference of two means (Welch's t test),analyses/two-means
+number,compare,two occasions or pairs,yes,mean of the differences (paired t test),analyses/paired-means
+number,compare,three or more groups,no,one-way analysis of variance and planned or follow-up comparisons,analyses/one-way-anova
+number,compare,two groupings at once,no,two-way analysis of variance,analyses/two-way-anova
+number,compare,three or more occasions,yes,repeated-measures analysis of variance,analyses/repeated-measures
+"ranks, or numbers with extreme values",compare,two or more groups,no or yes,rank tests,analyses/rank-tests
+number,relate,one number,no,correlation,analyses/correlation
+number,predict,one predictor,no,simple regression,analyses/regression
+number,predict,"two or more predictors, or groups with a starting score",no,multiple regression,analyses/multiple-regression
+yes or no,compare,two groups,no,difference of two proportions,analyses/two-proportions
+"category, or yes or no in three or more groups",compare or relate,groups or a second category,no,chi-square test,analyses/chi-square
+yes or no,predict,one or more predictors,no,logistic regression,analyses/logistic-regression
+written answers,describe,-,no,"sort into categories, check the agreement, then count",analyses/code-text

@@ -1,0 +1,14 @@
+label,value
+rows before,6
+rows after,4
+people before,5
+people after,4
+people lost,2
+people added,1
+ids lost,"A4, A5"
+columns lost,none
+columns added,note
+cells changed,3
+empty cells that were filled,0
+cells that were made empty,0
+differences not in the log,5

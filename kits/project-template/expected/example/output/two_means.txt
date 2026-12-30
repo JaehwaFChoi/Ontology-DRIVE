@@ -1,0 +1,23 @@
+groups in the file: feedback, practice, usual
+group 1: usual
+group 2: feedback
+n 1: 74
+n 2: 76
+missing 1: 6
+missing 2: 4
+mean 1: 11.2568
+mean 2: 14.0395
+sd 1: 4.2782
+sd 2: 3.45038
+difference (2 - 1): 2.78272
+95% lower: 1.52611
+95% upper: 4.03932
+Welch t: 4.37811
+Welch df: 140.064
+Welch p: 2.32632e-05
+pooled t: 4.39058
+pooled df: 148
+pooled p: 2.13984e-05
+Levene F: 5.2004
+Levene p: 0.0240097
+Cohen's d: 0.717042

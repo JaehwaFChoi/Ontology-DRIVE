@@ -1,0 +1,48 @@
+- case: the columns of the study
+  script: make_fake_data
+  files: [code/make-fake-data/assets/columns.csv]
+  answers: answers.csv
+- case: more rows and another start
+  script: make_fake_data
+  files: [code/make-fake-data/assets/columns.csv]
+  settings: {rows: 240, start: 7}
+  answers: many-rows.csv
+- case: a data file in place of the list of columns
+  script: make_fake_data
+  files: [code/make-fake-data/tests/files/real-data.csv]
+  settings: {file: real-data.csv}
+  stops: "The first line must be: column,kind,values,empty"
+- case: a kind the script does not know
+  script: make_fake_data
+  files: [code/make-fake-data/tests/files/unknown-kind.csv]
+  settings: {file: unknown-kind.csv}
+  stops: "A kind must be one of: id, group, whole, decimal"
+- case: the highest value before the lowest
+  script: make_fake_data
+  files: [code/make-fake-data/tests/files/turned-around.csv]
+  settings: {file: turned-around.csv}
+  stops: Give score two numbers, lowest;highest
+- case: a column name twice
+  script: make_fake_data
+  files: [code/make-fake-data/tests/files/twice.csv]
+  settings: {file: twice.csv}
+  stops: A column name appears twice
+- case: an empty cell in the list
+  script: make_fake_data
+  files: [code/make-fake-data/tests/files/gap.csv]
+  settings: {file: gap.csv}
+  stops: A cell of the list is empty
+- case: the study, three columns together
+  script: count_alone
+  files: [data/graph-reading/study.csv]
+  answers: count-alone.csv
+- case: six people and empty cells, to check by hand
+  script: count_alone
+  files: [code/make-fake-data/tests/files/six.csv]
+  settings: {file: six.csv, columns: school;grade}
+  answers: count-alone-six.csv
+- case: a column that is not in the file
+  script: count_alone
+  files: [data/graph-reading/study.csv]
+  settings: {columns: method;school}
+  stops: There is no column named school

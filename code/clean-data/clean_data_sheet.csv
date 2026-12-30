@@ -1,0 +1,24 @@
+cell,fill,what,formula,label
+Raw!R2,Raw!R2:R243,1 when this id stood in an earlier row,"=IF(COUNTIF(A$2:A2, A2) > 1, 1, 0)",
+Raw!S2,Raw!S2:S243,The whole row as one text,"=TEXTJOIN(""|"", FALSE, A2:O2)",
+Raw!T2,Raw!T2:T243,1 when the same text stood in an earlier row,"=IF(COUNTIF(S$2:S2, S2) > 1, 1, 0)",
+Raw!W2,,Rows,=COUNTA(A2:A243),rows
+Raw!W3,,Different ids,"=SUMPRODUCT(1 / COUNTIF(A2:A243, A2:A243))",different ids
+Raw!W4,,Rows with an id seen before,=SUM(R2:R243),rows with an id seen before
+Raw!W5,,Rows that are full copies,=SUM(T2:T243),rows that are full copies
+Raw!W6,,"Names not in the rules, capitals and spaces counted","=SUMPRODUCT(1 - EXACT(B2:B243, ""usual"") - EXACT(B2:B243, ""practice"") - EXACT(B2:B243, ""feedback""))",name not in the rules
+Raw!W7,,The same with COUNTIF,"=W2 - COUNTIF(B2:B243, ""usual"") - COUNTIF(B2:B243, ""practice"") - COUNTIF(B2:B243, ""feedback"")",
+Raw!W8,,Cells with text in the number columns,=SUMPRODUCT(--ISTEXT(C2:O243)),text in a number column
+Raw!W9,,Numbers below the lowest value,"=COUNTIF(C2:C243, ""<9"") + COUNTIF(D2:G243, ""<0"") + COUNTIF(H2:O243, ""<1"")",below the lowest value
+Raw!W10,,Numbers above the highest value,"=COUNTIF(C2:C243, "">11"") + COUNTIF(D2:D243, "">300"") + COUNTIF(E2:G243, "">20"") + COUNTIF(H2:O243, "">5"")",above the highest value
+Raw!W11,,Empty cells,=COUNTBLANK(A2:O243),empty cells
+Check!A2,Check!A2:A241,The id in the clean file,=Clean!A2,
+Check!B2,Check!B2:O241,1 when this cell is not what the original says,"=IF(EXACT(Clean!B2, INDEX(Raw!B$2:B$243, MATCH($A2, Raw!$A$2:$A$243, 0))), 0, 1)",
+Check!R2,,Rows after,=COUNTA(Clean!A2:A241),rows after
+Check!R3,,Different ids after,"=SUMPRODUCT(1 / COUNTIF(Clean!A2:A241, Clean!A2:A241))",people after
+Check!R4,,Cells changed,=SUM(B2:O241),cells changed
+Check!R5,,Empty cells after,=COUNTBLANK(Clean!A2:O241),empty cells after
+Check!R6,,"People, usual teaching","=SUMPRODUCT(--EXACT(Clean!B2:B241, ""usual""))",
+Check!R7,,"People, practice items","=SUMPRODUCT(--EXACT(Clean!B2:B241, ""practice""))",
+Check!R8,,"People, practice items with feedback","=SUMPRODUCT(--EXACT(Clean!B2:B241, ""feedback""))",
+Check!R9,,Rows of the original whose id is gone,"=SUMPRODUCT(--(COUNTIF(Clean!A2:A241, Raw!A2:A243) = 0))",people lost

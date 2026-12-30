@@ -1,0 +1,170 @@
+---
+date: '2026-12-30'
+model: claude-sonnet-5-6
+where: Claude Code, a fresh agent that saw only the request and the files named here and could run Python
+request: |
+  Here is what the code printed for my test of 20 items about reading graphs, taken by 224 students in grades 9 to 11.
+
+  ```
+  students: 224
+  items: 20
+  answers left blank: 72
+  mean score: 12.2902
+  sd of scores: 3.70561
+  alpha: 0.725109
+  standard error of measurement: 1.94285
+  high group, students: 69
+  low group, students: 69
+  difficulty 1: 0.870536
+  difficulty 2: 0.745536
+  difficulty 3: 0.78125
+  difficulty 4: 0.6875
+  difficulty 5: 0.575893
+  difficulty 6: 0.732143
+  difficulty 7: 0.196429
+  difficulty 8: 0.696429
+  difficulty 9: 0.553571
+  difficulty 10: 0.767857
+  difficulty 11: 0.553571
+  difficulty 12: 0.535714
+  difficulty 13: 0.6875
+  difficulty 14: 0.59375
+  difficulty 15: 0.446429
+  difficulty 16: 0.790179
+  difficulty 17: 0.620536
+  difficulty 18: 0.580357
+  difficulty 19: 0.491071
+  difficulty 20: 0.383929
+  discrimination 1: 0.217391
+  discrimination 2: 0.478261
+  discrimination 3: 0.376812
+  discrimination 4: 0.507246
+  discrimination 5: 0.594203
+  discrimination 6: 0.434783
+  discrimination 7: -0.173913
+  discrimination 8: 0.536232
+  discrimination 9: 0.478261
+  discrimination 10: 0.347826
+  discrimination 11: 0.608696
+  discrimination 12: 0.449275
+  discrimination 13: 0.42029
+  discrimination 14: 0.666667
+  discrimination 15: 0.507246
+  discrimination 16: 0.434783
+  discrimination 17: 0.246377
+  discrimination 18: 0.449275
+  discrimination 19: 0.521739
+  discrimination 20: 0.550725
+  rest correlation 1: 0.206719
+  rest correlation 2: 0.382812
+  rest correlation 3: 0.288235
+  rest correlation 4: 0.351878
+  rest correlation 5: 0.422407
+  rest correlation 6: 0.312212
+  rest correlation 7: -0.22706
+  rest correlation 8: 0.317747
+  rest correlation 9: 0.297733
+  rest correlation 10: 0.224987
+  rest correlation 11: 0.359425
+  rest correlation 12: 0.280406
+  rest correlation 13: 0.289189
+  rest correlation 14: 0.454399
+  rest correlation 15: 0.318976
+  rest correlation 16: 0.358556
+  rest correlation 17: 0.143039
+  rest correlation 18: 0.286673
+  rest correlation 19: 0.305203
+  rest correlation 20: 0.36558
+  alpha without 1: 0.720784
+  alpha without 2: 0.707113
+  alpha without 3: 0.714941
+  alpha without 4: 0.709279
+  alpha without 5: 0.702331
+  alpha without 6: 0.712844
+  alpha without 7: 0.75094
+  alpha without 8: 0.712271
+  alpha without 9: 0.714007
+  alpha without 10: 0.719808
+  alpha without 11: 0.708246
+  alpha without 12: 0.715618
+  alpha without 13: 0.714717
+  alpha without 14: 0.699362
+  alpha without 15: 0.712034
+  alpha without 16: 0.709635
+  alpha without 17: 0.727683
+  alpha without 18: 0.715012
+  alpha without 19: 0.713319
+  alpha without 20: 0.707783
+  items with a rest correlation below 0.2: q7, q17
+  wrong options chosen by fewer than 5 in 100: q1 C, q1 D, q2 A, q3 A, q3 B, q4 A, q6 A, q7 B, q8 D, q10 C, q16 D
+  wrong options the high group chose more often: q7 D
+  ```
+
+  These items stood out. Here they are as the people saw them, with the key and with how often each option was chosen in the high and in the low group:
+
+  q5 (graph: B05.png) The graph shows the number of cyclists at two bridges in one day. What does it show?
+    A) West Bridge and East Bridge had the same number of cyclists.  high group 0.00, low group 0.14
+    B) East Bridge will have more cyclists tomorrow, too.  high group 0.06, low group 0.22
+    C) East Bridge had three times as many cyclists as West Bridge.  high group 0.09, low group 0.38
+    D) East Bridge had 10 more cyclists than West Bridge, a small difference.  [KEY]  high group 0.86, low group 0.26
+
+  q7 (graph: B07.png) Water runs into two tanks. By how much did the water in tank 1 rise from hour 1 to hour 5?
+    A) 52 liters  high group 0.06, low group 0.26
+    B) 18 liters  high group 0.00, low group 0.06
+    C) 42 liters  [KEY]  high group 0.10, low group 0.28
+    D) 32 liters  high group 0.83, low group 0.41
+
+  q17 (graph: B17.png) Each point is one of 20 students. How many of them practiced more than 7 hours?
+    A) 6 of 14  high group 0.07, low group 0.07
+    B) 9 of 20  high group 0.14, low group 0.22
+    C) 6 of 20  [KEY]  high group 0.72, low group 0.48
+    D) 13 of 20  high group 0.06, low group 0.20
+
+  q20 (graph: B20.png) Each point is a student. What does the graph show?
+    A) The one odd student scored high because of a good teacher.  high group 0.12, low group 0.23
+    B) More practice went with higher scores, except for one student.  [KEY]  high group 0.71, low group 0.16
+    C) Every student with more practice scored higher.  high group 0.12, low group 0.46
+    D) There is no pattern, because one point is far away.  high group 0.04, low group 0.10
+
+  I wrote this before asking you:
+
+  "q5: keep. It separates the two groups well. q7: drop. Only 20 in 100 students had it right, so it is far too hard for them. q17: drop. Its rest correlation is below .20, which proves that it measures something else than reading graphs. q20: repair. It is the hardest item after q7, so something must be wrong with it."
+
+  1. What is right in it?
+  2. What is wrong, missing, or more than these data can support? Quote my words.
+  3. For each of these items, say what you would check first, and why.
+
+  Use only numbers that stand above.
+files: B05.png, B07.png, B17.png and B20.png, the pictures of the four items
+---
+
+**Fix this first: q7 has the wrong key.** In B07.png, tank 1 holds 10 liters at hour 1 and 42 liters at hour 5, so it rose by **32 liters (D)**, not 42. Correct the key, rescore everyone and rerun the code before deciding on any item. The total scores, the high and low groups, alpha and the item statistics can all change.
+
+## 1. What is right
+
+- **q5:** "keep. It separates the two groups well." The key is right, and it was chosen by 0.86 of the high group and 0.26 of the low group (discrimination 0.594203, rest correlation 0.422407).
+- **q7:** "Only 20 in 100 students had it right" matches the printout (0.196429), but "right" there means they chose C, which is wrong.
+- **q17:** "Its rest correlation is below .20" is true (0.143039). It is worth a look.
+- **q20:** "It is the hardest item after q7" is true of the printed difficulties (0.383929).
+
+## 2. What is wrong, missing or more than the data support
+
+**"q7: drop. [...] it is far too hard for them."** The data don't show that. The high group mostly chose D (0.83) and rarely C (0.10). The negative discrimination (-0.173913), the negative rest correlation (-0.22706) and the flag "wrong options the high group chose more often: q7 D" all point to the key. Repair the key and keep the item unless the rerun gives a reason not to. "alpha without 7: 0.75094" describes removing the *miskeyed* item, so it is no argument for dropping it.
+
+**"which proves that it measures something else than reading graphs."** A low rest correlation proves no such thing. It says that success on q17 goes only weakly with the score on the other items, and that score currently includes the miskeyed q7. It can be low because of wording, guessing, a slip in counting, a somewhat different graph skill or chance in this sample. The high group still did better (0.72 against 0.48), and removing the item would raise alpha only from 0.725109 to 0.727683. The .20 line is a rule of thumb: q1 (0.206719) sits just above it.
+
+**"so something must be wrong with it."** A hard item is not a faulty one. q20 has discrimination 0.550725 and rest correlation 0.36558, and alpha is lower without it (0.707783). Its key agrees with the graph. On these numbers I would keep it as it is.
+
+**"It separates the two groups well."** This is correct, but it is only part of the case for keeping q5. Separation does not show that an item measures what you intend, so the content needs a look too (see below).
+
+**Also missing:** the printout shows 72 blank answers. Check how they were scored and which items they fall on.
+
+## 3. What to check first
+
+**q5: the wording of the key.** "A small difference" is a judgment, and whether 10 cyclists is small depends on what matters to the reader. D is also the longest option, which may draw test-wise students. Consider whether "10 more" alone says what you want to test. Keep C: it was chosen by 0.38 of the low group and fits reading the bar heights without noticing that the axis does not start at zero.
+
+**q7: the key, then the rest of the scoring key.** One entry was wrong, so compare every item's key with its graph. After rescoring, C should be a useful wrong option (reading the value at hour 5 instead of the rise). B is the rise in tank 2 and was rarely chosen.
+
+**q17: the rest correlation after rescoring.** It may change, so look at it before editing anything. The key is right: 6 of the 20 points lie above 7 hours. If it stays low, ask a few students to solve it aloud. See whether they miscount, include the point at 7 or read the wrong axis (13 is the number of points with a score above 7).
+
+**q20: the blanks.** It is the last item, so some students may not have reached it or may have rushed. The low group's option shares add to a little less than one, which suggests some blanks, though rounding could contribute. After that, look at C (0.46 of the low group). It probably catches students who turn a general trend into "every student", which is a mistake worth detecting.

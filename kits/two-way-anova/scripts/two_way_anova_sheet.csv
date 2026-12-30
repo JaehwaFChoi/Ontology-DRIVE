@@ -1,0 +1,31 @@
+cell,fill,what,formula,label
+Study!T2,,"Number, usual, grade 9","=COUNTIFS(B2:B241, ""usual"", C2:C241, 9, F2:F241, "">=0"")",n a1 b1
+Study!T3,,"Number, usual, grade 10","=COUNTIFS(B2:B241, ""usual"", C2:C241, 10, F2:F241, "">=0"")",n a1 b2
+Study!T4,,"Number, usual, grade 11","=COUNTIFS(B2:B241, ""usual"", C2:C241, 11, F2:F241, "">=0"")",n a1 b3
+Study!T5,,"Number, practice, grade 9","=COUNTIFS(B2:B241, ""practice"", C2:C241, 9, F2:F241, "">=0"")",n a2 b1
+Study!T6,,"Number, practice, grade 10","=COUNTIFS(B2:B241, ""practice"", C2:C241, 10, F2:F241, "">=0"")",n a2 b2
+Study!T7,,"Number, practice, grade 11","=COUNTIFS(B2:B241, ""practice"", C2:C241, 11, F2:F241, "">=0"")",n a2 b3
+Study!T8,,"Number, feedback, grade 9","=COUNTIFS(B2:B241, ""feedback"", C2:C241, 9, F2:F241, "">=0"")",n a3 b1
+Study!T9,,"Number, feedback, grade 10","=COUNTIFS(B2:B241, ""feedback"", C2:C241, 10, F2:F241, "">=0"")",n a3 b2
+Study!T10,,"Number, feedback, grade 11","=COUNTIFS(B2:B241, ""feedback"", C2:C241, 11, F2:F241, "">=0"")",n a3 b3
+Study!U2,,"Mean, usual, grade 9","=AVERAGEIFS(F2:F241, B2:B241, ""usual"", C2:C241, 9)",mean a1 b1
+Study!U3,,"Mean, usual, grade 10","=AVERAGEIFS(F2:F241, B2:B241, ""usual"", C2:C241, 10)",mean a1 b2
+Study!U4,,"Mean, usual, grade 11","=AVERAGEIFS(F2:F241, B2:B241, ""usual"", C2:C241, 11)",mean a1 b3
+Study!U5,,"Mean, practice, grade 9","=AVERAGEIFS(F2:F241, B2:B241, ""practice"", C2:C241, 9)",mean a2 b1
+Study!U6,,"Mean, practice, grade 10","=AVERAGEIFS(F2:F241, B2:B241, ""practice"", C2:C241, 10)",mean a2 b2
+Study!U7,,"Mean, practice, grade 11","=AVERAGEIFS(F2:F241, B2:B241, ""practice"", C2:C241, 11)",mean a2 b3
+Study!U8,,"Mean, feedback, grade 9","=AVERAGEIFS(F2:F241, B2:B241, ""feedback"", C2:C241, 9)",mean a3 b1
+Study!U9,,"Mean, feedback, grade 10","=AVERAGEIFS(F2:F241, B2:B241, ""feedback"", C2:C241, 10)",mean a3 b2
+Study!U10,,"Mean, feedback, grade 11","=AVERAGEIFS(F2:F241, B2:B241, ""feedback"", C2:C241, 11)",mean a3 b3
+Study!T11,,SS within: squared scores minus what the nine means explain,"=SUMSQ(F2:F241) - SUMPRODUCT(T2:T10, U2:U10, U2:U10)",SS within
+Study!T12,,Degrees of freedom within: people minus cells,=SUM(T2:T10) - COUNT(T2:T10),df within
+Study!T13,,MS within,=T11 / T12,MS within
+Study!T14,,Mean of grade 9,=(T2*U2 + T5*U5 + T8*U8) / (T2 + T5 + T8),
+Study!T15,,F of the methods inside grade 9,=((T2*(U2 - T14)^2 + T5*(U5 - T14)^2 + T8*(U8 - T14)^2) / 2) / T13,F of a in b1
+Study!T16,,p of the methods inside grade 9,"=F.DIST.RT(T15, 2, T12)",p of a in b1
+Study!T17,,Mean of grade 10,=(T3*U3 + T6*U6 + T9*U9) / (T3 + T6 + T9),
+Study!T18,,F of the methods inside grade 10,=((T3*(U3 - T17)^2 + T6*(U6 - T17)^2 + T9*(U9 - T17)^2) / 2) / T13,F of a in b2
+Study!T19,,p of the methods inside grade 10,"=F.DIST.RT(T18, 2, T12)",p of a in b2
+Study!T20,,Mean of grade 11,=(T4*U4 + T7*U7 + T10*U10) / (T4 + T7 + T10),
+Study!T21,,F of the methods inside grade 11,=((T4*(U4 - T20)^2 + T7*(U7 - T20)^2 + T10*(U10 - T20)^2) / 2) / T13,F of a in b3
+Study!T22,,p of the methods inside grade 11,"=F.DIST.RT(T21, 2, T12)",p of a in b3

@@ -1,0 +1,5 @@
+n: 1240
+share correct: 0.6125
+alpha: 0.915
+p, usual - practice: 0.0312
+mean of the group: 3.0

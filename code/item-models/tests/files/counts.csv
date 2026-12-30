@@ -1,0 +1,6 @@
+graph,from,to,count
+travel,0,10,12
+travel,10,20,15
+travel,20,30,8
+travel,30,40,4
+travel,40,50,1

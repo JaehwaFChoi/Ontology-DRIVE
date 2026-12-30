@@ -1,0 +1,17 @@
+cell,fill,what,formula,label
+Model!E2,Model!E2:E225,1 for practice items with feedback,"=IF(B2=""feedback"", 1, 0)",
+Model!F2,Model!F2:F225,1 for practice items,"=IF(B2=""practice"", 1, 0)",
+Model!I2,,Intercept,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 1, 4)",b 0
+Model!J2,,Intercept: standard error,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 2, 4)",standard error 0
+Model!I3,,Feedback against usual,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 1, 2)",b 1
+Model!J3,,Feedback against usual: standard error,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 2, 2)",standard error 1
+Model!I4,,Practice against usual,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 1, 1)",b 2
+Model!J4,,Practice against usual: standard error,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 2, 1)",standard error 2
+Model!I5,,Pretest,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 1, 3)",b 3
+Model!J5,,Pretest: standard error,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 2, 3)",standard error 3
+Model!I6,,R squared,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 3, 1)",R squared
+Model!I7,,Typical residual,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 3, 2)",typical residual
+Model!I8,,Degrees of freedom,"=INDEX(LINEST(C$2:C$225, D$2:F$225, TRUE, TRUE), 4, 2)",df
+Model!K3,,Feedback against usual: p,"=T.DIST.2T(ABS(I3 / J3), I8)",p 1
+Model!L3,,"Feedback against usual: 95% interval, lower end","=I3 - T.INV.2T(0.05, I8) * J3",95% lower 1
+Model!M3,,"Feedback against usual: 95% interval, upper end","=I3 + T.INV.2T(0.05, I8) * J3",95% upper 1

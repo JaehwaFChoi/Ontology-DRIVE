@@ -1,0 +1,12 @@
+label,value
+rows before,6
+rows removed,1
+rows after,5
+people before,5
+people after,5
+cells changed,3
+"of these, made empty",2
+values looked at and kept,1
+empty cells after,3
+groups,"blue, red"
+people in each group,"2, 3"

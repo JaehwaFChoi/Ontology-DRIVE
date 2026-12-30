@@ -1,0 +1,39 @@
+- case: the example, practice minutes and posttest
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: five points that can be checked by hand, and one missing
+  files: [code/correlation/tests/files/tiny.csv]
+  settings: {file: tiny.csv, first: x, second: y}
+  answers: answers-tiny.csv
+- case: a perfect curve, for which a straight line is wrong
+  files: [code/correlation/tests/files/curve.csv]
+  settings: {file: curve.csv, first: x, second: y}
+  answers: answers-curve.csv
+- case: a column that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {first: minutes}
+  stops: A column in the settings is not in the file.
+- case: the same people twice
+  files: [code/correlation/tests/files/repeated.csv]
+  settings: {file: repeated.csv, first: x, second: y}
+  stops: An id appears twice.
+- case: text in a column of numbers
+  files: [code/correlation/tests/files/text.csv]
+  settings: {file: text.csv, first: x, second: y}
+  stops: "This column holds text. Clean it first: y"
+- case: only three complete rows
+  files: [code/correlation/tests/files/few.csv]
+  settings: {file: few.csv, first: x, second: y}
+  stops: At least four complete rows are needed.
+- case: one column without any spread
+  files: [code/correlation/tests/files/same.csv]
+  settings: {file: same.csv, first: x, second: y}
+  stops: All values in one column are the same.
+- case: the file before it was cleaned
+  files: [data/graph-reading/study_raw.csv]
+  settings: {file: study_raw.csv}
+  stops: An id appears twice.
+- case: confidence and posttest
+  files: [data/graph-reading/study.csv]
+  settings: {first: confidence}
+  answers: answers-confidence.csv

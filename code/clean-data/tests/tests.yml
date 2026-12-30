@@ -1,0 +1,73 @@
+- case: "find_problems: the raw file of the example"
+  script: find_problems
+  files: [data/graph-reading/study_raw.csv, code/clean-data/assets/rules.csv]
+  answers: answers.csv
+- case: "find_problems: six rows that can be checked by eye"
+  script: find_problems
+  files: [code/clean-data/tests/files/tiny_raw.csv, code/clean-data/tests/files/tiny_rules.csv]
+  settings: {file: tiny_raw.csv, rules_file: tiny_rules.csv}
+  answers: answers-find-tiny.csv
+- case: "find_problems: rules that lack a column"
+  script: find_problems
+  files: [code/clean-data/tests/files/tiny_raw.csv, code/clean-data/tests/files/short_rules.csv]
+  settings: {file: tiny_raw.csv, rules_file: short_rules.csv}
+  stops: The rules and the file have different columns.
+- case: "find_problems: a row without an id"
+  script: find_problems
+  files: [code/clean-data/tests/files/no_id.csv, code/clean-data/tests/files/tiny_rules.csv]
+  settings: {file: no_id.csv, rules_file: tiny_rules.csv}
+  stops: A row has no id.
+- case: "apply_changes: the example and its log"
+  script: apply_changes
+  files: [data/graph-reading/study_raw.csv, code/clean-data/tests/changes.csv]
+  answers: answers-apply.csv
+- case: "apply_changes: six rows that can be checked by eye"
+  script: apply_changes
+  files: [code/clean-data/tests/files/tiny_raw.csv, code/clean-data/tests/files/tiny_changes.csv]
+  settings: {file: tiny_raw.csv, changes_file: tiny_changes.csv, group: group}
+  answers: answers-apply-tiny.csv
+- case: "apply_changes: a change without a reason"
+  script: apply_changes
+  files: [code/clean-data/tests/files/tiny_raw.csv, code/clean-data/tests/files/no_reason.csv]
+  settings: {file: tiny_raw.csv, changes_file: no_reason.csv, group: group}
+  stops: A change has no reason.
+- case: "apply_changes: the file was sorted after the list was made"
+  script: apply_changes
+  files: [code/clean-data/tests/files/tiny_raw.csv, code/clean-data/tests/files/wrong_line.csv]
+  settings: {file: tiny_raw.csv, changes_file: wrong_line.csv, group: group}
+  stops: Another id stands in line 3
+- case: "apply_changes: the old value is not what stands in the file"
+  script: apply_changes
+  files: [code/clean-data/tests/files/tiny_raw.csv, code/clean-data/tests/files/wrong_old.csv]
+  settings: {file: tiny_raw.csv, changes_file: wrong_old.csv, group: group}
+  stops: Another old value in line 5
+- case: "apply_changes: an id is still there twice"
+  script: apply_changes
+  files: [code/clean-data/tests/files/tiny_raw.csv, code/clean-data/tests/files/one_left.csv]
+  settings: {file: tiny_raw.csv, changes_file: one_left.csv, group: group}
+  stops: An id still appears twice.
+- case: "apply_changes: the clean file would replace the original"
+  script: apply_changes
+  files: [data/graph-reading/study_raw.csv, code/clean-data/tests/changes.csv]
+  settings: {save_as: study_raw.csv}
+  stops: Never write over the original file.
+- case: "compare_files: the raw and the clean file of the example, no log"
+  script: compare_files
+  files: [data/graph-reading/study_raw.csv, data/graph-reading/study.csv]
+  settings: {after: study.csv, changes_file: ""}
+  answers: answers-compare.csv
+- case: "compare_files: the same, with the log"
+  script: compare_files
+  files: [data/graph-reading/study_raw.csv, data/graph-reading/study.csv, code/clean-data/tests/changes.csv]
+  settings: {after: study.csv}
+  answers: answers-compare-log.csv
+- case: "compare_files: people lost and added, a value filled in, a new column"
+  script: compare_files
+  files: [code/clean-data/tests/files/tiny_raw.csv, code/clean-data/tests/files/tiny_after.csv]
+  settings: {before: tiny_raw.csv, after: tiny_after.csv, changes_file: ""}
+  answers: answers-compare-tiny.csv
+- case: "compare_files: a file without ids"
+  script: compare_files
+  files: [code/clean-data/tests/files/tiny_raw.csv, code/clean-data/tests/files/tiny_after.csv]
+  settings: {before: tiny_raw.csv, after: tiny_after.csv, changes_file: "", id_column: note}
+  stops: The id column is not in a file.

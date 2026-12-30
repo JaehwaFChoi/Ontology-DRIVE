@@ -1,0 +1,23 @@
+label,value
+first score,pretest
+second score,posttest
+people,all
+pairs,5
+left out,1
+mean 1,5
+mean 2,7
+sd 1,1.58114
+sd 2,1.22474
+correlation,0.387298
+mean change (2 - 1),2
+sd of the changes,1.58114
+95% lower,0.0367568
+95% upper,3.96324
+paired t,2.82843
+df,4
+p,0.0474207
+d (sd of the changes),1.26491
+d (sd of the scores),1.41421
+went up,4
+stayed the same,1
+went down,0

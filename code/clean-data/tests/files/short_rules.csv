@@ -1,0 +1,3 @@
+column,kind,low,high,allowed
+id,id,,,
+score,number,0,10,

@@ -1,0 +1,27 @@
+- case: the example, the posttest of the graph-reading study
+  files: [data/graph-reading/study.csv]
+  answers: answers.csv
+- case: the example with another start, so that the errors stand elsewhere
+  files: [data/graph-reading/study.csv]
+  settings: {start: 11}
+  answers: answers-other.csv
+- case: a small file with other columns and a highest score of 50
+  files: [code/planted-errors/tests/files/small.csv]
+  settings: {file: small.csv, outcome: score, group: class, highest: 50}
+  answers: answers-small.csv
+- case: a file without an empty cell in the outcome
+  files: [code/planted-errors/tests/files/no-empty.csv]
+  settings: {file: no-empty.csv, outcome: score, group: class, highest: 50}
+  stops: The file needs 20 scores and an empty cell in the outcome.
+- case: a highest score that is too low
+  files: [data/graph-reading/study.csv]
+  settings: {highest: 10}
+  stops: A score is outside 0 to the highest score.
+- case: a column that is not in the file
+  files: [data/graph-reading/study.csv]
+  settings: {outcome: score}
+  stops: A column in the settings is not in the file.
+- case: a file that already has errors
+  files: [data/graph-reading/study_raw.csv]
+  settings: {file: study_raw.csv, outcome: followup}
+  stops: The outcome column holds text. Clean it first.

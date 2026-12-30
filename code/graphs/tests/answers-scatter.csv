@@ -1,0 +1,21 @@
+label,value
+people in the graph,221
+people left out,19
+"correlation, everyone",0.227399
+group 1,usual
+n 1,73
+correlation 1,0.139273
+mean across 1,61.1233
+mean up 1,11.2192
+group 2,practice
+n 2,74
+correlation 2,0.241744
+mean across 2,88.5811
+mean up 2,12.9054
+group 3,feedback
+n 3,74
+correlation 3,-0.0356803
+mean across 3,88.3514
+mean up 3,13.9054
+"farthest right, across",183
+"farthest right, up",14

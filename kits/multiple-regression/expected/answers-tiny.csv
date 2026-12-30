@@ -1,0 +1,40 @@
+label,value
+outcome,after
+predictor 1,b against a
+predictor 2,before
+rows in the file,7
+rows left out,1
+n,6
+b 0,-0.5
+standard error 0,0.881917
+95% lower 0,-3.30665
+95% upper 0,2.30665
+t 0,-0.566947
+p 0,0.610398
+b 1,3
+standard error 1,0.62361
+95% lower 1,1.0154
+95% upper 1,4.9846
+t 1,4.8107
+p 1,0.0171041
+b 2,2.25
+standard error 2,0.381881
+95% lower 2,1.03468
+95% upper 2,3.46532
+t 2,5.89188
+p 2,0.00975908
+df,3
+R squared,0.950704
+adjusted R squared,0.91784
+typical residual,0.763763
+F for the groups,23.1429
+df for the groups,1
+p for the groups,0.0171041
+n of a,3
+adjusted mean of a,4
+n of b,3
+adjusted mean of b,7
+VIF of before,1
+F for different slopes,0.333333
+p for different slopes,0.622036
+largest Cook's distance,1.08

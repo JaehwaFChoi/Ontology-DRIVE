@@ -1,0 +1,1456 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix od: <https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/relations/relation-types.csv#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix schema1: <http://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/> a schema1:DataCatalog ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:creator "Jaehwa Choi" ;
+    schema1:name "Ontology-DRIVE" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/after-school-activity> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Favorite after-school activity" ;
+    schema1:name "after-school-activity" ;
+    od:usedIn "IST-015" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/algebra-confidence-help> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Do confidence and help add to what a school knows about its algebra students?" ;
+    schema1:name "algebra-confidence-help" ;
+    od:usedIn "REG-007" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/algebra-summer-course> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Who fails algebra, and does the summer course help?" ;
+    schema1:name "algebra-summer-course" ;
+    od:usedIn "REG-015" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/alphabet-practice> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "How much practice pays off?" ;
+    schema1:name "alphabet-practice" ;
+    od:usedIn "REG-020" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/apprentices-supervised-practice> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Supervised practice and the final examination in three regions" ;
+    schema1:name "apprentices-supervised-practice" ;
+    od:usedIn "MLM-011" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/books-vocabulary-districts> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Books and vocabulary in three districts" ;
+    schema1:name "books-vocabulary-districts" ;
+    od:usedIn "REG-023" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/class-climate> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "How students see the climate in their class, in three districts" ;
+    schema1:name "class-climate" ;
+    od:usedIn "MLM-019" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/club-choice> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Which club does a student choose?" ;
+    schema1:name "club-choice" ;
+    od:usedIn "REG-017" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/clubs-and-jobs> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Clubs and jobs" ;
+    schema1:name "clubs-and-jobs" ;
+    od:usedIn "IST-023" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/comments-essay-revision> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "How do written comments on drafts relate to the final essay?" ;
+    schema1:name "comments-essay-revision" ;
+    od:usedIn "REG-013" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/doctoral-examination> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "What goes with the comprehensive examination in three schools of education" ;
+    schema1:name "doctoral-examination" ;
+    od:usedIn "REG-009" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/exam-forecast> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "How well can a final exam score be forecast in the fourth week?" ;
+    schema1:name "exam-forecast" ;
+    od:usedIn "REG-010" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/exam-three-classes> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "One exam, three classes" ;
+    schema1:name "exam-three-classes" ;
+    od:usedIn "IST-002" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/exercise-sleep-weeks> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Exercise and sleep in three studies" ;
+    schema1:name "exercise-sleep-weeks" ;
+    od:usedIn "MLM-016" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/feedback-statistics-course> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Three kinds of feedback in a statistics course at three universities" ;
+    schema1:name "feedback-statistics-course" ;
+    od:usedIn "REG-004" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/fluency-comprehension> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Reading fluency and comprehension in three elementary schools" ;
+    schema1:name "fluency-comprehension" ;
+    od:usedIn "REG-001" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/help-center-reminders> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Do reminders go with more visits to the help center?" ;
+    schema1:name "help-center-reminders" ;
+    od:usedIn "REG-019" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/homework-mathematics-regions> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Homework and mathematics in three regions" ;
+    schema1:name "homework-mathematics-regions" ;
+    od:usedIn "MLM-008" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/homework-one-evening> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Homework on one evening" ;
+    schema1:name "homework-one-evening" ;
+    od:usedIn "IST-003" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/housing-study-place> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Where students live and where they study" ;
+    schema1:name "housing-study-place" ;
+    od:usedIn "IST-016" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/income-green-space-health> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Income, green space and health in three cities" ;
+    schema1:name "income-green-space-health" ;
+    od:usedIn "MLM-009" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-002-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-002-examples" ;
+    od:usedIn "IST-002" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-003-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-003-examples" ;
+    od:usedIn "IST-003" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-004-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-004-examples" ;
+    od:usedIn "IST-004" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-006-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-006-examples" ;
+    od:usedIn "IST-006" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-009-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-009-examples" ;
+    od:usedIn "IST-009" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-010-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-010-examples" ;
+    od:usedIn "IST-010" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-011-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-011-examples" ;
+    od:usedIn "IST-011" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-015-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-015-examples" ;
+    od:usedIn "IST-015" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-016-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-016-examples" ;
+    od:usedIn "IST-016" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-021-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-021-examples" ;
+    od:usedIn "IST-021" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-022-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-022-examples" ;
+    od:usedIn "IST-022" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-023-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-023-examples" ;
+    od:usedIn "IST-023" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/learning-platform-grades> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Which activities on a learning platform forecast the course grade?" ;
+    schema1:name "learning-platform-grades" ;
+    od:usedIn "REG-011" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/library-use-survey> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Did you use a public library last month?" ;
+    schema1:name "library-use-survey" ;
+    od:usedIn "IST-025" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/library-visits-districts> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Who visits the public library in three districts" ;
+    schema1:name "library-visits-districts" ;
+    od:usedIn "MLM-018" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mathematics-practice-home> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Does practice at home go with better mathematics scores?" ;
+    schema1:name "mathematics-practice-home" ;
+    od:usedIn "REG-005" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mentoring-program> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "A mentoring program in three districts" ;
+    schema1:name "mentoring-program" ;
+    od:usedIn "MLM-024" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-001-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-001-examples" ;
+    od:usedIn "MLM-001" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-002-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-002-examples" ;
+    od:usedIn "MLM-002" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-003-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-003-examples" ;
+    od:usedIn "MLM-003" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-004-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-004-examples" ;
+    od:usedIn "MLM-004" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-005-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-005-examples" ;
+    od:usedIn "MLM-005" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-006-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-006-examples" ;
+    od:usedIn "MLM-006" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-007-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-007-examples" ;
+    od:usedIn "MLM-007" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-008-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-008-examples" ;
+    od:usedIn "MLM-008" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-009-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-009-examples" ;
+    od:usedIn "MLM-009" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-010-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-010-examples" ;
+    od:usedIn "MLM-010" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-011-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-011-examples" ;
+    od:usedIn "MLM-011" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-012-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-012-examples" ;
+    od:usedIn "MLM-012" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-013-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-013-examples" ;
+    od:usedIn "MLM-013" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-014-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-014-examples" ;
+    od:usedIn "MLM-014" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-015-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-015-examples" ;
+    od:usedIn "MLM-015" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-016-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-016-examples" ;
+    od:usedIn "MLM-016" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-017-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-017-examples" ;
+    od:usedIn "MLM-017" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-018-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-018-examples" ;
+    od:usedIn "MLM-018" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-019-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-019-examples" ;
+    od:usedIn "MLM-019" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-020-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-020-examples" ;
+    od:usedIn "MLM-020" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-021-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-021-examples" ;
+    od:usedIn "MLM-021" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-022-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-022-examples" ;
+    od:usedIn "MLM-022" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-023-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-023-examples" ;
+    od:usedIn "MLM-023" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-024-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-024-examples" ;
+    od:usedIn "MLM-024" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/mlm-025-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "mlm-025-examples" ;
+    od:usedIn "MLM-025" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/neighborhoods-schools> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Neighborhoods and schools in three cities" ;
+    schema1:name "neighborhoods-schools" ;
+    od:usedIn "MLM-013" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/note-taking-pilot> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "A workshop on taking notes: three pilot studies" ;
+    schema1:name "note-taking-pilot" ;
+    od:usedIn "IST-012" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/notes-words-drawings> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Taking notes in words or in drawings" ;
+    schema1:name "notes-words-drawings" ;
+    od:usedIn "IST-027" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/online-course-countries> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "An online course in three countries" ;
+    schema1:name "online-course-countries" ;
+    od:usedIn "MLM-010" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/oral-reading-growth> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Growth of oral reading in three districts" ;
+    schema1:name "oral-reading-growth" ;
+    od:usedIn "MLM-014" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/oral-reading-summer> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Oral reading before and after a summer program" ;
+    schema1:name "oral-reading-summer" ;
+    od:usedIn "IST-011" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/patient-visit-ratings> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Ratings of visits in three health networks" ;
+    schema1:name "patient-visit-ratings" ;
+    od:usedIn "MLM-012" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/phone-calls> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Answered phone calls" ;
+    schema1:name "phone-calls" ;
+    od:usedIn "IST-024" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/pleasure-reading-vocabulary> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Reading for pleasure and vocabulary in three regions" ;
+    schema1:name "pleasure-reading-vocabulary" ;
+    od:usedIn "MLM-025" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-club-outcomes> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Do members of the reading club do better?" ;
+    schema1:name "reading-club-outcomes" ;
+    od:usedIn "REG-018" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-club-scores> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "How much does an after-school reading club add to the reading score?" ;
+    schema1:name "reading-club-scores" ;
+    od:usedIn "REG-014" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-districts> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "What goes with reading scores in three districts" ;
+    schema1:name "reading-districts" ;
+    od:usedIn "MLM-005" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-growth-schools> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "What goes with reading growth in the elementary schools of three states?" ;
+    schema1:name "reading-growth-schools" ;
+    od:usedIn "REG-006" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-paper-tablet> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Reading on paper or on a tablet" ;
+    schema1:name "reading-paper-tablet" ;
+    od:usedIn "IST-010" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-program-schools> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "A reading program in three schools" ;
+    schema1:name "reading-program-schools" ;
+    od:usedIn "IST-021" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-study-countries> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "A reading study in three countries" ;
+    schema1:name "reading-study-countries" ;
+    od:usedIn "MLM-023" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-tutoring-districts> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Reading tutoring in three districts" ;
+    schema1:name "reading-tutoring-districts" ;
+    od:usedIn "REG-021" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-tutors> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "How much reading tutors differ, in three schools" ;
+    schema1:name "reading-tutors" ;
+    od:usedIn "MLM-021" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-with-sound> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Reading with sound in the room" ;
+    schema1:name "reading-with-sound" ;
+    od:usedIn "IST-013" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-001-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-001-examples" ;
+    od:usedIn "REG-001" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-002-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-002-examples" ;
+    od:usedIn "REG-002" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-003-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-003-examples" ;
+    od:usedIn "REG-003" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-004-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-004-examples" ;
+    od:usedIn "REG-004" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-005-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-005-examples" ;
+    od:usedIn "REG-005" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-006-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-006-examples" ;
+    od:usedIn "REG-006" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-007-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-007-examples" ;
+    od:usedIn "REG-007" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-008-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-008-examples" ;
+    od:usedIn "REG-008" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-009-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-009-examples" ;
+    od:usedIn "REG-009" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-010-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-010-examples" ;
+    od:usedIn "REG-010" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-011-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-011-examples" ;
+    od:usedIn "REG-011" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-012-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-012-examples" ;
+    od:usedIn "REG-012" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-013-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-013-examples" ;
+    od:usedIn "REG-013" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-014-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-014-examples" ;
+    od:usedIn "REG-014" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-015-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-015-examples" ;
+    od:usedIn "REG-015" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-016-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-016-examples" ;
+    od:usedIn "REG-016" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-017-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-017-examples" ;
+    od:usedIn "REG-017" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-018-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-018-examples" ;
+    od:usedIn "REG-018" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-019-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-019-examples" ;
+    od:usedIn "REG-019" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-020-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-020-examples" ;
+    od:usedIn "REG-020" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-021-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-021-examples" ;
+    od:usedIn "REG-021" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-022-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-022-examples" ;
+    od:usedIn "REG-022" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reg-023-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "reg-023-examples" ;
+    od:usedIn "REG-023" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/science-districts> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "What goes with science scores in three districts" ;
+    schema1:name "science-districts" ;
+    od:usedIn "REG-003" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/science-regions> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "What goes with science scores in three regions" ;
+    schema1:name "science-regions" ;
+    od:usedIn "MLM-001" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/science-test-fairness> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Is a science test fair to students who speak another language at home?" ;
+    schema1:name "science-test-fairness" ;
+    od:usedIn "MLM-020" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/sleep-hours> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Hours of sleep" ;
+    schema1:name "sleep-hours" ;
+    od:usedIn "IST-009" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/state-exam-passing> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Who passes the state exam in three states" ;
+    schema1:name "state-exam-passing" ;
+    od:usedIn "MLM-017" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/study-groups> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:name "study-groups" ;
+    od:fits <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/clean-data>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/code-text>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/correlation>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/first-run>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/graphs>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/logistic-regression>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/make-fake-data>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/missing-values>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/paired-means>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/planted-errors>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/questionnaire>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/rank-tests>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/regression>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-proportions>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-way-anova> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/study-hours-exam> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Hours of study and the exam" ;
+    schema1:name "study-hours-exam" ;
+    od:usedIn "IST-017" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/teacher-questionnaire> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "A questionnaire for teachers in three districts" ;
+    schema1:name "teacher-questionnaire" ;
+    od:usedIn "REG-022" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/teacher-satisfaction> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "How satisfied teachers are in three states" ;
+    schema1:name "teacher-satisfaction" ;
+    od:usedIn "MLM-004" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/test-anxiety-exam> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Test anxiety and exam scores" ;
+    schema1:name "test-anxiety-exam" ;
+    od:usedIn "IST-006" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/test-morning-evening> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "A morning and an evening section" ;
+    schema1:name "test-morning-evening" ;
+    od:usedIn "IST-004" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/test-norms> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Norm samples of three tests" ;
+    schema1:name "test-norms" ;
+    od:usedIn "IST-005" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/training-customer-ratings> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Training and customer ratings in three companies" ;
+    schema1:name "training-customer-ratings" ;
+    od:usedIn "MLM-007" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/tutoring-invitations> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Two ways to invite students to tutoring" ;
+    schema1:name "tutoring-invitations" ;
+    od:usedIn "IST-026" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/typing-speed> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Typing speed in two classes" ;
+    schema1:name "typing-speed" ;
+    od:usedIn "IST-022" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/vocabulary-cities> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "What goes with vocabulary scores in three cities" ;
+    schema1:name "vocabulary-cities" ;
+    od:usedIn "MLM-002" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/vocabulary-independent-reading> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "How much vocabulary growth goes with independent reading?" ;
+    schema1:name "vocabulary-independent-reading" ;
+    od:usedIn "REG-008" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/walking-after-surgery> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Walking after a knee operation in three clinics" ;
+    schema1:name "walking-after-surgery" ;
+    od:usedIn "MLM-015" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/worked-examples-exam> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Do guided worked examples go with better exam scores, and for whom?" ;
+    schema1:name "worked-examples-exam" ;
+    od:usedIn "REG-012" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/writing-center-essay> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "The writing center and the final essay at three colleges" ;
+    schema1:name "writing-center-essay" ;
+    od:usedIn "REG-002" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/writing-coaching-county> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "What goes with writing scores in a county" ;
+    schema1:name "writing-coaching-county" ;
+    od:usedIn "MLM-003" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/writing-school-networks> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "What goes with writing scores in three school networks" ;
+    schema1:name "writing-school-networks" ;
+    od:usedIn "MLM-006" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/writing-test-pilot> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Pilot studies of a writing test in three districts" ;
+    schema1:name "writing-test-pilot" ;
+    od:usedIn "MLM-022" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/writing-workshop-essays> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "Does the writing workshop go with better essays?" ;
+    schema1:name "writing-workshop-essays" ;
+    od:usedIn "REG-016" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/chi-square/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/clean-data/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/clean-data> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/code-text/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/code-text> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/correlation/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/correlation> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/first-run/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/first-run> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/graphs/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/graphs> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/item-analysis/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/item-analysis> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/logistic-regression/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/logistic-regression> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/make-fake-data/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/make-fake-data> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/missing-values/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/missing-values> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/multiple-regression/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/one-way-anova/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/paired-means/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/paired-means> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/planted-errors/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/planted-errors> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/questionnaire/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/questionnaire> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/rank-tests/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/rank-tests> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/regression/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/regression> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/repeated-measures/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/repeated-measures> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/two-means/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/two-proportions/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-proportions> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/examples/two-way-anova/graph-reading> a od:Example ;
+    prov:used <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> ;
+    od:runs <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-way-anova> .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/compare-answers> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Compares the numbers of several answers to the same question with those of tested code, allowing for rounding, and lists what differs and where the first difference is. Use when two programs, two AIs or two runs of the same AI do not agree, or to check one answer against a known one. Do not use it to decide by majority which answer is right." ;
+    schema1:name "compare-answers" ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/analysis-record> ] ;
+    od:question "Two answers differ. Where do they part?" ;
+    od:usedIn "ANG-026" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/request-frame> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "A frame for asking an AI to carry out an analysis so that the answer can be checked, with a request that finds what was left open and three follow-up questions. Use before asking any AI to analyze data, whatever the method. Do not use it in place of an analysis entry; it holds no code." ;
+    schema1:name "request-frame" ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/choose-analysis> ] ;
+    od:question "How do I ask an AI so that I can check the answer?" ;
+    od:usedIn "ANG-006" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/agreement> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Compares the codes that two coders, or a coder and an AI, gave to the same answers, with the share of equal codes, Cohen's kappa and its 95% interval, and the counts for every code. Use when each answer has one code from each of two sources and the codes have no order. Do not use for ordered scores, for more than two coders, or to show that codes are right." ;
+    schema1:name "agreement" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000630> ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> ] ;
+    od:question "Do two people, or a person and an AI, give the same codes?" ;
+    od:usedIn "ANG-023" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/analysis-plan> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "A one-page form for deciding on an analysis before the results are known, with a prompt that finds the decisions a plan leaves open. Use before data are collected, or before anybody has looked at the results, and again when the report is written, to separate what was planned from what came later. It does not choose the analysis." ;
+    schema1:name "analysis-plan" ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/analysis-record> ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/sample-size> ;
+            od:when "the data are not there yet" ] ;
+    od:question "What should I decide before I see the results?" ;
+    od:usedIn "ANG-007" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/check-numbers> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Finds every number of a results text in the printed output it should come from, and says which ones are not there or have the other sign. Use before you hand in a report, after any change to the text or the analysis, or when an AI wrote or corrected a sentence with numbers. Do not use it to decide whether an analysis was right, or for numbers written as words." ;
+    schema1:name "check-numbers" ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/insight> ] ;
+    od:question "Does every number in my report stand in the output?" ;
+    od:usedIn "ANG-024",
+        "ANG-026" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/data-plan> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Turns the words of a research question into columns of a data file and describes the file in a codebook that a person and an AI can read. Holds a variable table, a codebook form and a prompt that drafts a codebook and asks about everything it was not told. Use before data are collected, or when a file has columns that nobody has described. It does not clean data." ;
+    schema1:name "data-plan" ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/make-fake-data> ;
+            od:when "the real data may not go into an AI" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/clean-data> ] ;
+    od:question "What should my data file look like?" ;
+    od:usedIn "ANG-008" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/insight> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Helps to find out what results allow you to say. It sorts statements into result, interpretation, guess and wrong, asks an AI to argue for other explanations, and ends in three things you can say and one you can't. Use after the results are written and before the discussion, best with several results of one study together. Do not use it to choose an analysis or to find a story for results that are not clear." ;
+    schema1:name "insight" ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/project-template> ] ;
+    od:question "What do my results allow me to say?" ;
+    od:usedIn "ANG-025" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/item-models> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Makes many test items, with keys, wrong options and graphs, from one item model and a table of values, and checks them. Includes scripts that draw bar, line, histogram, box plot and scatterplot items as SVG and read each picture back. Use when someone needs several similar multiple-choice items, two forms of a test, or graphs whose values must match the key. Do not use to write a single item, or to say how hard the items will be." ;
+    schema1:name "item-models" ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/test> ;
+            od:when "you need one or two items" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/review-pilot> ] ;
+    od:question "How do I get many items and graphs that I can trust from one good item?" ;
+    od:usedIn "ANG-016" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/sample-size> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Finds how many people a comparison of two separate groups needs, from the smallest difference that would matter, the spread of the scores, the significance level, the power and the expected loss. Use when planning a study with two groups and a numeric outcome, before the data are collected. Do not use it after the study to explain a result, or for paired scores, three or more groups, or whole classes." ;
+    schema1:name "sample-size" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000097> ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/data-plan> ] ;
+    od:question "How many people do I need to compare two means?" ;
+    od:usedIn "ANG-008" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/analysis-record> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Keeps a short record of an analysis done with an AI, so that another person can repeat it and follow the decisions, and checks such a record for gaps. Use when you start an analysis, before you write the report, or when somebody asks how a result came about. It holds no data and does no calculation." ;
+    schema1:name "analysis-record" ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/project-template> ] ;
+    od:question "What do I have to write down so that others can follow my analysis?" ;
+    od:usedIn "ANG-011" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/project-template> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "A folder for a whole analysis, with a form for its README, a final checklist and a table to judge the work, and a request that lets an AI try to repeat the analysis from the folder alone. Use when you start an analysis that others will read, or when you hand one over. Do not use it for data that must not leave their place, or in place of the analysis record." ;
+    schema1:name "project-template" ;
+    od:question "Can someone else repeat my whole analysis?" ;
+    od:usedIn "ANG-027" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/review-pilot> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Tries a multiple-choice test with a few people and turns the export of an online form into a clean answer file with the option each person chose. Use for a small trial before the real test, or to convert form answers for an item analysis. Do not use the trial's numbers to judge how good an item is, and never take answers invented by an AI for answers of people." ;
+    schema1:name "review-pilot" ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/item-analysis> ] ;
+    od:question "Does my test work with real people, and is its answer file ready?" ;
+    od:usedIn "ANG-010" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/test> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Builds a multiple-choice test that can be analyzed later - a plan of contents and levels, wrong options that each come from a named mistake, a key checked by a second solution, and a check for giveaways. Use when someone wants to write, draft or check test items with right answers. Do not use for questionnaires, for essays, or to analyze answers that people have already given." ;
+    schema1:name "test" ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/item-models> ;
+            od:when "you need many items of one kind" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/questionnaire> ;
+            od:when "the questions have no right answer" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/review-pilot> ] ;
+    od:question "How do I build a test whose score says something?" ;
+    od:usedIn "ANG-010" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/choose-analysis> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Finds the analysis that answers a research question, from four facts about the data (kind of outcome, number of groups, same people or different people, number of predictors), and the entry of the bank that runs it. Use when somebody has a question and data, or a plan for data, and does not know which analysis fits. It does not check whether the data meet the conditions of the analysis." ;
+    schema1:name "choose-analysis" ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/analysis-plan> ] ;
+    od:question "Which analysis answers my question?" ;
+    od:usedIn "ANG-007" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/code-text> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Sorts written answers into codes with an AI, checks the file of codes that comes back and counts the codes. It gives prompts for a first list of codes and for the coding, a form for a codebook, a script that draws a sample to read, and a script that finds left-out answers and unknown codes. Use when many short written answers must become categories for an analysis. Do not use when the answers may not be given to an AI, or in place of reading them." ;
+    schema1:name "code-text" ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "text" ;
+            od:role "answers" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/agreement> ] ;
+    od:question "How do I turn written answers into codes that I can count?" ;
+    od:usedIn "ANG-023" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/item-analysis> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Analyzes a multiple-choice test item by item - difficulty, discrimination between high and low scorers, rest correlation, how often each option was chosen, coefficient alpha and the standard error of measurement. Use when many people have answered the same test and the chosen options are stored. Do not use for questionnaires without right answers, or to grade one person." ;
+    schema1:name "item-analysis" ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/questionnaire> ;
+            od:when "the items have no right answer" ] ;
+    od:needs [ od:atLeast 2 ;
+            od:kind "test item" ;
+            od:role "chosen options" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ] ;
+    od:question "Which items of my test work, and which don't?" ;
+    od:usedIn "ANG-015" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/planted-errors> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Hides eight known mistakes in a copy of a data file, so that you can find out which of them your check catches. Use it to test a cleaning script, a list of checks or an AI that is asked to look for mistakes, before you trust it with your own data. Do not use it to repair data, and never analyze the file it writes." ;
+    schema1:name "planted-errors" ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ],
+        [ od:atLeast 1 ;
+            od:kind "number with gaps" ;
+            od:role "outcome" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/clean-data> ] ;
+    od:question "Is my check any good?" ;
+    od:usedIn "ANG-026" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/first-run> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Finds the mean of one column of a data file and counts the empty cells, the shortest script of the code bank. Use when someone runs code for the first time, when a new computer or program has to be tried out, or when a script stops with an error and the cause has to be found. For comparing groups use another entry." ;
+    schema1:name "first-run" ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "number" ;
+            od:role "column" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/choose-analysis> ] ;
+    od:question "Can I run code I did not write, and read what it prints?" ;
+    od:usedIn "ANG-005" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/graphs> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Draws four honest graphs of a numeric outcome in groups - histograms on one scale, box plots with every person as a dot, means with a 95% interval over the dots, and a scatter plot - and prints the numbers that each graph shows, so that a reading of the graph can be checked. Use before every analysis of means or relations, for the figure in a report, and when somebody or an AI has read a graph for you. Do not use for counts of categories or for change over time." ;
+    schema1:name "graphs" ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ],
+        [ od:atLeast 1 ;
+            od:kind "number" ;
+            od:role "outcome" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/choose-analysis> ] ;
+    od:question "What do my data look like, and does the graph show it fairly?" ;
+    od:usedIn "ANG-013" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/make-fake-data> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Gets help with private data without giving the data away. One script counts how many people stand alone with their combination of values, the other makes a file with the same columns and invented rows. Use before giving an AI any file about people, when the file may not leave your computer, or to try out an analysis before the data arrive. Do not use the invented rows to answer a research question." ;
+    schema1:name "make-fake-data" ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "columns others could know" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/first-run> ] ;
+    od:question "How do I get help without giving my data away?" ;
+    od:usedIn "ANG-004",
+        "ANG-007" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/missing-values> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Shows who is missing, whether the missing people differ in something known about everyone, and how much the difference between two groups depends on the way missing values are treated (values we have, complete rows only, mean filled in, and a what-if in which the missing did worse). Use before comparing groups when some people have no value of the outcome. Do not use to fill in values for the final analysis; it does not do multiple imputation." ;
+    schema1:name "missing-values" ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ],
+        [ od:atLeast 1 ;
+            od:kind "number with gaps" ;
+            od:role "outcome with gaps" ],
+        [ od:atLeast 2 ;
+            od:kind "number" ;
+            od:role "known for all" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ] ;
+    od:question "Who is missing, and does it change my result?" ;
+    od:usedIn "ANG-012" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/regression> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Fits a straight line that predicts one numeric measurement from another, such as a test score from practice time, with the slope, its 95% interval and p value, a prediction for a group and for one person, a residual plot, and the row that pulls the line most. Use when there is one numeric outcome and one numeric predictor. Do not use for a yes-or-no outcome, for several predictors, for repeated scores of one person, or to show a cause." ;
+    schema1:name "regression" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000108> ;
+    od:assumes [ od:lookAt "residuals.png" ;
+            od:statement "The points lie around a straight line" ],
+        [ od:lookAt "slope without it" ;
+            od:statement "No single person decides the slope" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/correlation> ;
+            od:when "you only ask how closely two things go together" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression> ;
+            od:when "there is a second predictor" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/logistic-regression> ;
+            od:when "the outcome has two values" ] ;
+    od:needs [ od:atLeast 2 ;
+            od:kind "number" ;
+            od:role "columns" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "How much higher is one measurement when another is higher, and how well can I predict it?" ;
+    od:usedIn "ANG-020" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/repeated-measures> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Compares three or more scores of the same people, such as pretest, posttest and follow-up, with a repeated-measures analysis of variance, the Greenhouse-Geisser and Huynh-Feldt corrections, paired comparisons with Bonferroni's correction and a look at who is missing. Use when every person was measured on the same scale at each occasion. Do not use for different people on each occasion, for only two occasions, or to compare the change of several groups." ;
+    schema1:name "repeated-measures" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000260> ;
+    od:assumes [ od:lookAt "Greenhouse-Geisser epsilon" ;
+            od:statement "Similar spreads of the changes between occasions" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
+            od:when "different people were measured" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/paired-means> ;
+            od:when "there are only two occasions" ] ;
+    od:needs [ od:atLeast 3 ;
+            od:kind "same scale" ;
+            od:role "scores" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "Did the scores of the same people change over three or more occasions?" ;
+    od:usedIn "ANG-018" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-proportions> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Compares the share of people with a certain answer, such as passed, between two groups, with the difference, its 95% interval, the z test, the version with a continuity correction and Fisher's exact test. Use when the outcome has two values and each person belongs to one of two groups. Do not use for three or more groups or answers, for means, or when the same people answered twice." ;
+    schema1:name "two-proportions" ;
+    od:assumes [ od:lookAt "smallest count" ;
+            od:statement "Counts are not too small" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
+            od:when "the yes or no was made from a score" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> ;
+            od:when "there are three or more groups or answers" ] ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "yes or no" ;
+            od:role "answer" ],
+        [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "How much do two groups differ in the share who passed?" ;
+    od:usedIn "ANG-019" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-way-anova> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Compares means over two grouping variables at once, such as teaching method and grade, with their interaction, type 2 sums of squares, the other two types beside them and the effect of the first variable inside each group of the second. Use when each person has one score and belongs to one group of each variable, and you ask whether a difference depends on another variable. Do not use for repeated scores of the same people or for an outcome that is a category." ;
+    schema1:name "two-way-anova" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000045> ;
+    od:assumes [ od:lookAt "n a1 b1" ;
+            od:statement "Every combination of groups has people in it" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression> ;
+            od:when "the second variable is an amount" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
+            od:when "there is one grouping variable" ] ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "number" ;
+            od:role "outcome" ],
+        [ od:atLeast 2 ;
+            od:kind "group" ;
+            od:role "groups" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "Does the difference between groups depend on a second variable?" ;
+    od:usedIn "ANG-017" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/clean-data> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Cleans a data table without touching the original. Three scripts - list what breaks the rules (repeated ids, names typed in another way, text in number columns, impossible values), apply a list of changes in which every change has a reason, and compare any two versions of a file to find rows that disappeared and cells that changed. Use before every analysis, and whenever a person, a program or an AI has changed a data file. Do not use to decide what to do about missing values (missing-values) or to remove people because their results look unusual." ;
+    schema1:name "clean-data" ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "id" ;
+            od:role "id" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/missing-values> ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/graphs> ] ;
+    od:question "What is wrong in my data file, and what exactly was changed?" ;
+    od:usedIn "ANG-012" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/correlation> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Describes how closely two numeric measurements of the same people go together, such as practice time and a test score, with a scatter plot, Pearson's r, its 95% interval and p value, and Spearman's rho beside it. Use when each person has one value of both and neither has to be predicted from the other. Do not use for groups, for repeated scores of one person, or to show that one thing causes the other." ;
+    schema1:name "correlation" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000280> ;
+    od:assumes [ od:lookAt "Spearman rho" ;
+            od:statement "The points lie around a straight line" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
+            od:when "one column holds groups" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/regression> ;
+            od:when "you want to predict" ] ;
+    od:needs [ od:atLeast 2 ;
+            od:kind "number" ;
+            od:role "columns" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "How closely do two measurements go together?" ;
+    od:usedIn "ANG-020" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/logistic-regression> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Predicts an outcome with two values, such as passed or not, from a group and numeric predictors, with coefficients, odds ratios, 95% intervals, p values and predicted probabilities for a person you describe. Use when each person has one yes-or-no outcome. Do not use for a numeric outcome, for more than two outcomes, for repeated outcomes of one person, or when one group has no yes or no no." ;
+    schema1:name "logistic-regression" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000149> ;
+    od:assumes [ od:lookAt "rarer outcome for each predictor" ;
+            od:statement "About ten of the rarer outcome for each predictor" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression> ;
+            od:when "the outcome is a score that was cut in two" ] ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "yes or no" ;
+            od:role "outcome" ],
+        [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "Which people are more likely to have a yes-or-no outcome, such as passing?" ;
+    od:usedIn "ANG-022" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/paired-means> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Compares two scores of the same people, such as pretest and posttest, or of matched pairs, with the mean change, its 95% interval, the paired t test and two versions of Cohen's d. Use when every person has both scores on the same scale. Do not use for two groups of different people, for three or more occasions, or to compare the change of two groups." ;
+    schema1:name "paired-means" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000095> ;
+    od:assumes [ od:lookAt "design" ;
+            od:statement "Both scores are on the same scale" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
+            od:when "the two scores come from different people" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/repeated-measures> ;
+            od:when "there are three or more occasions" ] ;
+    od:needs [ od:atLeast 2 ;
+            od:kind "same scale" ;
+            od:role "scores" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "How much did the same people change between two scores?" ;
+    od:usedIn "ANG-011",
+        "ANG-018" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/questionnaire> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Makes a short questionnaire whose answers can be added up to one score, from a definition through drafted and criticized statements to a data file, and checks the collected answers with reverse scoring, item statistics and Cronbach's alpha. Use when you want to measure an opinion, feeling or habit with several agree/disagree statements, or when you have the answers to such statements. Do not use for a test with right and wrong answers, or for single questions that stand on their own." ;
+    schema1:name "questionnaire" ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/test> ;
+            od:when "the answers are right or wrong" ] ;
+    od:needs [ od:atLeast 3 ;
+            od:kind "statement" ;
+            od:role "statements" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/correlation> ;
+            od:when "the statements belong together" ] ;
+    od:question "How do I make a short questionnaire, and do its statements belong together?" ;
+    od:usedIn "ANG-009",
+        "ANG-014" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/rank-tests> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Compares groups or paired scores by their ranks, with the Kruskal-Wallis test, the Mann-Whitney test and the Wilcoxon signed-rank test. Use when the outcome is a rating of a few steps, or when a few extreme values would decide a comparison of means. Do not use to rescue a comparison of means that did not come out as hoped, or for categories that have no order." ;
+    schema1:name "rank-tests" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000076>,
+        <http://purl.obolibrary.org/obo/STATO_0000092>,
+        <http://purl.obolibrary.org/obo/STATO_0000094> ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> ;
+            od:when "the categories have no order" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
+            od:when "the question is how many points groups differ" ] ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "number or rating" ;
+            od:role "outcome" ],
+        [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "How do I compare ratings, or scores with extreme values?" ;
+    od:usedIn "ANG-011",
+        "ANG-017",
+        "ANG-018" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Predicts a numeric outcome from a group and one or more numeric predictors together, such as a posttest from teaching method and pretest, with each coefficient, its 95% interval and p value, adjusted group means, a check for overlapping predictors and a check for different slopes. Use when groups are compared at equal values of something measured before, or several predictors are studied at once. Do not use for a yes-or-no outcome, for repeated scores of one person, or to let the program choose the predictors." ;
+    schema1:name "multiple-regression" ;
+    od:assumes [ od:lookAt "p for different slopes" ;
+            od:statement "The slopes are the same in all groups" ],
+        [ od:lookAt "VIF of pretest" ;
+            od:statement "Predictors do not say the same thing twice" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/logistic-regression> ;
+            od:when "the outcome has two values" ] ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ],
+        [ od:atLeast 2 ;
+            od:kind "number" ;
+            od:role "outcome and predictor" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "Do groups still differ when I compare people who are alike in other ways?" ;
+    od:usedIn "ANG-021" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Tests whether two categorical variables are related, such as teaching method and passing, with the table of counts, row percentages, expected counts, Cramer's V, adjusted residuals and corrected comparisons of the rows. Use when each person falls into one category of each variable. Do not use for means, for percentages without their counts, or when one person is counted more than once." ;
+    schema1:name "chi-square" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000081> ;
+    od:assumes [ od:lookAt "design" ;
+            od:statement "Each person is counted once" ],
+        [ od:lookAt "smallest expected count" ;
+            od:statement "At least 5 expected in most cells" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/rank-tests> ;
+            od:when "the categories have an order" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
+            od:when "one variable is a score" ] ;
+    od:needs [ od:atLeast 2 ;
+            od:kind "group or yes or no" ;
+            od:role "two columns" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "Are two categorical variables related?" ;
+    od:usedIn "ANG-019" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Compares the means of three or more separate groups with a one-way analysis of variance, Tukey's intervals for every pair, one comparison planned in advance, Welch's F and Levene's test. Use when each person has one score and belongs to one of at least three groups. Do not use for two groups, for the same people measured several times, for two grouping variables at once, or for an outcome that is a category." ;
+    schema1:name "one-way-anova" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000044> ;
+    od:assumes [ od:lookAt "Levene p" ;
+            od:statement "Similar spreads in all groups" ],
+        [ od:lookAt "design" ;
+            od:statement "Each person appears once" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/repeated-measures> ;
+            od:when "the same people were measured several times" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
+            od:when "only two groups matter" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-way-anova> ;
+            od:when "a second variable may change the difference" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> ;
+            od:when "the outcome is a category" ] ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ],
+        [ od:atLeast 1 ;
+            od:kind "number" ;
+            od:role "outcome" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "Which of three or more groups differ in their means?" ;
+    od:usedIn "ANG-017" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Compares the means of two separate groups, such as the test scores of two classes, with a difference, a 95% interval, Welch's t test, the pooled t test beside it, Levene's test and Cohen's d. Use when each person has one score and belongs to one of two groups. Do not use when the same people were measured twice, when there are three or more groups to compare, or when the outcome is a category." ;
+    schema1:name "two-means" ;
+    skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000304> ;
+    od:assumes [ od:lookAt "design" ;
+            od:statement "Each person is in one group and appears once" ],
+        [ od:lookAt "Levene p" ;
+            od:statement "Equal spreads are not assumed; the pooled test beside it does assume them" ],
+        [ od:lookAt "graphs" ;
+            od:statement "No few extreme values decide the means" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/paired-means> ;
+            od:when "the same people were measured twice" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
+            od:when "there are three or more groups" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/rank-tests> ;
+            od:when "the outcome is a rating or has extreme values" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-proportions> ;
+            od:when "the outcome is yes or no" ] ;
+    od:needs [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ],
+        [ od:atLeast 1 ;
+            od:kind "number" ;
+            od:role "outcome" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
+    od:question "How much do the means of two groups differ?" ;
+    od:usedIn "ANG-011" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> a od:Task ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/>,
+        <https://opensource.org/license/mit> ;
+    schema1:description "Helps to write a results section in APA style from printed output, one paragraph for each question, and to find sentences that say too much or leave something out. Also holds a form for saying what an AI did. Use when the analyses are done and their output is stored. Do not use it to choose an analysis, to calculate, or to write the discussion." ;
+    schema1:name "apa-results" ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/check-numbers> ] ;
+    od:question "How do I write my results so that readers can believe and repeat them?" ;
+    od:usedIn "ANG-024" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/graph-reading> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:name "graph-reading" ;
+    od:fits <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/clean-data>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/code-text>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/correlation>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/first-run>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/graphs>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/item-analysis>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/logistic-regression>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/make-fake-data>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/missing-values>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/paired-means>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/planted-errors>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/questionnaire>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/rank-tests>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/regression>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/repeated-measures>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-proportions>,
+        <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-way-anova> .
+

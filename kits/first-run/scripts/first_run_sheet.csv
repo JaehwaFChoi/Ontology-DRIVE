@@ -1,0 +1,7 @@
+cell,fill,what,formula,label
+Study!T2,,Rows with a student,=COUNTA(A2:A241),rows
+Study!T3,,Empty cells,=COUNTBLANK(E2:E241),missing
+Study!T4,,Numbers,=COUNT(E2:E241),n
+Study!T5,,Smallest,=MIN(E2:E241),smallest
+Study!T6,,Largest,=MAX(E2:E241),largest
+Study!T7,,Mean,=AVERAGE(E2:E241),mean

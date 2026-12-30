@@ -1,0 +1,31 @@
+- case: a draft of eight items with five planted faults and one empty cell of the plan
+  files: [code/test/tests/files/test_draft.csv, code/test/tests/files/test_plan.csv]
+  answers: answers.csv
+- case: the repaired test of nine items
+  files: [code/test/tests/files/test.csv, code/test/tests/files/test_plan.csv]
+  settings: {file: test.csv}
+  answers: answers-repaired.csv
+- case: two equal options, an item outside the plan, one item too many
+  files: [code/test/tests/files/more_faults.csv, code/test/tests/files/test_plan.csv]
+  settings: {file: more_faults.csv}
+  answers: answers-more-faults.csv
+- case: a key that is not an option
+  files: [code/test/tests/files/key_e.csv, code/test/tests/files/test_plan.csv]
+  settings: {file: key_e.csv}
+  stops: A key is not one of the options.
+- case: a file without the column solved
+  files: [code/test/tests/files/no_solved.csv, code/test/tests/files/test_plan.csv]
+  settings: {file: no_solved.csv}
+  stops: The draft needs the columns
+- case: an answer in words in the column solved
+  files: [code/test/tests/files/solved_words.csv, code/test/tests/files/test_plan.csv]
+  settings: {file: solved_words.csv}
+  stops: The column solved may hold only option letters.
+- case: two items with three options, the last one left empty
+  files: [code/test/tests/files/three_options.csv, code/test/tests/files/test_plan.csv]
+  settings: {file: three_options.csv}
+  answers: answers-three-options.csv
+- case: a key that names an empty option
+  files: [code/test/tests/files/key_empty.csv, code/test/tests/files/test_plan.csv]
+  settings: {file: key_empty.csv}
+  stops: A key names an empty option.

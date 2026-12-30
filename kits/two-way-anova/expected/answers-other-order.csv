@@ -1,0 +1,70 @@
+label,value
+groups of factor a,"10, 11, 9"
+groups of factor b,"feedback, practice, usual"
+factor a,grade
+a 1,9
+a 2,10
+a 3,11
+factor b,method
+b 1,usual
+b 2,practice
+b 3,feedback
+sums of squares for a and b,type 2
+left out,16
+n a1 b1,21
+mean a1 b1,10.7619
+sd a1 b1,3.97372
+n a1 b2,25
+mean a1 b2,12.32
+sd a1 b2,3.46073
+n a1 b3,27
+mean a1 b3,14.1481
+sd a1 b3,3.70762
+n a2 b1,34
+mean a2 b1,11.0588
+sd a2 b1,4.34107
+n a2 b2,25
+mean a2 b2,12.52
+sd a2 b2,3.56043
+n a2 b3,32
+mean a2 b3,13.625
+sd a2 b3,3.31906
+n a3 b1,19
+mean a3 b1,12.1579
+sd a3 b1,4.57363
+n a3 b2,24
+mean a3 b2,13.9167
+sd a3 b2,4.15898
+n a3 b3,17
+mean a3 b3,14.6471
+sd a3 b3,3.37159
+SS a,61.4768
+df a,2
+F a,2.07527
+p a,0.128029
+partial eta squared a,0.0189393
+SS b,297.984
+df b,2
+F b,10.0591
+p b,6.66618e-05
+partial eta squared b,0.085566
+SS a by b,9.34298
+df a by b,4
+F a by b,0.157696
+p a by b,0.959352
+partial eta squared a by b,0.00292529
+SS within,3184.52
+df within,215
+MS within,14.8117
+type 1 F a,1.91224
+type 3 F a,1.98735
+type 1 F b,10.0591
+type 3 F b,9.41658
+type 1 F a by b,0.157696
+type 3 F a by b,0.157696
+F of a in b1,0.739395
+p of a in b1,0.478613
+F of a in b2,1.24309
+p of a in b2,0.290557
+F of a in b3,0.408184
+p of a in b3,0.665371

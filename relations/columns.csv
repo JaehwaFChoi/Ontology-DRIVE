@@ -1,0 +1,30 @@
+data,file,column,kind,levels,scale,meaning
+graph-reading,study.csv,id,id,,,student
+graph-reading,study.csv,method,group,3,,"way of teaching; assigned at random"
+graph-reading,study.csv,grade,group,3,,school grade 9 to 11
+graph-reading,study.csv,practice_minutes,number,,,time spent practicing
+graph-reading,study.csv,pretest,number,,test score,right answers of 20 before
+graph-reading,study.csv,posttest,number,,test score,right answers of 20 right after
+graph-reading,study.csv,followup,number,,test score,right answers of 20 some weeks later
+graph-reading,study.csv,passed,yes or no,2,,posttest of 12 or more
+graph-reading,study.csv,c1 to c8,statement,8,,confidence statements from 1 to 5
+graph-reading,study.csv,confidence,number,,,mean of the statements
+graph-reading,test_answers.csv,id,id,,,student
+graph-reading,test_answers.csv,time,group,3,,which test
+graph-reading,test_answers.csv,form,group,2,,form A or B
+graph-reading,test_answers.csv,q1 to q20,test item,20,,option chosen
+graph-reading,written_answers.csv,id,id,,,student
+graph-reading,written_answers.csv,why_hard,text,,,what makes graphs hard to read
+study-groups,survey.csv,id,id,,,student
+study-groups,survey.csv,group,group,3,,"study group; chosen by the student"
+study-groups,survey.csv,housing,group,3,,where the student lives
+study-groups,survey.csv,entry_score,number,,,score before the course
+study-groups,survey.csv,study_hours,number,,,hours of study per week
+study-groups,survey.csv,sleep_week1,number,,hours of sleep,sleep in week 1
+study-groups,survey.csv,sleep_week10,number,,hours of sleep,sleep in week 10
+study-groups,survey.csv,final_exam,number,,,score on the final exam
+study-groups,survey.csv,passed,yes or no,2,,final exam of 60 or more
+study-groups,survey.csv,b1 to b6,statement,6,,belonging statements from 1 to 5
+study-groups,survey.csv,belonging,number,,,mean of the statements
+study-groups,written_answers.csv,id,id,,,student
+study-groups,written_answers.csv,what_would_help,text,,,what would help
