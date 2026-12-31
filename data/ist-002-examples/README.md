@@ -1,6 +1,6 @@
 # Example data of one chapter (IST-002)
 
-Files of the examples and exercises in Introduction to Statistics, chapter 3, Introduction to Quantitative Research, chapter 2. **The data are made for teaching**; the chapter tells the story of each file.
+Files of the examples, exercises and essays in Introduction to Statistics, chapter 3, Introduction to Quantitative Research, chapter 2. **The data are made for teaching**; the chapter tells the story of each file.
 
 | File | Rows | Columns |
 |---|--:|---|
@@ -12,6 +12,7 @@ Files of the examples and exercises in Introduction to Statistics, chapter 3, In
 | [ex3_histogram.csv](ex3_histogram.csv) | 10 | `score`, `f` |
 | [ex6_cf_polygon.csv](ex6_cf_polygon.csv) | 9 | `age`, `cf` |
 | [geography_grouped.csv](geography_grouped.csv) | 7 | `lal`, `ual`, `f` |
+| [loans.csv](loans.csv) | 60 | `loan`, `kind`, `days` |
 | [running_times.csv](running_times.csv) | 10 | `lal`, `ual`, `f` |
 | [travel.csv](travel.csv) | 6 | `way`, `f` |
 | [waiting_times.csv](waiting_times.csv) | 18 | `minutes` |
