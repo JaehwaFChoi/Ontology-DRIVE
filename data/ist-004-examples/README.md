@@ -1,6 +1,6 @@
 # Example data of one chapter (IST-004)
 
-Files of the examples and exercises in Introduction to Statistics, chapter 5, Introduction to Quantitative Research, chapter 4. **The data are made for teaching**; the chapter tells the story of each file.
+Files of the examples, exercises and essays in Introduction to Statistics, chapter 5, Introduction to Quantitative Research, chapter 4. **The data are made for teaching**; the chapter tells the story of each file.
 
 | File | Rows | Columns |
 |---|--:|---|
@@ -11,5 +11,6 @@ Files of the examples and exercises in Introduction to Statistics, chapter 5, In
 | [median_list.csv](median_list.csv) | 27 | `i`, `x` |
 | [mode_table.csv](mode_table.csv) | 6 | `rooms`, `f` |
 | [population_set.csv](population_set.csv) | 23 | `i`, `x` |
+| [two-tests.csv](two-tests.csv) | 24 | `student`, `reading`, `mathematics` |
 
 License: [CC BY-NC 4.0](../../LICENSES/CC-BY-NC-4.0.txt).

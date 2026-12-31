@@ -1,0 +1,241 @@
+person,source,outcome
+1,e-mail,no application
+2,friend,applied only
+3,friend,enrolled
+4,website,applied only
+5,e-mail,no application
+6,website,no application
+7,e-mail,enrolled
+8,e-mail,no application
+9,website,applied only
+10,e-mail,applied only
+11,website,applied only
+12,friend,no application
+13,e-mail,no application
+14,website,no application
+15,website,applied only
+16,e-mail,no application
+17,fair,applied only
+18,e-mail,enrolled
+19,website,no application
+20,fair,no application
+21,fair,no application
+22,fair,applied only
+23,friend,no application
+24,e-mail,applied only
+25,website,no application
+26,website,no application
+27,e-mail,no application
+28,e-mail,no application
+29,e-mail,no application
+30,friend,no application
+31,e-mail,no application
+32,website,enrolled
+33,e-mail,no application
+34,website,enrolled
+35,friend,enrolled
+36,fair,applied only
+37,friend,no application
+38,fair,enrolled
+39,e-mail,applied only
+40,friend,enrolled
+41,fair,applied only
+42,friend,applied only
+43,fair,no application
+44,friend,applied only
+45,website,applied only
+46,e-mail,no application
+47,website,applied only
+48,e-mail,applied only
+49,friend,applied only
+50,e-mail,applied only
+51,e-mail,applied only
+52,e-mail,no application
+53,fair,enrolled
+54,website,enrolled
+55,friend,enrolled
+56,e-mail,applied only
+57,website,enrolled
+58,friend,no application
+59,fair,applied only
+60,e-mail,enrolled
+61,e-mail,no application
+62,e-mail,applied only
+63,friend,applied only
+64,website,enrolled
+65,e-mail,no application
+66,friend,enrolled
+67,fair,no application
+68,friend,no application
+69,friend,no application
+70,friend,enrolled
+71,e-mail,enrolled
+72,website,no application
+73,friend,enrolled
+74,friend,enrolled
+75,friend,enrolled
+76,friend,no application
+77,e-mail,applied only
+78,e-mail,no application
+79,friend,applied only
+80,website,no application
+81,website,no application
+82,website,applied only
+83,fair,applied only
+84,friend,applied only
+85,e-mail,no application
+86,e-mail,applied only
+87,website,no application
+88,e-mail,enrolled
+89,fair,enrolled
+90,e-mail,applied only
+91,e-mail,applied only
+92,fair,applied only
+93,e-mail,no application
+94,website,enrolled
+95,fair,no application
+96,e-mail,enrolled
+97,website,applied only
+98,e-mail,enrolled
+99,e-mail,applied only
+100,website,no application
+101,website,applied only
+102,website,applied only
+103,e-mail,enrolled
+104,e-mail,enrolled
+105,website,no application
+106,e-mail,enrolled
+107,fair,enrolled
+108,e-mail,applied only
+109,fair,applied only
+110,e-mail,applied only
+111,fair,no application
+112,website,applied only
+113,fair,no application
+114,website,enrolled
+115,e-mail,no application
+116,e-mail,no application
+117,e-mail,no application
+118,e-mail,no application
+119,e-mail,enrolled
+120,fair,applied only
+121,website,enrolled
+122,fair,no application
+123,e-mail,applied only
+124,e-mail,applied only
+125,fair,no application
+126,e-mail,no application
+127,fair,no application
+128,e-mail,no application
+129,website,no application
+130,website,applied only
+131,fair,no application
+132,e-mail,enrolled
+133,friend,enrolled
+134,fair,applied only
+135,website,applied only
+136,e-mail,no application
+137,e-mail,enrolled
+138,website,enrolled
+139,e-mail,applied only
+140,friend,enrolled
+141,fair,no application
+142,website,no application
+143,e-mail,no application
+144,e-mail,no application
+145,website,applied only
+146,e-mail,no application
+147,e-mail,enrolled
+148,friend,applied only
+149,e-mail,no application
+150,website,no application
+151,friend,applied only
+152,e-mail,no application
+153,website,enrolled
+154,e-mail,no application
+155,e-mail,enrolled
+156,website,no application
+157,e-mail,no application
+158,e-mail,applied only
+159,e-mail,no application
+160,friend,enrolled
+161,website,no application
+162,e-mail,no application
+163,website,applied only
+164,e-mail,no application
+165,website,enrolled
+166,e-mail,applied only
+167,e-mail,applied only
+168,e-mail,enrolled
+169,e-mail,no application
+170,fair,no application
+171,e-mail,no application
+172,e-mail,applied only
+173,fair,no application
+174,e-mail,applied only
+175,website,applied only
+176,e-mail,enrolled
+177,friend,applied only
+178,website,applied only
+179,website,enrolled
+180,e-mail,no application
+181,fair,enrolled
+182,e-mail,applied only
+183,e-mail,no application
+184,website,no application
+185,website,applied only
+186,website,no application
+187,e-mail,applied only
+188,e-mail,enrolled
+189,website,enrolled
+190,fair,no application
+191,e-mail,no application
+192,e-mail,enrolled
+193,e-mail,no application
+194,fair,enrolled
+195,website,no application
+196,e-mail,no application
+197,e-mail,enrolled
+198,website,no application
+199,fair,no application
+200,friend,enrolled
+201,e-mail,no application
+202,fair,no application
+203,friend,enrolled
+204,friend,enrolled
+205,fair,no application
+206,e-mail,applied only
+207,friend,applied only
+208,website,enrolled
+209,e-mail,enrolled
+210,fair,no application
+211,website,no application
+212,e-mail,applied only
+213,e-mail,no application
+214,website,no application
+215,friend,enrolled
+216,website,no application
+217,fair,no application
+218,website,applied only
+219,e-mail,no application
+220,e-mail,no application
+221,fair,applied only
+222,friend,enrolled
+223,e-mail,no application
+224,friend,applied only
+225,e-mail,enrolled
+226,fair,enrolled
+227,e-mail,no application
+228,website,applied only
+229,e-mail,no application
+230,e-mail,no application
+231,website,no application
+232,e-mail,no application
+233,friend,no application
+234,e-mail,applied only
+235,friend,enrolled
+236,website,no application
+237,fair,enrolled
+238,fair,applied only
+239,website,enrolled
+240,friend,no application

@@ -137,6 +137,36 @@
     schema1:name "income-green-space-health" ;
     od:usedIn "MLM-009" .
 
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/iqr-010-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "iqr-010-examples" ;
+    od:usedIn "IQR-010" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/iqr-011-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "iqr-011-examples" ;
+    od:usedIn "IQR-011" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/iqr-013-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "iqr-013-examples" ;
+    od:usedIn "IQR-013" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/iqr-014-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "iqr-014-examples" ;
+    od:usedIn "IQR-014" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-001-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-001-examples" ;
+    od:usedIn "IST-001" .
+
 <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-002-examples> a schema1:Dataset ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     schema1:description "example data of one chapter" ;
@@ -155,11 +185,29 @@
     schema1:name "ist-004-examples" ;
     od:usedIn "IST-004" .
 
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-005-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-005-examples" ;
+    od:usedIn "IST-005" .
+
 <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-006-examples> a schema1:Dataset ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     schema1:description "example data of one chapter" ;
     schema1:name "ist-006-examples" ;
     od:usedIn "IST-006" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-007-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-007-examples" ;
+    od:usedIn "IST-007" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-008-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-008-examples" ;
+    od:usedIn "IST-008" .
 
 <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-009-examples> a schema1:Dataset ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
@@ -179,6 +227,18 @@
     schema1:name "ist-011-examples" ;
     od:usedIn "IST-011" .
 
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-012-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-012-examples" ;
+    od:usedIn "IST-012" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-013-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-013-examples" ;
+    od:usedIn "IST-013" .
+
 <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-015-examples> a schema1:Dataset ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
     schema1:description "example data of one chapter" ;
@@ -190,6 +250,12 @@
     schema1:description "example data of one chapter" ;
     schema1:name "ist-016-examples" ;
     od:usedIn "IST-016" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-017-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-017-examples" ;
+    od:usedIn "IST-017" .
 
 <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-021-examples> a schema1:Dataset ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
@@ -208,6 +274,30 @@
     schema1:description "example data of one chapter" ;
     schema1:name "ist-023-examples" ;
     od:usedIn "IST-023" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-024-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-024-examples" ;
+    od:usedIn "IST-024" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-025-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-025-examples" ;
+    od:usedIn "IST-025" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-026-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-026-examples" ;
+    od:usedIn "IST-026" .
+
+<https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/ist-027-examples> a schema1:Dataset ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+    schema1:description "example data of one chapter" ;
+    schema1:name "ist-027-examples" ;
+    od:usedIn "IST-027" .
 
 <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/learning-platform-grades> a schema1:Dataset ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
@@ -919,9 +1009,9 @@
         <https://opensource.org/license/mit> ;
     schema1:description "A one-page form for deciding on an analysis before the results are known, with a prompt that finds the decisions a plan leaves open. Use before data are collected, or before anybody has looked at the results, and again when the report is written, to separate what was planned from what came later. It does not choose the analysis." ;
     schema1:name "analysis-plan" ;
-    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/analysis-record> ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/sample-size> ;
-            od:when "the data are not there yet" ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/sample-size> ;
+            od:when "the data are not there yet" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/analysis-record> ] ;
     od:question "What should I decide before I see the results?" ;
     od:usedIn "ANG-007" .
 
@@ -940,9 +1030,9 @@
         <https://opensource.org/license/mit> ;
     schema1:description "Turns the words of a research question into columns of a data file and describes the file in a codebook that a person and an AI can read. Holds a variable table, a codebook form and a prompt that drafts a codebook and asks about everything it was not told. Use before data are collected, or when a file has columns that nobody has described. It does not clean data." ;
     schema1:name "data-plan" ;
-    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/make-fake-data> ;
-            od:when "the real data may not go into an AI" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/clean-data> ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/clean-data> ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/make-fake-data> ;
+            od:when "the real data may not go into an AI" ] ;
     od:question "What should my data file look like?" ;
     od:usedIn "ANG-008" .
 
@@ -1007,10 +1097,10 @@
         <https://opensource.org/license/mit> ;
     schema1:description "Builds a multiple-choice test that can be analyzed later - a plan of contents and levels, wrong options that each come from a named mistake, a key checked by a second solution, and a check for giveaways. Use when someone wants to write, draft or check test items with right answers. Do not use for questionnaires, for essays, or to analyze answers that people have already given." ;
     schema1:name "test" ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/item-models> ;
-            od:when "you need many items of one kind" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/questionnaire> ;
-            od:when "the questions have no right answer" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/questionnaire> ;
+            od:when "the questions have no right answer" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/item-models> ;
+            od:when "you need many items of one kind" ] ;
     od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/review-pilot> ] ;
     od:question "How do I build a test whose score says something?" ;
     od:usedIn "ANG-010" .
@@ -1056,11 +1146,11 @@
     schema1:description "Hides eight known mistakes in a copy of a data file, so that you can find out which of them your check catches. Use it to test a cleaning script, a list of checks or an AI that is asked to look for mistakes, before you trust it with your own data. Do not use it to repair data, and never analyze the file it writes." ;
     schema1:name "planted-errors" ;
     od:needs [ od:atLeast 1 ;
-            od:kind "group" ;
-            od:role "group" ],
-        [ od:atLeast 1 ;
             od:kind "number with gaps" ;
-            od:role "outcome" ] ;
+            od:role "outcome" ],
+        [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ] ;
     od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/clean-data> ] ;
     od:question "Is my check any good?" ;
     od:usedIn "ANG-026" .
@@ -1083,11 +1173,11 @@
     schema1:description "Draws four honest graphs of a numeric outcome in groups - histograms on one scale, box plots with every person as a dot, means with a 95% interval over the dots, and a scatter plot - and prints the numbers that each graph shows, so that a reading of the graph can be checked. Use before every analysis of means or relations, for the figure in a report, and when somebody or an AI has read a graph for you. Do not use for counts of categories or for change over time." ;
     schema1:name "graphs" ;
     od:needs [ od:atLeast 1 ;
-            od:kind "group" ;
-            od:role "group" ],
-        [ od:atLeast 1 ;
             od:kind "number" ;
-            od:role "outcome" ] ;
+            od:role "outcome" ],
+        [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ] ;
     od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/choose-analysis> ] ;
     od:question "What do my data look like, and does the graph show it fairly?" ;
     od:usedIn "ANG-013" .
@@ -1111,11 +1201,11 @@
     schema1:description "Shows who is missing, whether the missing people differ in something known about everyone, and how much the difference between two groups depends on the way missing values are treated (values we have, complete rows only, mean filled in, and a what-if in which the missing did worse). Use before comparing groups when some people have no value of the outcome. Do not use to fill in values for the final analysis; it does not do multiple imputation." ;
     schema1:name "missing-values" ;
     od:needs [ od:atLeast 1 ;
-            od:kind "group" ;
-            od:role "group" ],
-        [ od:atLeast 1 ;
             od:kind "number with gaps" ;
             od:role "outcome with gaps" ],
+        [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ],
         [ od:atLeast 2 ;
             od:kind "number" ;
             od:role "known for all" ] ;
@@ -1133,10 +1223,10 @@
             od:statement "The points lie around a straight line" ],
         [ od:lookAt "slope without it" ;
             od:statement "No single person decides the slope" ] ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/correlation> ;
-            od:when "you only ask how closely two things go together" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression> ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression> ;
             od:when "there is a second predictor" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/correlation> ;
+            od:when "you only ask how closely two things go together" ],
         [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/logistic-regression> ;
             od:when "the outcome has two values" ] ;
     od:needs [ od:atLeast 2 ;
@@ -1154,10 +1244,10 @@
     skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000260> ;
     od:assumes [ od:lookAt "Greenhouse-Geisser epsilon" ;
             od:statement "Similar spreads of the changes between occasions" ] ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
-            od:when "different people were measured" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/paired-means> ;
-            od:when "there are only two occasions" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/paired-means> ;
+            od:when "there are only two occasions" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
+            od:when "different people were measured" ] ;
     od:needs [ od:atLeast 3 ;
             od:kind "same scale" ;
             od:role "scores" ] ;
@@ -1172,16 +1262,16 @@
     schema1:name "two-proportions" ;
     od:assumes [ od:lookAt "smallest count" ;
             od:statement "Counts are not too small" ] ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
-            od:when "the yes or no was made from a score" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> ;
-            od:when "there are three or more groups or answers" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> ;
+            od:when "there are three or more groups or answers" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
+            od:when "the yes or no was made from a score" ] ;
     od:needs [ od:atLeast 1 ;
-            od:kind "yes or no" ;
-            od:role "answer" ],
-        [ od:atLeast 1 ;
             od:kind "group" ;
-            od:role "group" ] ;
+            od:role "group" ],
+        [ od:atLeast 1 ;
+            od:kind "yes or no" ;
+            od:role "answer" ] ;
     od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
     od:question "How much do two groups differ in the share who passed?" ;
     od:usedIn "ANG-019" .
@@ -1194,10 +1284,10 @@
     skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000045> ;
     od:assumes [ od:lookAt "n a1 b1" ;
             od:statement "Every combination of groups has people in it" ] ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression> ;
-            od:when "the second variable is an amount" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
-            od:when "there is one grouping variable" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
+            od:when "there is one grouping variable" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression> ;
+            od:when "the second variable is an amount" ] ;
     od:needs [ od:atLeast 1 ;
             od:kind "number" ;
             od:role "outcome" ],
@@ -1216,8 +1306,8 @@
     od:needs [ od:atLeast 1 ;
             od:kind "id" ;
             od:role "id" ] ;
-    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/missing-values> ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/graphs> ] ;
+    od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/graphs> ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/missing-values> ] ;
     od:question "What is wrong in my data file, and what exactly was changed?" ;
     od:usedIn "ANG-012" .
 
@@ -1229,10 +1319,10 @@
     skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000280> ;
     od:assumes [ od:lookAt "Spearman rho" ;
             od:statement "The points lie around a straight line" ] ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
-            od:when "one column holds groups" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/regression> ;
-            od:when "you want to predict" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/regression> ;
+            od:when "you want to predict" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
+            od:when "one column holds groups" ] ;
     od:needs [ od:atLeast 2 ;
             od:kind "number" ;
             od:role "columns" ] ;
@@ -1251,11 +1341,11 @@
     od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/multiple-regression> ;
             od:when "the outcome is a score that was cut in two" ] ;
     od:needs [ od:atLeast 1 ;
-            od:kind "yes or no" ;
-            od:role "outcome" ],
-        [ od:atLeast 1 ;
             od:kind "group" ;
-            od:role "group" ] ;
+            od:role "group" ],
+        [ od:atLeast 1 ;
+            od:kind "yes or no" ;
+            od:role "outcome" ] ;
     od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
     od:question "Which people are more likely to have a yes-or-no outcome, such as passing?" ;
     od:usedIn "ANG-022" .
@@ -1268,10 +1358,10 @@
     skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000095> ;
     od:assumes [ od:lookAt "design" ;
             od:statement "Both scores are on the same scale" ] ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
-            od:when "the two scores come from different people" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/repeated-measures> ;
-            od:when "there are three or more occasions" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/repeated-measures> ;
+            od:when "there are three or more occasions" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
+            od:when "the two scores come from different people" ] ;
     od:needs [ od:atLeast 2 ;
             od:kind "same scale" ;
             od:role "scores" ] ;
@@ -1304,16 +1394,16 @@
     skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000076>,
         <http://purl.obolibrary.org/obo/STATO_0000092>,
         <http://purl.obolibrary.org/obo/STATO_0000094> ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> ;
-            od:when "the categories have no order" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
-            od:when "the question is how many points groups differ" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
+            od:when "the question is how many points groups differ" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> ;
+            od:when "the categories have no order" ] ;
     od:needs [ od:atLeast 1 ;
-            od:kind "number or rating" ;
-            od:role "outcome" ],
-        [ od:atLeast 1 ;
             od:kind "group" ;
-            od:role "group" ] ;
+            od:role "group" ],
+        [ od:atLeast 1 ;
+            od:kind "number or rating" ;
+            od:role "outcome" ] ;
     od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
     od:question "How do I compare ratings, or scores with extreme values?" ;
     od:usedIn "ANG-011",
@@ -1351,10 +1441,10 @@
             od:statement "Each person is counted once" ],
         [ od:lookAt "smallest expected count" ;
             od:statement "At least 5 expected in most cells" ] ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/rank-tests> ;
-            od:when "the categories have an order" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
-            od:when "one variable is a score" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
+            od:when "one variable is a score" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/rank-tests> ;
+            od:when "the categories have an order" ] ;
     od:needs [ od:atLeast 2 ;
             od:kind "group or yes or no" ;
             od:role "two columns" ] ;
@@ -1372,20 +1462,20 @@
             od:statement "Similar spreads in all groups" ],
         [ od:lookAt "design" ;
             od:statement "Each person appears once" ] ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/repeated-measures> ;
-            od:when "the same people were measured several times" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-means> ;
             od:when "only two groups matter" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/repeated-measures> ;
+            od:when "the same people were measured several times" ],
         [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-way-anova> ;
             od:when "a second variable may change the difference" ],
         [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/chi-square> ;
             od:when "the outcome is a category" ] ;
     od:needs [ od:atLeast 1 ;
-            od:kind "group" ;
-            od:role "group" ],
-        [ od:atLeast 1 ;
             od:kind "number" ;
-            od:role "outcome" ] ;
+            od:role "outcome" ],
+        [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ] ;
     od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
     od:question "Which of three or more groups differ in their means?" ;
     od:usedIn "ANG-017" .
@@ -1396,26 +1486,26 @@
     schema1:description "Compares the means of two separate groups, such as the test scores of two classes, with a difference, a 95% interval, Welch's t test, the pooled t test beside it, Levene's test and Cohen's d. Use when each person has one score and belongs to one of two groups. Do not use when the same people were measured twice, when there are three or more groups to compare, or when the outcome is a category." ;
     schema1:name "two-means" ;
     skos:closeMatch <http://purl.obolibrary.org/obo/STATO_0000304> ;
-    od:assumes [ od:lookAt "design" ;
-            od:statement "Each person is in one group and appears once" ],
+    od:assumes [ od:lookAt "graphs" ;
+            od:statement "No few extreme values decide the means" ],
         [ od:lookAt "Levene p" ;
             od:statement "Equal spreads are not assumed; the pooled test beside it does assume them" ],
-        [ od:lookAt "graphs" ;
-            od:statement "No few extreme values decide the means" ] ;
-    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/paired-means> ;
-            od:when "the same people were measured twice" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
+        [ od:lookAt "design" ;
+            od:statement "Each person is in one group and appears once" ] ;
+    od:instead [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/one-way-anova> ;
             od:when "there are three or more groups" ],
-        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/rank-tests> ;
-            od:when "the outcome is a rating or has extreme values" ],
         [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/two-proportions> ;
-            od:when "the outcome is yes or no" ] ;
+            od:when "the outcome is yes or no" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/paired-means> ;
+            od:when "the same people were measured twice" ],
+        [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/rank-tests> ;
+            od:when "the outcome is a rating or has extreme values" ] ;
     od:needs [ od:atLeast 1 ;
-            od:kind "group" ;
-            od:role "group" ],
-        [ od:atLeast 1 ;
             od:kind "number" ;
-            od:role "outcome" ] ;
+            od:role "outcome" ],
+        [ od:atLeast 1 ;
+            od:kind "group" ;
+            od:role "group" ] ;
     od:next [ od:task <https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/kits/apa-results> ] ;
     od:question "How much do the means of two groups differ?" ;
     od:usedIn "ANG-011" .

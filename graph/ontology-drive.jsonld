@@ -1935,6 +1935,56 @@
    ]
   },
   {
+   "@id": "data/iqr-010-examples",
+   "@type": "schema:Dataset",
+   "name": "iqr-010-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IQR-010"
+   ]
+  },
+  {
+   "@id": "data/iqr-011-examples",
+   "@type": "schema:Dataset",
+   "name": "iqr-011-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IQR-011"
+   ]
+  },
+  {
+   "@id": "data/iqr-013-examples",
+   "@type": "schema:Dataset",
+   "name": "iqr-013-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IQR-013"
+   ]
+  },
+  {
+   "@id": "data/iqr-014-examples",
+   "@type": "schema:Dataset",
+   "name": "iqr-014-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IQR-014"
+   ]
+  },
+  {
+   "@id": "data/ist-001-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-001-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-001"
+   ]
+  },
+  {
    "@id": "data/ist-002-examples",
    "@type": "schema:Dataset",
    "name": "ist-002-examples",
@@ -1965,6 +2015,16 @@
    ]
   },
   {
+   "@id": "data/ist-005-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-005-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-005"
+   ]
+  },
+  {
    "@id": "data/ist-006-examples",
    "@type": "schema:Dataset",
    "name": "ist-006-examples",
@@ -1972,6 +2032,26 @@
    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
    "od:usedIn": [
     "IST-006"
+   ]
+  },
+  {
+   "@id": "data/ist-007-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-007-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-007"
+   ]
+  },
+  {
+   "@id": "data/ist-008-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-008-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-008"
    ]
   },
   {
@@ -2005,6 +2085,26 @@
    ]
   },
   {
+   "@id": "data/ist-012-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-012-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-012"
+   ]
+  },
+  {
+   "@id": "data/ist-013-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-013-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-013"
+   ]
+  },
+  {
    "@id": "data/ist-015-examples",
    "@type": "schema:Dataset",
    "name": "ist-015-examples",
@@ -2022,6 +2122,16 @@
    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
    "od:usedIn": [
     "IST-016"
+   ]
+  },
+  {
+   "@id": "data/ist-017-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-017-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-017"
    ]
   },
   {
@@ -2052,6 +2162,46 @@
    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
    "od:usedIn": [
     "IST-023"
+   ]
+  },
+  {
+   "@id": "data/ist-024-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-024-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-024"
+   ]
+  },
+  {
+   "@id": "data/ist-025-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-025-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-025"
+   ]
+  },
+  {
+   "@id": "data/ist-026-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-026-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-026"
+   ]
+  },
+  {
+   "@id": "data/ist-027-examples",
+   "@type": "schema:Dataset",
+   "name": "ist-027-examples",
+   "description": "example data of one chapter",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "od:usedIn": [
+    "IST-027"
    ]
   },
   {
