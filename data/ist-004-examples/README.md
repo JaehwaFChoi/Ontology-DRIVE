@@ -5,7 +5,7 @@ Files of the examples, exercises and essays in Introduction to Statistics, chapt
 | File | Rows | Columns |
 |---|--:|---|
 | [exercise_givens.csv](exercise_givens.csv) | 4 | `key`, `value` |
-| [exercise_sets.csv](exercise_sets.csv) | 9 | `set`, `i`, `x` |
+| [exercise_sets.csv](exercise_sets.csv) | 18 | `set`, `i`, `x` |
 | [grouped_ogive.csv](grouped_ogive.csv) | 9 | `lower`, `upper`, `f` |
 | [groups_combined.csv](groups_combined.csv) | 2 | `group`, `n`, `mean` |
 | [median_list.csv](median_list.csv) | 27 | `i`, `x` |
